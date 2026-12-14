@@ -94,6 +94,18 @@ function activeModule(route) {
   return route.name;
 }
 
+const SHORT_MODULE = {
+  overview: "Overview",
+  quiz: "Quiz",
+  sheets: "Sheets",
+  calculator: "Calc",
+  formulas: "Reference",
+  cards: "Cards",
+  passages: "Passages",
+  tips: "Tips",
+  session: "Session",
+};
+
 export function renderSidebar(classId, data, route) {
   const modules = courseModules(data);
   const current = activeModule(route);
@@ -103,11 +115,13 @@ export function renderSidebar(classId, data, route) {
         ${modules
           .map((module, index) => {
             const on = module.id === current;
+            const short = SHORT_MODULE[module.id] || module.label;
             return `
             <li>
               <a class="module-link" href="${moduleHref(classId, module.id)}" ${on ? 'aria-current="page"' : ""}>
                 <span class="module-index">${index + 1}</span>
-                <span>${esc(module.label)}</span>
+                <span class="module-full">${esc(module.label)}</span>
+                <span class="module-short">${esc(short)}</span>
               </a>
             </li>`;
           })

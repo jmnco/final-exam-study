@@ -2,14 +2,20 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta
       name="description"
       content="Quizzes, flashcards, and practice sheets for final exams."
     />
-    <meta name="theme-color" content="#f3efe6" />
+    <meta name="theme-color" content="#f7f5f0" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Study" />
     <title>Final Exam Study</title>
     <link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="%BASE_URL%icon-192.png" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
     <script>
       (function () {
         try {
@@ -20,7 +26,7 @@
           document.documentElement.setAttribute("data-theme", t);
           document.querySelector('meta[name="theme-color"]').setAttribute(
             "content",
-            t === "dark" ? "#121410" : "#f3efe6",
+            t === "dark" ? "#131511" : "#f7f5f0",
           );
         } catch (e) {
           document.documentElement.setAttribute("data-theme", "light");

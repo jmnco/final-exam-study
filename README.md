@@ -2,7 +2,7 @@
 
 Live site: [https://jmnco.github.io/final-exam-study/](https://jmnco.github.io/final-exam-study/)
 
-One tab per class. AP Literature, Forensics, AP Physics 1, AP Calculus AB, and AP Psychology are filled in. Each course opens on a short overview. Quizzes default to no timer (Off, or 30, 20, or 10 seconds). A study session on the overview runs cards, a short quiz, practice, and a review of misses. Calculus adds a calculator section. Physics and Psychology add practice sheets; Psychology’s formula groups are a quick reference. Empty sections stay hidden.
+One tab per class. AP Literature, Forensics, AP Physics 1, AP Calculus AB, and AP Psychology are filled in. Each course opens on a short overview. Quizzes default to no timer (Off, or 30, 20, or 10 seconds). A study session on the overview runs cards, a short quiz, practice, and a review of misses. Calculus adds a calculator section. Physics and Psychology add practice sheets; Psychology’s formula groups are a quick reference. Empty sections stay hidden. On a phone, sections sit in a bar at the bottom, quiz answers stack, and flashcards swipe. Add it to the home screen from the browser menu.
 
 Scores, card marks, and edits stay in the browser until you publish them.
 

@@ -119,6 +119,38 @@ function step(classId, data, dir) {
   return true;
 }
 
+if (typeof document !== "undefined") {
+  let swipeStart = null;
+  let swallowClick = false;
+  document.addEventListener("pointerdown", (event) => {
+    if (!event.target.closest?.(".card-hit") || !state) return;
+    swipeStart = { x: event.clientX, y: event.clientY };
+  });
+  document.addEventListener("pointerup", (event) => {
+    if (!swipeStart || !state) return;
+    const dx = event.clientX - swipeStart.x;
+    const dy = event.clientY - swipeStart.y;
+    swipeStart = null;
+    if (Math.abs(dx) < 56 || Math.abs(dx) < Math.abs(dy)) return;
+    swallowClick = true;
+    const data = store.classData(state.classId);
+    if (data) step(state.classId, data, dx < 0 ? 1 : -1);
+  });
+  document.addEventListener("pointercancel", () => {
+    swipeStart = null;
+  });
+  document.addEventListener(
+    "click",
+    (event) => {
+      if (!swallowClick || !event.target.closest?.(".card-hit")) return;
+      swallowClick = false;
+      event.preventDefault();
+      event.stopPropagation();
+    },
+    true,
+  );
+}
+
 export function onKey(event) {
   if (!state || !decodeURIComponent(location.hash || "").endsWith("/cards")) return false;
   const tag = event.target?.tagName;
@@ -210,13 +242,13 @@ function cardView(card, index, total, flipped, status) {
         <span class="card-face card-front" ${flipped ? 'aria-hidden="true"' : ""}>
           <span class="eyebrow">${esc(card.deck)}</span>
           <span class="card-term">${esc(card.term)}</span>
-          <span class="hint">Tap to flip</span>
+          <span class="hint">Tap to flip. Swipe for another card.</span>
         </span>
         <span class="card-face card-back" ${flipped ? "" : 'aria-hidden="true"'}>
           <span class="eyebrow">${esc(card.deck)}</span>
           <span class="card-def">${esc(card.definition)}</span>
           ${card.example?.trim() ? `<span class="card-example"><span>Example</span> ${esc(card.example)}</span>` : ""}
-          <span class="hint">Tap to flip back</span>
+          <span class="hint">Tap to flip back. Swipe for another card.</span>
         </span>
       </span>
     </button>
