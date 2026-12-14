@@ -353,7 +353,7 @@ function toggleTheme() {
   const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
   document.documentElement.dataset.theme = next;
   localStorage.setItem("final-exam-study:theme", next);
-  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", next === "dark" ? "#121410" : "#f3efe6");
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", next === "dark" ? "#131511" : "#f7f5f0");
   requestRender({ keepScroll: true });
 }
 
@@ -480,5 +480,9 @@ document.addEventListener("keydown", onKey);
 document.addEventListener("dragover", onDragOver);
 document.addEventListener("drop", onDrop);
 window.addEventListener("hashchange", () => requestRender({ resetScroll: true }));
+
+if (import.meta.env.PROD && "serviceWorker" in navigator) {
+  navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {});
+}
 
 store.init().then(() => render({ resetScroll: true })).catch(showFatal);
