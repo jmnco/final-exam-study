@@ -12,6 +12,7 @@ import {
   makeItems,
   passageQuestionCount,
   speedPoints,
+  splitSource,
   streakMessage,
   takeCount,
   usableTopics,
@@ -457,8 +458,9 @@ function shape(index) {
   return '<svg class="shape" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="5" width="22" height="22" rx="2"/></svg>';
 }
 
-function badge() {
-  return '<span class="badge">On the study guide</span>';
+function studyBadge(classId) {
+  const math = store.classData(classId)?.mode === "math";
+  return `<span class="badge">${math ? "Exam-heavy" : "On the study guide"}</span>`;
 }
 
 export function renderSecondsPicker() {
@@ -515,7 +517,7 @@ export function renderSetup(classId, data) {
               <button type="button" class="chip topic-chip ${on ? "is-on" : ""}" data-action="toggle-topic" data-class="${esc(classId)}" data-topic="${esc(topic.id)}" aria-pressed="${on}">
                 <span>${esc(topic.name)}</span>
                 <span class="chip-count">${ready}</span>
-                ${topic.priority ? badge() : ""}
+                ${topic.priority ? studyBadge(classId) : ""}
               </button>`;
             })
             .join("")}
@@ -547,7 +549,7 @@ function hud(item) {
     <div class="hud">
       <div>
         <p class="eyebrow">Question ${session.index + 1} of ${total}</p>
-        <p class="topic-line">${esc(item.original.topicName || "Question")} ${item.original.priority ? badge() : ""}</p>
+        <p class="topic-line">${esc(item.original.topicName || "Question")} ${item.original.priority ? studyBadge(session.classId) : ""}</p>
       </div>
       <div class="hud-score">
         <p class="points">${formatPoints(session.score)} <span>pts</span></p>
@@ -590,6 +592,7 @@ function tiles(item) {
 
 function playBody() {
   const item = currentItem();
+  const source = splitSource(item.original.q);
   const correctText = item.original.choices[item.original.answer] || "";
   const pickedText =
     session.picked == null ? "" : item.dealt.choices[session.picked]?.text || "";
@@ -608,7 +611,8 @@ function playBody() {
   const last = session.index + 1 >= session.items.length;
   return `
     ${hud(item)}
-    <h2 class="prompt" id="prompt" tabindex="-1">${esc(item.original.q)}</h2>
+    ${source.source ? `<p class="source-tag">${esc(source.source)}</p>` : ""}
+    <h2 class="prompt math" id="prompt" tabindex="-1">${esc(source.stem)}</h2>
     ${banner}
     ${tiles(item)}
     ${

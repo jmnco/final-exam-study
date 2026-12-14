@@ -35,7 +35,7 @@ function visible(data, progress) {
 
 export function handleAction(action, el) {
   const classId = state?.classId || el.dataset.class;
-  if (!classId || !action.startsWith("card-") && action !== "flip-card" && action !== "learning-only") return false;
+  if (!classId || (!action.startsWith("card-") && action !== "flip-card" && action !== "learning-only" && action !== "blurt-first")) return false;
   const data = store.classData(classId);
   if (!data) return false;
   ensure(classId);
@@ -73,6 +73,11 @@ export function handleAction(action, el) {
   if (action === "card-learning") return mark(classId, data, "learning");
   if (action === "card-next") return step(classId, data, 1);
   if (action === "card-prev") return step(classId, data, -1);
+  if (action === "blurt-first") {
+    state.blurtFirst = Boolean(el.checked);
+    requestRender({ keepScroll: true });
+    return true;
+  }
   if (action === "card-restart") {
     state.cursor = 0;
     state.finished = false;
@@ -93,6 +98,7 @@ function mark(classId, data, status) {
   if (!(state.learningOnly && status === "know")) state.cursor += 1;
   if (state.cursor >= nextItems.length) state.finished = true;
   state.flipped = false;
+  state.blurt = "";
   requestRender({ keepScroll: true });
   return true;
 }
@@ -108,6 +114,7 @@ function step(classId, data, dir) {
     state.cursor += 1;
   }
   state.flipped = false;
+  state.blurt = "";
   requestRender({ keepScroll: true });
   return true;
 }
@@ -167,6 +174,10 @@ export function renderCards(classId, data) {
           <input type="checkbox" data-action="learning-only" ${state.learningOnly ? "checked" : ""} />
           Still learning only
         </label>
+        <label class="check">
+          <input type="checkbox" data-action="blurt-first" ${state.blurtFirst ? "checked" : ""} />
+          Blurt first
+        </label>
       </div>
       ${
         current
@@ -177,10 +188,23 @@ export function renderCards(classId, data) {
   `;
 }
 
+export function onUi(el) {
+  if (el.dataset.ui !== "blurt" || !state) return false;
+  state.blurt = el.value;
+  return true;
+}
+
 function cardView(card, index, total, flipped, status) {
   const label = status === "know" ? "Know it" : status === "learning" ? "Still learning" : "Not marked";
   return `
     <p class="card-count">Card ${index + 1} of ${total} · ${label}</p>
+    ${
+      state?.blurtFirst
+        ? `<label class="field blurt">Blurt it first
+            <textarea data-ui="blurt" rows="3" placeholder="Write the idea, then flip the card.">${esc(state.blurt || "")}</textarea>
+          </label>`
+        : ""
+    }
     <button type="button" class="card-hit" data-action="flip-card">
       <span class="card-inner ${flipped ? "is-flipped" : ""}">
         <span class="card-face card-front" ${flipped ? 'aria-hidden="true"' : ""}>

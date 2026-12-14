@@ -1,8 +1,3527 @@
 {
-  "class": "Class 4",
-  "about": "",
-  "topics": [],
-  "flashcards": [],
+  "class": "AP Calculus AB",
+  "about": "Math review for the 1st-semester final, built from your five final-review PDFs (Calculator Practice, Calculator Problems Finals Practice, Final Reviews #1–#3), plus your Calc AB project: the Chapter 4 reviews, the Grok study guides and chats, and Stewart 6e. Every answer was re-checked with a computer algebra system. Where a key was wrong, the corrected answer is used and the explanation says so. Study loop: Practice Sheets (active recall) → Calculator Section (5-question mocks) → Quiz → blurt with the Formulas and Flashcards.",
+  "topics": [
+    {
+      "id": "limits",
+      "name": "Limits & Continuity",
+      "priority": true,
+      "questions": [
+        {
+          "q": "[Final Review #1 · Q1] lim x→∞ (2x² − 3x)/(8x² + 8) = ?",
+          "choices": [
+            "0",
+            "1/4",
+            "∞",
+            "−3/8"
+          ],
+          "answer": 1,
+          "explanation": "Degrees are equal (2 and 2), so the limit is the ratio of leading coefficients: 2/8 = 1/4. Dividing every term by x² gives (2 − 3/x)/(8 + 8/x²) → 2/8."
+        },
+        {
+          "q": "[Final Review #1 · Q2] lim x→∞ (3x² + 20x)/(2x⁴ + 3x³ − 29) = ?",
+          "choices": [
+            "3/2",
+            "0",
+            "∞",
+            "−20/29"
+          ],
+          "answer": 1,
+          "explanation": "Bottom degree (4) beats top degree (2), so the fraction goes to 0. Divide by x⁴: (3/x² + 20/x³)/(2 + 3/x − 29/x⁴) → 0/2."
+        },
+        {
+          "q": "[Final Review #1 · Q3] lim x→2 (x² + x − 6)/(x² − x − 2) = ?",
+          "choices": [
+            "Does not exist",
+            "1",
+            "5/3",
+            "−5/3"
+          ],
+          "answer": 2,
+          "explanation": "Plugging in gives 0/0, so factor: (x + 3)(x − 2) / ((x − 2)(x + 1)). Cancel (x − 2) and plug in 2: 5/3. 0/0 means ‘do more algebra’, not ‘DNE’."
+        },
+        {
+          "q": "[Final Review #1 · Q4] lim x→1 (√x − 1)/(x − 1) = ?",
+          "choices": [
+            "1/2",
+            "0",
+            "1",
+            "Does not exist"
+          ],
+          "answer": 0,
+          "explanation": "0/0, so multiply by the conjugate (√x + 1): (x − 1)/((x − 1)(√x + 1)) = 1/(√x + 1) → 1/2."
+        },
+        {
+          "q": "[Final Review #3 · Q1] lim x→∞ (9x² + 7x + 3)/(3x² + 2) = ?",
+          "choices": [
+            "9",
+            "1/3",
+            "3",
+            "∞"
+          ],
+          "answer": 2,
+          "explanation": "Equal degrees, so take the ratio of leading coefficients: 9/3 = 3."
+        },
+        {
+          "q": "[Final Review #3 · Q2] lim x→3 (x² + 6x − 27)/(x − 3) = ?",
+          "choices": [
+            "0",
+            "6",
+            "Does not exist",
+            "12"
+          ],
+          "answer": 3,
+          "explanation": "Factor the top: (x + 9)(x − 3). Cancel (x − 3), leaving x + 9 → 12."
+        },
+        {
+          "q": "[Final Review #3 · Q3] lim x→5 (1/5 − 1/x)/(x − 5) = ?",
+          "choices": [
+            "1/25",
+            "−1/25",
+            "1/5",
+            "0"
+          ],
+          "answer": 0,
+          "explanation": "Combine the top: (x − 5)/(5x). Dividing by (x − 5) leaves 1/(5x) → 1/25."
+        },
+        {
+          "q": "[Final Review #3 · Q4] lim x→4 (3 − √(x + 5))/(x − 4) = ?",
+          "choices": [
+            "1/6",
+            "−1/3",
+            "−1/6",
+            "0"
+          ],
+          "answer": 2,
+          "explanation": "Multiply by the conjugate (3 + √(x + 5)): the top becomes 9 − (x + 5) = −(x − 4). Cancel to get −1/(3 + √(x + 5)) → −1/6."
+        },
+        {
+          "q": "[Final Review #1 · Q32] lim h→0 [cos(π/4 + h) − cos(π/4)]/h = ?",
+          "choices": [
+            "√2/2",
+            "−1/2",
+            "−√2/2",
+            "0"
+          ],
+          "answer": 2,
+          "explanation": "This is the definition of the derivative of cos x at x = π/4. (cos x)′ = −sin x, so the value is −sin(π/4) = −√2/2."
+        },
+        {
+          "q": "[Final Review #1 · Q33] lim h→0 [3(2 + h)⁵ − 3(2)⁵]/h = ?",
+          "choices": [
+            "240",
+            "80",
+            "96",
+            "480"
+          ],
+          "answer": 0,
+          "explanation": "This is f′(2) for f(x) = 3x⁵. f′(x) = 15x⁴, so f′(2) = 15·16 = 240."
+        },
+        {
+          "q": "[Final Review #3 · Q19] Using the definition of the derivative, y = x² − 8x + 9 gives y′ = ?",
+          "choices": [
+            "x² − 8",
+            "2x + 8",
+            "2x − 8 + h",
+            "2x − 8"
+          ],
+          "answer": 3,
+          "explanation": "[f(x + h) − f(x)]/h = (2xh + h² − 8h)/h = 2x + h − 8. Let h → 0 to get 2x − 8. The h only disappears after taking the limit."
+        },
+        {
+          "q": "[Final Review #1 · Q5] f(x) = x² for x ≤ 1 and 2 − x for x > 1. Is f continuous at x = 1?",
+          "choices": [
+            "No: the left limit is 1 but the right limit is 2",
+            "No: f(1) is undefined",
+            "Yes, but only because both pieces are polynomials",
+            "Yes: f(1) = 1 and both one-sided limits equal 1"
+          ],
+          "answer": 3,
+          "explanation": "Use the three-part definition. f(1) = 1² = 1. Left limit: 1² = 1. Right limit: 2 − 1 = 1. All three agree, so f is continuous."
+        },
+        {
+          "q": "[Final Review #1 · Q6] f(x) = x + 1 for x < 1 and 1/x for x ≥ 1. Is f continuous at x = 1?",
+          "choices": [
+            "Yes: f(1) = 1",
+            "No: the left limit is 2 and the right limit is 1, so the limit does not exist",
+            "No: f(1) is undefined",
+            "Yes: both one-sided limits equal 1"
+          ],
+          "answer": 1,
+          "explanation": "f(1) = 1 exists, but the left limit is 1 + 1 = 2 and the right limit is 1/1 = 1. The one-sided limits disagree, so lim x→1 f(x) does not exist and the definition fails."
+        }
+      ]
+    },
+    {
+      "id": "infinity",
+      "name": "Limits at Infinity & Asymptotes",
+      "priority": true,
+      "questions": [
+        {
+          "q": "[Review 4.1-4.5 · Q5] lim x→∞ (12x³ − x + 2)/(1 + 4x² − 3x³) = ?",
+          "choices": [
+            "4",
+            "−4",
+            "3",
+            "0"
+          ],
+          "answer": 1,
+          "explanation": "Equal degrees (3), so use the leading coefficients, sign included: 12/(−3) = −4. Watch out: the leading term of the bottom is −3x³ even though it is written last."
+        },
+        {
+          "q": "[Review 4.1-4.5 · Q6] lim x→−∞ (x + 2)/√(9x² + 1) = ?",
+          "choices": [
+            "1/3",
+            "−1/3",
+            "−3",
+            "0"
+          ],
+          "answer": 1,
+          "explanation": "√(9x² + 1) = |x|√(9 + 1/x²), and |x| = −x when x < 0. That gives (x + 2)/(−x√(9 + 1/x²)) = (1 + 2/x)/(−√(9 + 1/x²)) → 1/(−3) = −1/3."
+        },
+        {
+          "q": "[Review 4.1-4.5 · Q7] lim x→−∞ (x³ + x⁴) = ?",
+          "choices": [
+            "−∞",
+            "∞",
+            "0",
+            "1"
+          ],
+          "answer": 1,
+          "explanation": "The highest power wins: x⁴(1/x + 1). x⁴ → +∞ (even power) and (1/x + 1) → 1, so the limit is +∞."
+        },
+        {
+          "q": "[Ch 4 Review #1 · Q9 / Review 4.1-4.5 · Q8] lim x→−∞ (x + √(x² + 2x)) = ?",
+          "choices": [
+            "−1",
+            "1",
+            "0",
+            "−∞"
+          ],
+          "answer": 0,
+          "explanation": "This is ∞ − ∞, so multiply by the conjugate: (x² − (x² + 2x))/(x − √(x² + 2x)) = −2x/(x − √(x² + 2x)). For x < 0, √(x² + 2x) = −x√(1 + 2/x), so the bottom is x(1 + √(1 + 2/x)). The result is −2/(1 + 1) = −1."
+        },
+        {
+          "q": "[Ch 4 Review #1 · Q8] lim x→∞ (2 − 3x²)/(5x² + 4x) = ?",
+          "choices": [
+            "−3/5",
+            "3/5",
+            "2/5",
+            "0"
+          ],
+          "answer": 0,
+          "explanation": "Equal degrees, so take the leading coefficients: −3/5."
+        },
+        {
+          "q": "[Ch 4 Review #1 · Q10] lim x→∞ (x² + 2)/(x³ + x² − 1) = ?",
+          "choices": [
+            "1",
+            "∞",
+            "−2",
+            "0"
+          ],
+          "answer": 3,
+          "explanation": "Bottom degree (3) is bigger than top degree (2), so the limit is 0."
+        },
+        {
+          "q": "[Ch 4 Review #3 · Q13] lim x→−∞ (x² − 4x + 5)/(3x² + 7x − 12) = ?",
+          "choices": [
+            "−1/3",
+            "3",
+            "−5/12",
+            "1/3"
+          ],
+          "answer": 3,
+          "explanation": "Equal degrees give the same limit at +∞ and −∞ (no roots involved): 1/3."
+        },
+        {
+          "q": "[Ch 4 Review #1 · Q15] The horizontal asymptote of f(x) = (2x² + x − 1)/(x² + x − 2) is:",
+          "choices": [
+            "y = 2",
+            "y = 1/2",
+            "y = 0",
+            "y = 1"
+          ],
+          "answer": 0,
+          "explanation": "Equal degrees, so y = 2/1 = 2. (Factoring gives (2x − 1)(x + 1)/((x + 2)(x − 1)). Nothing cancels, so there are no holes.)"
+        },
+        {
+          "q": "[Ch 4 Review #3 · Q16] Find ALL asymptotes of f(x) = (x + 3)(x² − 4)/((x² − 9)(x + 4)).",
+          "choices": [
+            "VA x = 3, x = −3 and x = −4; HA y = 1",
+            "VA x = 3 and x = −4; HA y = 1 (hole at x = −3)",
+            "VA x = 3 and x = −4; HA y = 0",
+            "VA x = ±3; no horizontal asymptote"
+          ],
+          "answer": 1,
+          "explanation": "Factor: x² − 9 = (x − 3)(x + 3). The (x + 3) cancels, so x = −3 is a HOLE (at (−3, −5/6)), not an asymptote. The remaining zeros of the bottom give VAs at x = 3 and x = −4. Top and bottom are both degree 3 with leading coefficient 1, so the HA is y = 1."
+        },
+        {
+          "q": "[Review 4.1-4.5 · Q9] The slant asymptote of y = (x³ − x)/(x² − 6x + 5) is:",
+          "choices": [
+            "y = x",
+            "y = x − 6",
+            "y = x + 6",
+            "y = x + 5"
+          ],
+          "answer": 2,
+          "explanation": "Long division: (x³ − x) ÷ (x² − 6x + 5) = x + 6 with remainder 30x − 30. The remainder over the bottom → 0, so the slant asymptote is y = x + 6. (Simplifying first gives (x² + x)/(x − 5), with a hole at x = 1, and the same asymptote.)"
+        }
+      ]
+    },
+    {
+      "id": "derivs",
+      "name": "Derivative Rules (Power · Product · Quotient · Chain · Trig)",
+      "priority": true,
+      "questions": [
+        {
+          "q": "[Final Review #1 · Q11] d/dx [4x^(5/3) − 3x⁻² − 12] = ?",
+          "choices": [
+            "(20/3)x^(2/3) + 6x⁻³",
+            "(20/3)x^(2/3) − 6x⁻³",
+            "(20/3)x^(8/3) + 6x⁻¹",
+            "(5/3)x^(2/3) + 6x⁻³"
+          ],
+          "answer": 0,
+          "explanation": "Power rule term by term: 4·(5/3)x^(2/3) = (20/3)x^(2/3). −3·(−2)x⁻³ = +6x⁻³. The constant goes to 0."
+        },
+        {
+          "q": "[Final Review #1 · Q12] d/dx [6√x + 1/√x] = ?",
+          "choices": [
+            "3x^(−1/2) + ½x^(−3/2)",
+            "6x^(−1/2) − x^(−3/2)",
+            "3x^(1/2) − ½x^(−1/2)",
+            "3x^(−1/2) − ½x^(−3/2)"
+          ],
+          "answer": 3,
+          "explanation": "Rewrite as 6x^(1/2) + x^(−1/2). Then 6·½x^(−1/2) = 3x^(−1/2), and (−½)x^(−3/2)."
+        },
+        {
+          "q": "[Final Review #1 · Q13] d/dx [(x + 4)/(x² + x + 1)] = ?",
+          "choices": [
+            "(x² + 8x + 3)/(x² + x + 1)²",
+            "(−x² − 8x − 3)/(x² + x + 1)²",
+            "(3x² + 10x + 5)/(x² + x + 1)²",
+            "1/(2x + 1)"
+          ],
+          "answer": 1,
+          "explanation": "Quotient rule, low·d(high) − high·d(low) over low²: (x² + x + 1)(1) − (x + 4)(2x + 1) = x² + x + 1 − 2x² − 9x − 4 = −x² − 8x − 3."
+        },
+        {
+          "q": "[Final Review #1 · Q14] d/dx [x²(3 + x⁻¹)] = ?",
+          "choices": [
+            "6x − x⁻²",
+            "6x + 1",
+            "−2x·x⁻²",
+            "6x"
+          ],
+          "answer": 1,
+          "explanation": "Distribute first: 3x² + x. The derivative is 6x + 1. Simplifying before differentiating saves a product rule."
+        },
+        {
+          "q": "[Final Review #1 · Q15] d/dx [(x² + 9x)⁻²] = ?",
+          "choices": [
+            "(−4x − 18)/(x² + 9x)²",
+            "(4x + 18)/(x² + 9x)³",
+            "(−4x − 18)/(x² + 9x)³",
+            "−2(x² + 9x)⁻³"
+          ],
+          "answer": 2,
+          "explanation": "Chain rule: −2(x² + 9x)⁻³·(2x + 9) = (−4x − 18)/(x² + 9x)³. Don't forget the inside derivative (2x + 9)."
+        },
+        {
+          "q": "[Final Review #1 · Q16] d/dx [cos³(12x)] = ?",
+          "choices": [
+            "36cos²(12x)sin(12x)",
+            "−36cos²(12x)sin(12x)",
+            "−3cos²(12x)sin(12x)",
+            "3cos²(12x)"
+          ],
+          "answer": 1,
+          "explanation": "Three layers: (outer)³ → 3cos²(12x); cos → −sin(12x); inside 12x → 12. Multiply: 3·(−1)·12 = −36."
+        },
+        {
+          "q": "[Final Review #1 · Q19] f(x) = 1/(x + 10). f′(3) = ?",
+          "choices": [
+            "−1/169",
+            "1/169",
+            "−1/13",
+            "1/13"
+          ],
+          "answer": 0,
+          "explanation": "f′(x) = −(x + 10)⁻². At x = 3: −1/13² = −1/169."
+        },
+        {
+          "q": "[Final Review #1 · Q20] f(x) = x/(3x² + 1). f′(−2) = ?",
+          "choices": [
+            "11/169",
+            "−13/169",
+            "−11/169",
+            "1/13"
+          ],
+          "answer": 2,
+          "explanation": "f′ = [(3x² + 1) − x·6x]/(3x² + 1)² = (1 − 3x²)/(3x² + 1)². At −2: (1 − 12)/13² = −11/169."
+        },
+        {
+          "q": "[Final Review #2 · Q1] f(x) = 4x/(x² + 1). f′(1) = ?",
+          "choices": [
+            "2",
+            "−2",
+            "1",
+            "0"
+          ],
+          "answer": 3,
+          "explanation": "f′ = [4(x² + 1) − 4x·2x]/(x² + 1)² = (4 − 4x²)/(x² + 1)². At x = 1 the top is 0."
+        },
+        {
+          "q": "[Final Review #2 · Q2] f(x) = cos x/(1 − sin x). f′(π) = ?",
+          "choices": [
+            "−1",
+            "0",
+            "1",
+            "1/2"
+          ],
+          "answer": 2,
+          "explanation": "Quotient rule: [−sin x(1 − sin x) + cos²x]/(1 − sin x)² = (1 − sin x)/(1 − sin x)² = 1/(1 − sin x), using sin² + cos² = 1. At π: 1/(1 − 0) = 1."
+        },
+        {
+          "q": "[Final Review #2 · Q4] y = sec x. y″ = ?",
+          "choices": [
+            "sec x tan x",
+            "sec³x + sec x tan²x",
+            "2sec x tan x",
+            "sec²x tan²x"
+          ],
+          "answer": 1,
+          "explanation": "y′ = sec x tan x. Product rule: y″ = (sec x tan x)tan x + sec x(sec²x) = sec x tan²x + sec³x."
+        },
+        {
+          "q": "[Final Review #2 · Q6] f(x) = sin⁵x. f′(π/3) = ?",
+          "choices": [
+            "45/16",
+            "45/32",
+            "15/32",
+            "−45/32"
+          ],
+          "answer": 1,
+          "explanation": "f′ = 5sin⁴x·cos x. sin(π/3) = √3/2, so sin⁴ = 9/16, and cos(π/3) = ½. 5·(9/16)·(½) = 45/32."
+        },
+        {
+          "q": "[Final Review #3 · Q5] f(x) = 5x⁴ − 2x³ + 7x² − x + 3. f′(2) = ?",
+          "choices": [
+            "164",
+            "163",
+            "93",
+            "139"
+          ],
+          "answer": 1,
+          "explanation": "f′ = 20x³ − 6x² + 14x − 1. At 2: 160 − 24 + 28 − 1 = 163. (93 is f(2), not f′(2).)"
+        },
+        {
+          "q": "[Final Review #3 · Q6] f(x) = 6sin x + cos²x. f″(π/3) = ?",
+          "choices": [
+            "−1 − 3√3",
+            "1 + 3√3",
+            "1/2 − 3√3",
+            "1 − 3√3"
+          ],
+          "answer": 3,
+          "explanation": "f′ = 6cos x − 2sin x cos x = 6cos x − sin 2x. f″ = −6sin x − 2cos 2x. At π/3: −6(√3/2) − 2(−½) = −3√3 + 1."
+        },
+        {
+          "q": "[Final Review #3 · Q8] y = tan x + cos x. dy/dx = ?",
+          "choices": [
+            "sec²x + sin x",
+            "sec x tan x − sin x",
+            "−csc²x − sin x",
+            "sec²x − sin x"
+          ],
+          "answer": 3,
+          "explanation": "(tan x)′ = sec²x and (cos x)′ = −sin x."
+        },
+        {
+          "q": "[Final Review #3 · Q10] h(x) = (x + 2)/(2x − 4). h′(x) = ?",
+          "choices": [
+            "8/(2x − 4)²",
+            "4x/(2x − 4)²",
+            "−8/(2x − 4)²",
+            "1/2"
+          ],
+          "answer": 2,
+          "explanation": "Quotient rule: [(2x − 4)(1) − (x + 2)(2)]/(2x − 4)² = (2x − 4 − 2x − 4)/(2x − 4)² = −8/(2x − 4)². The 4x choice comes from adding instead of subtracting."
+        },
+        {
+          "q": "[Final Review #3 · Q11] g(x) = sin(2x)cos(3x). g′(x) = ?",
+          "choices": [
+            "2cos 2x cos 3x − 3sin 2x sin 3x",
+            "2cos 2x cos 3x + 3sin 2x sin 3x",
+            "−6cos 2x sin 3x",
+            "cos 2x cos 3x − sin 2x sin 3x"
+          ],
+          "answer": 0,
+          "explanation": "Product rule with the chain rule on each factor: (sin 2x)′ = 2cos 2x and (cos 3x)′ = −3sin 3x. So g′ = 2cos 2x cos 3x + sin 2x(−3sin 3x)."
+        },
+        {
+          "q": "[From your Grok study chat] d/dx [sin²(2x)] = ?",
+          "choices": [
+            "2sin(4x)",
+            "2sin(2x)",
+            "4cos(2x)",
+            "2sin(2x)cos(2x)"
+          ],
+          "answer": 0,
+          "explanation": "Outer square, middle sin u, inner 2x: 2sin(2x)·cos(2x)·2 = 4sin 2x cos 2x = 2sin 4x (double-angle identity)."
+        },
+        {
+          "q": "[From your Grok study chat] d/dt [10 sin t] = ?",
+          "choices": [
+            "10cos t + sin t",
+            "cos t",
+            "10cos t",
+            "−10cos t"
+          ],
+          "answer": 2,
+          "explanation": "Constant multiple rule: [c·f]′ = c·f′. 10 is a constant, not a second function of t, so there is no product rule."
+        }
+      ]
+    },
+    {
+      "id": "implicit",
+      "name": "Implicit Differentiation · Tangent Lines · Linearization",
+      "priority": true,
+      "questions": [
+        {
+          "q": "[Final Review #1 · Q17] x²y + 2x³y = x + y. Find y′.",
+          "choices": [
+            "(1 − 2xy − 6x²y)/(x² + 2x³)",
+            "(1 − 2xy − 6x²y)/(x² + 2x³ − 1)",
+            "(1 + 2xy + 6x²y)/(x² + 2x³ − 1)",
+            "(2xy + 6x²y − 1)/(x² + 2x³ − 1)"
+          ],
+          "answer": 1,
+          "explanation": "Product rule on each term: 2xy + x²y′ + 6x²y + 2x³y′ = 1 + y′. Collect the y′ terms: y′(x² + 2x³ − 1) = 1 − 2xy − 6x²y."
+        },
+        {
+          "q": "[Final Review #1 · Q18] xy² + x²y⁵ − x³ = 3. Find y′.",
+          "choices": [
+            "(3x² − y² − 2xy⁵)/(2xy + 5x²y⁴)",
+            "(3x² + y² + 2xy⁵)/(2xy + 5x²y⁴)",
+            "(3x² − y² − 2xy⁵)/(2y + 5y⁴)",
+            "(3x² − y² − 2xy⁵)/(2xy + 5x²y⁴ − 1)"
+          ],
+          "answer": 0,
+          "explanation": "y² + 2xyy′ + 2xy⁵ + 5x²y⁴y′ − 3x² = 0, so y′(2xy + 5x²y⁴) = 3x² − y² − 2xy⁵."
+        },
+        {
+          "q": "[Final Review #2 · Q5] 2y = x² + sin y. dy/dx = ?",
+          "choices": [
+            "2x/(2 + cos y)",
+            "(2x + cos y)/2",
+            "x",
+            "2x/(2 − cos y)"
+          ],
+          "answer": 3,
+          "explanation": "2y′ = 2x + cos y·y′, so y′(2 − cos y) = 2x."
+        },
+        {
+          "q": "[Final Review #3 · Q9] xy + 3y² − 4x + 5x² = 10. dy/dx = ?",
+          "choices": [
+            "(4 − 10x)/(x + 6y)",
+            "(4 − y − 10x)/(x + 6y)",
+            "(4 + y − 10x)/(x + 6y)",
+            "(4 − y − 10x)/(6y)"
+          ],
+          "answer": 1,
+          "explanation": "y + xy′ + 6yy′ − 4 + 10x = 0, so y′(x + 6y) = 4 − y − 10x. Don't drop the y from the product rule on xy."
+        },
+        {
+          "q": "[Final Review #1 · Q21] Tangent line to f(x) = (x⁴ − 4)/(x² − 5) at x = 2:",
+          "choices": [
+            "y − 12 = −80(x − 2)",
+            "y + 12 = 80(x − 2)",
+            "y + 12 = −16(x − 2)",
+            "y + 12 = −80(x − 2)"
+          ],
+          "answer": 3,
+          "explanation": "f(2) = 12/(−1) = −12. f′ = [4x³(x² − 5) − (x⁴ − 4)(2x)]/(x² − 5)², and at 2 that is [32(−1) − 12·4]/1 = −80."
+        },
+        {
+          "q": "[Final Review #1 · Q22] Tangent line to f(x) = sin x/(1 + cos x) at x = π/3:",
+          "choices": [
+            "y − √3/3 = (2/3)(x − π/3)",
+            "y − √3 = (2/3)(x − π/3)",
+            "y − √3/3 = (1/2)(x − π/3)",
+            "y − √3/3 = (4/3)(x − π/3)"
+          ],
+          "answer": 0,
+          "explanation": "f(π/3) = (√3/2)/(3/2) = √3/3. The quotient rule simplifies to f′ = 1/(1 + cos x), so f′(π/3) = 1/(3/2) = 2/3."
+        },
+        {
+          "q": "[Final Review #1 · Q23] Tangent line to f(x) = (x⁴ − x³ − 1)^(2/3) at x = 1:",
+          "choices": [
+            "y − 1 = −(2/3)(x − 1)",
+            "y − 1 = (2/3)(x − 1)",
+            "y + 1 = −(2/3)(x − 1)",
+            "y − 1 = −2(x − 1)"
+          ],
+          "answer": 0,
+          "explanation": "f(1) = (−1)^(2/3) = 1. f′ = (2/3)(x⁴ − x³ − 1)^(−1/3)(4x³ − 3x²), and at 1 that is (2/3)(−1)(1) = −2/3, since the cube root of −1 is −1."
+        },
+        {
+          "q": "[Final Review #1 · Q24] Tangent line to xy + x²y² = 5 at (2, 1):",
+          "choices": [
+            "y − 1 = −2(x − 2)",
+            "y − 1 = (1/2)(x − 2)",
+            "y − 1 = −(5/2)(x − 2)",
+            "y − 1 = −(1/2)(x − 2)"
+          ],
+          "answer": 3,
+          "explanation": "Implicit: y + xy′ + 2xy² + 2x²yy′ = 0, so y′ = −(y + 2xy²)/(x + 2x²y). At (2, 1): −(1 + 4)/(2 + 8) = −1/2. (Note: (2, 1) actually makes the left side 6, so the printed ‘= 5’ is probably a typo. The constant doesn’t change y′.)"
+        },
+        {
+          "q": "[Final Review #2 · Q3] Tangent line to f(x) = (x² + 3)/(2x) at (1, 2):",
+          "choices": [
+            "y − 2 = −(x − 1)",
+            "y − 2 = (x − 1)",
+            "y − 2 = 2(x − 1)",
+            "y − 2 = −2(x − 1)"
+          ],
+          "answer": 0,
+          "explanation": "Split it: f = x/2 + 3/(2x), so f′ = 1/2 − 3/(2x²). f′(1) = 1/2 − 3/2 = −1."
+        },
+        {
+          "q": "[Final Review #3 · Q7] Tangent line to y = x/(x² + 6) at (2, 0.2):",
+          "choices": [
+            "y − 0.2 = (1/10)(x − 2)",
+            "y − 0.2 = −(1/50)(x − 2)",
+            "y − 0.2 = (1/5)(x − 2)",
+            "y − 0.2 = (1/50)(x − 2)"
+          ],
+          "answer": 3,
+          "explanation": "y′ = [(x² + 6) − x(2x)]/(x² + 6)² = (6 − x²)/(x² + 6)². At 2: 2/100 = 1/50."
+        },
+        {
+          "q": "[Final Review #3 · Q14] Tangent line to y = 3x² at (−3, 27):",
+          "choices": [
+            "y − 27 = 18(x + 3)",
+            "y + 27 = −18(x − 3)",
+            "y − 27 = −18(x + 3)",
+            "y − 27 = −9(x + 3)"
+          ],
+          "answer": 2,
+          "explanation": "y′ = 6x, so the slope at −3 is −18. Point-slope with (−3, 27): y − 27 = −18(x − (−3))."
+        },
+        {
+          "q": "[Final Review #1 · Q30] Linearization of f(x) = 1/x at a = 2:",
+          "choices": [
+            "L(x) = (4 − x)/4",
+            "L(x) = x/4",
+            "L(x) = 1 − x/2",
+            "L(x) = (2 − x)/4"
+          ],
+          "answer": 0,
+          "explanation": "L(x) = f(a) + f′(a)(x − a). f(2) = 1/2 and f′(2) = −1/4, so L = 1/2 − (1/4)(x − 2) = 1 − x/4 = (4 − x)/4."
+        },
+        {
+          "q": "[Final Review #1 · Q31] Linearization of f(x) = x²/(x − 3) at a = 4:",
+          "choices": [
+            "L(x) = 16 − 8x",
+            "L(x) = 8x − 16",
+            "L(x) = 48 + 8x",
+            "L(x) = 48 − 8x"
+          ],
+          "answer": 3,
+          "explanation": "f(4) = 16. f′ = (x² − 6x)/(x − 3)², so f′(4) = −8. L = 16 − 8(x − 4) = 48 − 8x."
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "name": "Particle Motion & Antiderivatives",
+      "priority": false,
+      "questions": [
+        {
+          "q": "[Final Review #1 · Q25a] h(t) = 4t⁻³ + 3t² (meters). Find v(1) and a(1).",
+          "choices": [
+            "v = 7 m/s, a = −6 m/s²",
+            "v = 6 m/s, a = 54 m/s²",
+            "v = −6 m/s, a = 54 m/s²",
+            "v = −6 m/s, a = 42 m/s²"
+          ],
+          "answer": 2,
+          "explanation": "v = h′ = −12t⁻⁴ + 6t, so v(1) = −6. a = v′ = 48t⁻⁵ + 6, so a(1) = 54. (7 is h(1), the position.)"
+        },
+        {
+          "q": "[Final Review #1 · Q25b] Using part (a), at t = 1 the object is:",
+          "choices": [
+            "Speeding up, because a > 0",
+            "Speeding up, because v and a are both nonzero",
+            "Slowing down, because v and a have opposite signs",
+            "Slowing down, because v < 0"
+          ],
+          "answer": 2,
+          "explanation": "Speed increases when v and a have the SAME sign and decreases when they have opposite signs. Here v = −6 and a = +54, so it is slowing down."
+        },
+        {
+          "q": "[Final Review #2 · Q7] s(t) = 2 − 2sin t. Find v and a at t = π/4.",
+          "choices": [
+            "v = √2, a = −√2",
+            "v = −√2, a = −√2",
+            "v = 2 − √2, a = √2",
+            "v = −√2, a = √2"
+          ],
+          "answer": 3,
+          "explanation": "v = −2cos t, so v(π/4) = −2(√2/2) = −√2. a = 2sin t, so a(π/4) = √2."
+        },
+        {
+          "q": "[Final Review #3 · Q12] s(t) = t² − 5t − 3. v(6) = ?",
+          "choices": [
+            "3",
+            "2",
+            "7",
+            "17"
+          ],
+          "answer": 2,
+          "explanation": "v = 2t − 5, so v(6) = 7. (s(6) = 3 is the position, and 2 is the acceleration.)"
+        },
+        {
+          "q": "[Ch 4 Review #1 · Q12] a(t) = 3/√t, v(4) = 20, x(4) = 7. Find x(t).",
+          "choices": [
+            "x(t) = 4t^(3/2) + 8t + 7",
+            "x(t) = 4t^(3/2) + 20t − 105",
+            "x(t) = 6√t + 8",
+            "x(t) = 4t^(3/2) + 8t − 57"
+          ],
+          "answer": 3,
+          "explanation": "v = ∫3t^(−1/2)dt = 6√t + C, and v(4) = 12 + C = 20 gives C = 8. Then x = ∫(6√t + 8)dt = 4t^(3/2) + 8t + D, and x(4) = 32 + 32 + D = 7 gives D = −57. 6√t + 8 is v(t), not x(t)."
+        },
+        {
+          "q": "[Ch 4 Review #1 · Q13] Maximum height on [−1/2, 4] for s(x) = x³ − 3x² + 1:",
+          "choices": [
+            "1",
+            "1/8",
+            "17",
+            "−3"
+          ],
+          "answer": 2,
+          "explanation": "Closed Interval Method: s′ = 3x² − 6x = 0 gives x = 0, 2. Check s(−1/2) = 1/8, s(0) = 1, s(2) = −3, s(4) = 17. The biggest value is 17, at the endpoint, which is why you always check endpoints."
+        },
+        {
+          "q": "[Ch 4 Review #1 · Q14] v(t) = 3t² − 12t + 5 m/s. Maximum velocity on [0, 3]:",
+          "choices": [
+            "7 m/s",
+            "−4 m/s",
+            "5 m/s",
+            "−7 m/s"
+          ],
+          "answer": 2,
+          "explanation": "v′ = 6t − 12 = 0 gives t = 2. Check v(0) = 5, v(2) = −7, v(3) = −4. The max velocity is 5. (7 would be the max SPEED |v|, a different question. Ch 4 Review #3 Q2 uses the same numbers.)"
+        },
+        {
+          "q": "[Ch 4 Review #3 · Q10] s(t) = 10sin t − 10cos t. Maximum velocity:",
+          "choices": [
+            "10",
+            "20",
+            "10√2",
+            "0"
+          ],
+          "answer": 2,
+          "explanation": "v = 10cos t + 10sin t. v′ = −10sin t + 10cos t = 0 gives tan t = 1, so t = π/4, and v(π/4) = 10(√2/2) + 10(√2/2) = 10√2."
+        },
+        {
+          "q": "[Ch 4 Review #3 · Q12] a(t) = 4 − 6t + 40t³, v(0) = 1, s(0) = 2. Find s(t).",
+          "choices": [
+            "s(t) = 2t⁵ − t³ + 2t² + 2",
+            "s(t) = 10t⁵ − 3t³ + 2t² + t + 2",
+            "s(t) = 2t⁵ − t³ + 2t² + 2t + 1",
+            "s(t) = 2t⁵ − t³ + 2t² + t + 2"
+          ],
+          "answer": 3,
+          "explanation": "v = 4t − 3t² + 10t⁴ + 1 (C = v(0) = 1). Then s = 2t² − t³ + 2t⁵ + t + 2 (D = s(0) = 2). Integrate twice and use each initial condition once."
+        },
+        {
+          "q": "[Ch 4 Review #1 · Q16] f″(x) = 20x³ + 12x² + 4, f(0) = 8, f(1) = 5. Find f(2).",
+          "choices": [
+            "50",
+            "64",
+            "46",
+            "58"
+          ],
+          "answer": 0,
+          "explanation": "f′ = 5x⁴ + 4x³ + 4x + C and f = x⁵ + x⁴ + 2x² + Cx + D. f(0) = 8 gives D = 8. f(1) = 1 + 1 + 2 + C + 8 = 5 gives C = −7. f(2) = 32 + 16 + 8 − 14 + 8 = 50."
+        },
+        {
+          "q": "[Ch 4 Review #3 · Q15] f′(x) = 1 − 6x, f(0) = 8. f(−1) = ?",
+          "choices": [
+            "4",
+            "10",
+            "12",
+            "2"
+          ],
+          "answer": 0,
+          "explanation": "f = x − 3x² + C with C = 8. f(−1) = −1 − 3 + 8 = 4."
+        },
+        {
+          "q": "[From your Grok study chat] ∫(3cos x − 2sin x + sec²x)dx = ?",
+          "choices": [
+            "3sin x − 2cos x + tan x + C",
+            "−3sin x + 2cos x + tan x + C",
+            "3sin x + 2cos x + tan x + C",
+            "3sin x + 2cos x + sec x tan x + C"
+          ],
+          "answer": 2,
+          "explanation": "∫cos = sin, ∫sin = −cos (so −2sin x integrates to +2cos x), and ∫sec² = tan. Always add + C."
+        }
+      ]
+    },
+    {
+      "id": "related",
+      "name": "Related Rates",
+      "priority": true,
+      "questions": [
+        {
+          "q": "[Final Review #1 · Q41] A sphere's radius grows at dr/dt = 30 cm/min. Find dV/dt when r = 15 cm.",
+          "choices": [
+            "900π cm³/min",
+            "6750π cm³/min",
+            "13500π cm³/min",
+            "27000π cm³/min"
+          ],
+          "answer": 3,
+          "explanation": "V = (4/3)πr³, so dV/dt = 4πr²·dr/dt = 4π(225)(30) = 27000π. Differentiate first, then plug in r."
+        },
+        {
+          "q": "[Final Review #1 · Q42] Same sphere (r = 0 at t = 0, dr/dt = 30 cm/min). Find dV/dt at t = 2 min.",
+          "choices": [
+            "27000π cm³/min",
+            "432000π cm³/min",
+            "480π cm³/min",
+            "108000π cm³/min"
+          ],
+          "answer": 1,
+          "explanation": "At t = 2, r = 30·2 = 60 cm. dV/dt = 4π(60)²(30) = 432000π. The 480π trap plugs t into r."
+        },
+        {
+          "q": "[Final Review #1 · Q43] Same sphere. Find dA/dt (surface area) when r = 40 cm.",
+          "choices": [
+            "9600π cm²/min",
+            "2400π cm²/min",
+            "4800π cm²/min",
+            "192000π cm²/min"
+          ],
+          "answer": 0,
+          "explanation": "A = 4πr², so dA/dt = 8πr·dr/dt = 8π(40)(30) = 9600π."
+        },
+        {
+          "q": "[Final Review #2 · Q10] A cruiser is 0.6 mi north of an intersection, driving toward it at 60 mph. A car is 0.8 mi east. The distance between them is increasing at 20 mph. How fast is the car going?",
+          "choices": [
+            "20 mph",
+            "80 mph",
+            "70 mph",
+            "75 mph"
+          ],
+          "answer": 2,
+          "explanation": "z² = x² + y², so z·z′ = x·x′ + y·y′. Here z = 1, y′ = −60 (toward the intersection) and z′ = 20: 1(20) = 0.8x′ + 0.6(−60), so 0.8x′ = 56 and x′ = 70 mph."
+        },
+        {
+          "q": "[Final Review #2 · Q11] A conical tank (point down) has height 10 ft and radius 5 ft. Water flows in at 9 ft³/min. dh/dt when h = 6 ft?",
+          "choices": [
+            "1/(4π) ft/min",
+            "1/π ft/min",
+            "4/π ft/min",
+            "9/(100π) ft/min"
+          ],
+          "answer": 1,
+          "explanation": "Similar triangles: r = h/2, so V = (1/3)π(h/2)²h = πh³/12. dV/dt = (πh²/4)dh/dt, and 9 = (36π/4)dh/dt gives dh/dt = 1/π. Eliminate r BEFORE differentiating."
+        },
+        {
+          "q": "[Final Review #3 · Q16] Two cars leave the same point, one south at 25 mph and one west at 53 mph. How fast is the distance between them increasing at t = 4 h?",
+          "choices": [
+            "≈ 58.600 mph",
+            "78 mph",
+            "28 mph",
+            "≈ 234.4 mph"
+          ],
+          "answer": 0,
+          "explanation": "At 4 h: 100 mi S and 212 mi W, so z = √(100² + 212²) ≈ 234.41. z′ = (x·x′ + y·y′)/z = (100·25 + 212·53)/234.41 ≈ 58.600 mph. (234.4 is the distance, not the rate.)"
+        }
+      ]
+    },
+    {
+      "id": "mvt",
+      "name": "Mean Value Theorem & Rolle's Theorem",
+      "priority": true,
+      "questions": [
+        {
+          "q": "[Final Review #1 · Q26] Find c guaranteed by the MVT for y = x/(x + 2) on [1, 4].",
+          "choices": [
+            "c = −2 − 3√2",
+            "c = −2 + 3√2",
+            "c = 3√2",
+            "c = 1/9"
+          ],
+          "answer": 1,
+          "explanation": "Secant slope: (2/3 − 1/3)/3 = 1/9. y′ = 2/(x + 2)² = 1/9 gives (x + 2)² = 18, so x = −2 ± 3√2. Only −2 + 3√2 ≈ 2.24 lies in (1, 4). 1/9 is the slope, not c."
+        },
+        {
+          "q": "[Final Review #1 · Q27] Find c guaranteed by the MVT for y = cos x − sin x on [0, 2π].",
+          "choices": [
+            "c = π/4 and 5π/4",
+            "c = π/2 and 3π/2",
+            "c = 3π/4 and 7π/4",
+            "c = 3π/4 only"
+          ],
+          "answer": 2,
+          "explanation": "The secant slope is (1 − 1)/(2π) = 0. y′ = −sin x − cos x = 0 gives tan x = −1, so x = 3π/4 and 7π/4, both in (0, 2π)."
+        },
+        {
+          "q": "[Final Review #1 · Q28] Find c guaranteed by Rolle's Theorem for y = x + 1/x on [1/2, 2].",
+          "choices": [
+            "c = 1",
+            "c = ±1",
+            "c = 5/4",
+            "c = 1/2"
+          ],
+          "answer": 0,
+          "explanation": "Check: f(1/2) = f(2) = 5/2. y′ = 1 − 1/x² = 0 gives x = ±1, and only x = 1 is inside (1/2, 2)."
+        },
+        {
+          "q": "[Final Review #1 · Q29] Find c guaranteed by Rolle's Theorem for y = sin x on [π/4, 3π/4].",
+          "choices": [
+            "c = π/4",
+            "c = 3π/4",
+            "c = π/2",
+            "c = π"
+          ],
+          "answer": 2,
+          "explanation": "sin(π/4) = sin(3π/4). cos x = 0 gives π/2, which is inside the interval."
+        },
+        {
+          "q": "[Ch 4 Review #1 · Q2] How many values of c satisfy the MVT for f(x) = x³ + 1 on [−1, 1]?",
+          "choices": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": 2,
+          "explanation": "Secant slope: (2 − 0)/2 = 1. 3c² = 1 gives c = ±1/√3 ≈ ±0.577. Both are in (−1, 1)."
+        },
+        {
+          "q": "[Ch 4 Review #1 · Q3] Find c from Rolle's Theorem for f(x) = x³ − 3x² + 2 on [0, 3].",
+          "choices": [
+            "c = 0 and c = 2",
+            "c = 0",
+            "c = 3/2",
+            "c = 2"
+          ],
+          "answer": 3,
+          "explanation": "f(0) = f(3) = 2. f′ = 3x² − 6x = 3x(x − 2) = 0 gives x = 0 or 2. c must be strictly inside (0, 3), so c = 2."
+        },
+        {
+          "q": "[Ch 4 Review #3 · Q4] MVT for f(x) = 3x² + 2x + 5 on [−1, 1]: c = ?",
+          "choices": [
+            "c = 0",
+            "c = 1/3",
+            "c = 2/3",
+            "c = −1/3"
+          ],
+          "answer": 0,
+          "explanation": "Secant: (10 − 6)/2 = 2. f′ = 6c + 2 = 2 gives c = 0."
+        },
+        {
+          "q": "[Ch 4 Review #3 · Q5] Rolle's Theorem for f(x) = 5 − 12x + 3x² on [1, 3]: c = ?",
+          "choices": [
+            "c = 2",
+            "c = 1",
+            "c = 3/2",
+            "c = 1 and c = 3"
+          ],
+          "answer": 0,
+          "explanation": "f(1) = f(3) = −4. f′ = −12 + 6x = 0 gives c = 2. (Review 4.1-4.5 Q3 uses the same function, 3x² − 12x + 5.)"
+        },
+        {
+          "q": "[Review 4.1-4.5 · Q4] MVT for f(x) = x³ + x − 1 on [0, 2] (exact): c = ?",
+          "choices": [
+            "c = ±2√3/3",
+            "c = 2√3/3",
+            "c = √(5/3)",
+            "c = 4/3"
+          ],
+          "answer": 1,
+          "explanation": "Secant: (9 − (−1))/2 = 5. 3c² + 1 = 5 gives c² = 4/3, so c = ±2/√3. Only +2√3/3 ≈ 1.15 is in (0, 2)."
+        },
+        {
+          "q": "[Your Grok study chat] To find c in Rolle's Theorem, you set:",
+          "choices": [
+            "f(c) = 0",
+            "f′(c) = f(b) − f(a)",
+            "f″(c) = 0",
+            "f′(c) = 0"
+          ],
+          "answer": 3,
+          "explanation": "Rolle's Theorem is the MVT with f(a) = f(b), so the secant slope is 0 and you solve f′(c) = 0. Keep only solutions strictly inside (a, b)."
+        },
+        {
+          "q": "[Concept, Stewart 4.2] Which hypothesis does Rolle's Theorem need that the MVT does not?",
+          "choices": [
+            "f continuous on [a, b]",
+            "f(a) = f(b)",
+            "f differentiable on (a, b)",
+            "f′(c) = 0"
+          ],
+          "answer": 1,
+          "explanation": "Both theorems need continuity on [a, b] and differentiability on (a, b). Rolle's also needs f(a) = f(b). f′(c) = 0 is the conclusion, not a hypothesis."
+        },
+        {
+          "q": "[Weekend Practice Packet · Q4] f is continuous on [a, b], differentiable on (a, b), and f′(c) = 0 for some c in (a, b). Must f(a) = f(b)?",
+          "choices": [
+            "Yes, by Rolle's Theorem",
+            "Yes, by the Mean Value Theorem",
+            "Only if f is a polynomial",
+            "No. That is the converse of Rolle's Theorem, which is false"
+          ],
+          "answer": 3,
+          "explanation": "Counterexample: f(x) = x³ − 3x on [0, 3]. f′(1) = 0, but f(0) = 0 and f(3) = 18."
+        }
+      ]
+    },
+    {
+      "id": "extrema",
+      "name": "Extrema, Concavity & Curve Analysis",
+      "priority": true,
+      "questions": [
+        {
+          "q": "[Final Review #1 · Q34] f(x) = 6x − x²: increasing/decreasing and relative extrema?",
+          "choices": [
+            "Inc (3, ∞), dec (−∞, 3), rel min at x = 3",
+            "Inc (−∞, 3), dec (3, ∞), rel min at x = 3",
+            "Inc (−∞, 3), dec (3, ∞), rel max at x = 3",
+            "Inc (−∞, 6), dec (6, ∞), rel max at x = 6"
+          ],
+          "answer": 2,
+          "explanation": "f′ = 6 − 2x = 0 gives x = 3. f′ > 0 to the left and f′ < 0 to the right. f′ changes + to −, so it's a relative max."
+        },
+        {
+          "q": "[Final Review #1 · Q35] f(x) = x³ − 12x² + 21x: relative extrema?",
+          "choices": [
+            "Rel max at x = 7, rel min at x = 1",
+            "Rel max at x = 1, rel min at x = 7",
+            "Rel max at x = −1, rel min at x = −7",
+            "Rel min at x = 1 and x = 7"
+          ],
+          "answer": 1,
+          "explanation": "f′ = 3x² − 24x + 21 = 3(x − 1)(x − 7). Sign chart: + | − | +. That makes it increasing on (−∞, 1) ∪ (7, ∞) and decreasing on (1, 7), so max at 1 and min at 7."
+        },
+        {
+          "q": "[Final Review #1 · Q36] f(x) = (1/3)x³ + x² + 3x: concavity and inflection point?",
+          "choices": [
+            "CU (−∞, −1), CD (−1, ∞), IP at x = −1",
+            "CU (−1, ∞), CD (−∞, −1), IP at x = −1",
+            "CU (1, ∞), CD (−∞, 1), IP at x = 1",
+            "Always concave up, no inflection point"
+          ],
+          "answer": 1,
+          "explanation": "f″ = 2x + 2 = 0 gives x = −1. f″ < 0 to the left and > 0 to the right. The sign changes, so x = −1 is an inflection point."
+        },
+        {
+          "q": "[Final Review #1 · Q37] f(x) = 7x⁴ − 6x² + 1: inflection points at x = ?",
+          "choices": [
+            "x = 0 only",
+            "x = ±√7",
+            "x = ±√(3/7)",
+            "x = ±√7/7"
+          ],
+          "answer": 3,
+          "explanation": "f″ = 84x² − 12 = 0 gives x² = 1/7, so x = ±1/√7 = ±√7/7. CU for |x| > √7/7, CD for |x| < √7/7. (±√(3/7) are the critical numbers from f′, not inflection points.)"
+        },
+        {
+          "q": "[Final Review #1 · Q38] Absolute max/min of y = 2x² + 4x + 5 on [−2, 2]:",
+          "choices": [
+            "Max 21, min 5",
+            "Max 5, min 3",
+            "Max 21, min 3",
+            "Max 13, min 3"
+          ],
+          "answer": 2,
+          "explanation": "Critical number: 4x + 4 = 0 gives x = −1. Check y(−2) = 5, y(−1) = 3, y(2) = 21. Max 21, min 3."
+        },
+        {
+          "q": "[Final Review #1 · Q39] Absolute max/min of y = x + sin x on [0, 2π]:",
+          "choices": [
+            "Max π at x = π, min 0 at x = 0",
+            "Max 2π + 1, min −1",
+            "Max 2π at x = 2π, min 0 at x = 0",
+            "No absolute max, because y′(π) = 0"
+          ],
+          "answer": 2,
+          "explanation": "y′ = 1 + cos x ≥ 0, so y never decreases. x = π is a critical number but not an extremum. Check the endpoints: y(0) = 0 and y(2π) = 2π."
+        },
+        {
+          "q": "[Final Review #2 · Q8] Local extrema of f(x) = x√(8 − x²) (interior):",
+          "choices": [
+            "Local max (2, 4), local min (−2, 4)",
+            "Local max (2, 4), local min (−2, −4)",
+            "Local max (−2, −4), local min (2, 4)",
+            "Local max (√8, 0), local min (0, 0)"
+          ],
+          "answer": 1,
+          "explanation": "f′ = (8 − 2x²)/√(8 − x²) = 0 gives x = ±2. f(2) = 2·2 = 4 and f(−2) = −2·2 = −4. The key prints (−2, 4), but f(−2) = −4, so that's a typo. The key also counts the endpoints (−√8, 0) as a local max and (√8, 0) as a local min."
+        },
+        {
+          "q": "[Final Review #2 · Q9] Absolute max/min of f(x) = x^(2/3) on [−2, 3]:",
+          "choices": [
+            "Max ∛9 at x = 3, min 0 at x = 0",
+            "Max ∛4 at x = −2, min 0 at x = 0",
+            "Max ∛9 at x = 3, min ∛4 at x = −2",
+            "No absolute min, because f′(0) is undefined"
+          ],
+          "answer": 0,
+          "explanation": "f′ = (2/3)x^(−1/3) is undefined at x = 0. That makes x = 0 a critical number, and it counts. f(−2) = ∛4 ≈ 1.59, f(0) = 0, f(3) = ∛9 ≈ 2.08."
+        },
+        {
+          "q": "[Final Review #2 · Q13] f(x) = 2x³ − 14x² + 22x − 5: where is f decreasing, and where is it concave up?",
+          "choices": [
+            "Dec (1, 11/3); CU (7/3, ∞)",
+            "Dec (−∞, 1) ∪ (11/3, ∞); CU (7/3, ∞)",
+            "Dec (1, 11/3); CU (−∞, 7/3)",
+            "Dec (7/3, ∞); CU (1, 11/3)"
+          ],
+          "answer": 0,
+          "explanation": "f′ = 6x² − 28x + 22 = 2(3x − 11)(x − 1), so it is negative between 1 and 11/3. f″ = 12x − 28 > 0 for x > 7/3."
+        },
+        {
+          "q": "[Final Review #3 · Q13] Local extrema of f(x) = (x − 1)(x + 2)²:",
+          "choices": [
+            "Local max (0, −4), local min (−2, 0)",
+            "Local max (1, 0), local min (−2, 0)",
+            "Local min (−2, 0) and (0, −4)",
+            "Local max (−2, 0), local min (0, −4)"
+          ],
+          "answer": 3,
+          "explanation": "f′ = (x + 2)² + 2(x − 1)(x + 2) = 3x(x + 2). Sign chart: + | − | +, so max at −2 and min at 0. The key prints these swapped. f(−2) = 0 > f(0) = −4, which confirms it."
+        },
+        {
+          "q": "[Final Review #3 · Q15] Absolute max/min of f(x) = (3x − 6)²(x + 2) on [−3, 3]:",
+          "choices": [
+            "Max 45 at x = 3, min 0 at x = 2",
+            "Max 256/3 at x = −2/3, min 0 at x = 2",
+            "Max 256/3 at x = −2/3, min −225 at x = −3",
+            "Max 45 at x = 3, min −225 at x = −3"
+          ],
+          "answer": 2,
+          "explanation": "f′ = (3x − 6)(9x + 6), so the critical numbers are 2 and −2/3. Check f(−3) = −225, f(−2/3) = 256/3 ≈ 85.33, f(2) = 0, f(3) = 45."
+        },
+        {
+          "q": "[Final Review #3 · Q18] Inflection point of f(x) = 2x³ + 4x² − x − 2 at x = ?",
+          "choices": [
+            "x = 2/3",
+            "x = −4/3",
+            "x = −2/3",
+            "x = −2/3 and x = 0"
+          ],
+          "answer": 2,
+          "explanation": "f″ = 12x + 8 = 0 gives x = −2/3, and f″ changes sign there."
+        },
+        {
+          "q": "[Ch 4 Review #1 · Q1] Absolute minimum of f(x) = x² − 3x⁴ on [−1, 1]:",
+          "choices": [
+            "0",
+            "−2",
+            "1/12",
+            "−1"
+          ],
+          "answer": 1,
+          "explanation": "f′ = 2x − 12x³ = 2x(1 − 6x²), so the critical numbers are 0 and ±1/√6. Values: f(0) = 0, f(±1/√6) = 1/12, f(±1) = −2. The minimum is at the endpoints."
+        },
+        {
+          "q": "[Ch 4 Review #1 · Q4] x-coordinates of the inflection points of f(x) = x/(x² + 1):",
+          "choices": [
+            "x = ±1",
+            "x = 0, ±√3",
+            "x = 0 only",
+            "x = ±√3 only"
+          ],
+          "answer": 1,
+          "explanation": "f′ = (1 − x²)/(x² + 1)² and f″ = 2x(x² − 3)/(x² + 1)³. f″ changes sign at 0 and ±√3. (±1 are the extrema.)"
+        },
+        {
+          "q": "[Ch 4 Review #1 · Q5] f(x) = x³ + 3x² + 4 is increasing on:",
+          "choices": [
+            "(−∞, −2) ∪ (0, ∞)",
+            "(−2, 0)",
+            "(0, ∞) only",
+            "(−∞, 0)"
+          ],
+          "answer": 0,
+          "explanation": "f′ = 3x(x + 2) > 0 outside the roots −2 and 0."
+        },
+        {
+          "q": "[Ch 4 Review #1 · Q6] Inflection points of f(x) = x³(x + 4):",
+          "choices": [
+            "(−3, −27) and (0, 0)",
+            "(−2, −16) and (0, 0)",
+            "(0, 0) only",
+            "(−2, 16) and (0, 0)"
+          ],
+          "answer": 1,
+          "explanation": "f = x⁴ + 4x³ and f″ = 12x² + 24x = 12x(x + 2), which changes sign at −2 and 0. Get the y-values from the ORIGINAL f: f(−2) = −8·2 = −16. CU (−∞, −2) ∪ (0, ∞), CD (−2, 0)."
+        },
+        {
+          "q": "[Ch 4 Review #3 · Q1] When does f(x) = 200 + 8x³ + x⁴ have inflection points?",
+          "choices": [
+            "x = −4 and x = 0",
+            "x = −6 and x = 0",
+            "x = 0 only",
+            "x = −4 only"
+          ],
+          "answer": 0,
+          "explanation": "f″ = 48x + 12x² = 12x(x + 4), which changes sign at both −4 and 0. (−6 and 0 come from f′ = 4x²(x + 6).)"
+        },
+        {
+          "q": "[Ch 4 Review #3 · Q3] When is f(x) = 2x³ − 3x² − 12x decreasing?",
+          "choices": [
+            "(−1, 2)",
+            "(−∞, −1) ∪ (2, ∞)",
+            "(−2, 1)",
+            "(−1, ∞)"
+          ],
+          "answer": 0,
+          "explanation": "f′ = 6x² − 6x − 12 = 6(x − 2)(x + 1) < 0 between the roots."
+        },
+        {
+          "q": "[Ch 4 Review #3 · Q6] What k gives f(x) = 2x² + k/x an inflection point at x = −1?",
+          "choices": [
+            "k = −2",
+            "k = 4",
+            "k = 2",
+            "k = 1/2"
+          ],
+          "answer": 2,
+          "explanation": "f″ = 4 + 2k/x³. At x = −1: 4 − 2k = 0, so k = 2. Check: f″ = 4 + 4/x³ does change sign at −1."
+        },
+        {
+          "q": "[Ch 4 Review #3 · Q11] If f′(x) = x² + x − 12, f has a local min at:",
+          "choices": [
+            "x = −4",
+            "x = −4 and x = 3",
+            "x = −1/2",
+            "x = 3"
+          ],
+          "answer": 3,
+          "explanation": "f′ = (x + 4)(x − 3) is + | − | +. It changes − to + at x = 3, so that's a local min (a local max at −4)."
+        },
+        {
+          "q": "[Review 4.1-4.5 · Q1] Absolute max/min of f(x) = 3x² − 12x + 5 on [0, 3]:",
+          "choices": [
+            "Max −4, min −7",
+            "Max 5, min −7",
+            "Max 5, min −4",
+            "Max 12, min −7"
+          ],
+          "answer": 1,
+          "explanation": "f′ = 6x − 12 = 0 gives x = 2. f(0) = 5, f(2) = −7, f(3) = −4."
+        },
+        {
+          "q": "[Review 4.1-4.5 · Q2] Absolute max/min of f(x) = x/(x² + 1) on [0, 2]:",
+          "choices": [
+            "Max 2/5, min 0",
+            "Max 1/2, min 0",
+            "Max 1/2, min −1/2",
+            "Max 1/2, min 2/5"
+          ],
+          "answer": 1,
+          "explanation": "f′ = (1 − x²)/(x² + 1)² = 0 gives x = ±1, and only 1 is in the interval. f(0) = 0, f(1) = 1/2, f(2) = 2/5."
+        }
+      ]
+    },
+    {
+      "id": "fprime",
+      "name": "Reading f′ & ‘Given h′’ Problems (FRQ)",
+      "priority": true,
+      "questions": [
+        {
+          "q": "[Final Review #1 · Q40 idea] On a graph of f′, f has a relative MAX where:",
+          "choices": [
+            "f′ has a relative maximum",
+            "f′ changes from negative to positive",
+            "f′ touches 0 without changing sign",
+            "f′ changes from positive to negative"
+          ],
+          "answer": 3,
+          "explanation": "f′ > 0 means f is rising and f′ < 0 means f is falling. Rising then falling makes a peak. A max of the f′ GRAPH is an inflection point of f instead."
+        },
+        {
+          "q": "[Final Review #1 · Q40 idea] On a graph of f′, f has a relative MIN where:",
+          "choices": [
+            "f′ changes from positive to negative",
+            "f′ changes from negative to positive",
+            "f′ has a relative minimum",
+            "f′ is undefined"
+          ],
+          "answer": 1,
+          "explanation": "Falling then rising makes a valley. Justification sentence: ‘f′ changes from negative to positive at x = c, so f has a relative minimum there.’"
+        },
+        {
+          "q": "[Final Review #1 · Q40 idea] f is decreasing AND concave up where:",
+          "choices": [
+            "f′ is negative and decreasing",
+            "f′ is positive and increasing",
+            "f′ is negative and increasing",
+            "f′ is positive and decreasing"
+          ],
+          "answer": 2,
+          "explanation": "Decreasing means f′ < 0, so the f′ graph is below the axis. Concave up means f″ > 0, so the f′ graph is rising."
+        },
+        {
+          "q": "[Final Review #1 · Q40 idea] Inflection points of f occur where the graph of f′:",
+          "choices": [
+            "has a relative max or relative min",
+            "crosses the x-axis",
+            "is positive",
+            "is undefined at an endpoint"
+          ],
+          "answer": 0,
+          "explanation": "An inflection point is where f″ changes sign, meaning f′ switches from increasing to decreasing (or back). That's a peak or valley of f′. Where f′ crosses the axis, f has an extremum instead."
+        },
+        {
+          "q": "[Ch 4 Review #3 FRQ 1a · teacher focus] h′(x) = (x^(2/3) − 1)/x^(2/3), h(8) = 1. Where does h have a horizontal tangent?",
+          "choices": [
+            "x = −1 and x = 1",
+            "x = 0",
+            "x = 1 only",
+            "x = −1, 0 and 1"
+          ],
+          "answer": 0,
+          "explanation": "Horizontal tangent means h′ = 0, so the top is 0: x^(2/3) = 1, giving x = ±1. x = 0 makes h′ undefined, not 0."
+        },
+        {
+          "q": "[Ch 4 Review #3 FRQ 1b · teacher focus] Same h′. Critical point(s) of h′:",
+          "choices": [
+            "x = ±1",
+            "None",
+            "x = 0 only",
+            "x = 0 and x = ±1"
+          ],
+          "answer": 2,
+          "explanation": "Rewrite h′ = 1 − x^(−2/3). Then h″ = (2/3)x^(−5/3) = 2/(3x^(5/3)). It is never 0 and undefined at x = 0, so the only critical point of h′ is x = 0."
+        },
+        {
+          "q": "[Ch 4 Review #3 FRQ 1c · teacher focus] Same h′. Relative extrema of h:",
+          "choices": [
+            "Rel min at x = 0; rel max at x = −1 and x = 1",
+            "Rel min at x = 1 only",
+            "No rel max, because h′(0) is undefined",
+            "Rel max at x = 0; rel min at x = −1 and x = 1"
+          ],
+          "answer": 3,
+          "explanation": "Sign chart of h′: x < −1 negative, (−1, 0) positive, (0, 1) negative, x > 1 positive. So − to + at ±1 (mins) and + to − at 0 (max). h is continuous, so x = 0 still counts."
+        },
+        {
+          "q": "[Ch 4 Review #3 FRQ 1d · teacher focus] Same h′. h is concave up on:",
+          "choices": [
+            "(0, ∞)",
+            "(−∞, 0)",
+            "(1, ∞)",
+            "(−1, 1)"
+          ],
+          "answer": 0,
+          "explanation": "h″ = 2/(3x^(5/3)) > 0 when x > 0 and < 0 when x < 0."
+        },
+        {
+          "q": "[Ch 4 Review #3 FRQ 1e · teacher focus] Same h′. Tangent line to h at x = 8:",
+          "choices": [
+            "y − 1 = (1/4)(x − 8)",
+            "y − 8 = (3/4)(x − 1)",
+            "y − 1 = (3/4)(x − 8)",
+            "y − 1 = (7/8)(x − 8)"
+          ],
+          "answer": 2,
+          "explanation": "The point is (8, 1). The slope is h′(8) = 1 − 8^(−2/3) = 1 − 1/4 = 3/4, since 8^(2/3) = 4. So y = (3/4)x − 5."
+        },
+        {
+          "q": "[Ch 4 Review #3 FRQ 1f · teacher focus] Is that tangent line above or below h near x = 8?",
+          "choices": [
+            "Below, because h″(8) > 0 (concave up)",
+            "Above, because h′(8) > 0",
+            "Below, because h′(8) > 0",
+            "Above, because h is concave up"
+          ],
+          "answer": 0,
+          "explanation": "h″(8) = 2/(3·32) > 0, so h is concave up there. A concave-up curve sits above its tangent lines, which puts the tangent BELOW the curve."
+        },
+        {
+          "q": "[FRQ Guide (Grok project file) · P2] g′(x) = (x² − 4)/x², g(1) = 4. Tangent at x = 1, and its position:",
+          "choices": [
+            "y − 4 = −3(x − 1); above the curve, since g″(1) > 0",
+            "y − 4 = −3(x − 1); below the curve, since g″(1) = 8 > 0",
+            "y − 4 = 3(x − 1); below the curve",
+            "y − 1 = −3(x − 4); below the curve"
+          ],
+          "answer": 1,
+          "explanation": "g′ = 1 − 4/x², so g′(1) = −3. g″ = 8/x³, so g″(1) = 8 > 0, which means concave up and the tangent lies below the curve."
+        },
+        {
+          "q": "[Weekend Practice Packet · Q6] f′ is an upward parabola with vertex (1, −2) and zeros at x = −1 and 3. Where does f have a local max, and where is its inflection point?",
+          "choices": [
+            "Local max at x = 3; inflection at x = 1",
+            "Local max at x = 1; inflection at x = −1",
+            "Local max at x = −1; inflection at x = 3",
+            "Local max at x = −1; inflection at x = 1"
+          ],
+          "answer": 3,
+          "explanation": "f′ goes + to − at −1 (max) and − to + at 3 (min). f′ has its minimum (the vertex) at x = 1, so f″ changes sign there and that's the inflection point."
+        }
+      ]
+    },
+    {
+      "id": "optim",
+      "name": "Optimization",
+      "priority": true,
+      "questions": [
+        {
+          "q": "[Final Review #2 · Q12] Smallest perimeter of a rectangle with area 16 in²:",
+          "choices": [
+            "16 in (a 4 × 4 square)",
+            "20 in (2 × 8)",
+            "34 in (1 × 16)",
+            "32 in (8 × 8)"
+          ],
+          "answer": 0,
+          "explanation": "P = 2x + 2(16/x). P′ = 2 − 32/x² = 0 gives x = 4. P″ = 64/x³ > 0, so it's a min. P = 16."
+        },
+        {
+          "q": "[Final Review #2 · Q14] Points on y = x² + 1 closest to (0, 2):",
+          "choices": [
+            "(±√2/2, 3/2)",
+            "(0, 1)",
+            "(±1, 2)",
+            "(±√2/2, 1/2)"
+          ],
+          "answer": 0,
+          "explanation": "Minimize D = x² + (x² + 1 − 2)² = x⁴ − x² + 1. D′ = 4x³ − 2x = 0 gives x = 0 or ±1/√2. D(±1/√2) = 3/4 < D(0) = 1, and y = 1/2 + 1 = 3/2."
+        },
+        {
+          "q": "[Final Review #3 · Q17] Open-top box: V = 10 m³, length = 2 × width, base $13/m², sides $10/m². Cheapest cost:",
+          "choices": [
+            "≈ $250.90",
+            "≈ $167.27",
+            "≈ $229.87",
+            "≈ $83.63"
+          ],
+          "answer": 0,
+          "explanation": "Width w, length 2w, height h = 5/w². Cost = 13(2w²) + 10(2·2wh + 2·wh) = 26w² + 300/w. C′ = 52w − 300/w² = 0 gives w³ = 75/13, so w ≈ 1.794 and C ≈ 250.90."
+        },
+        {
+          "q": "[Final Review #3 · Q20] Point on y = 5x + 9 closest to the origin:",
+          "choices": [
+            "(0, 9)",
+            "(−9/5, 0)",
+            "(−45/26, −9/26)",
+            "(−45/26, 9/26)"
+          ],
+          "answer": 3,
+          "explanation": "Minimize D = x² + (5x + 9)². D′ = 2x + 10(5x + 9) = 52x + 90 = 0 gives x = −45/26, and y = 5(−45/26) + 9 = 9/26."
+        },
+        {
+          "q": "[Ch 4 Review #1 · Q11] Point on 6x + y = 9 closest to (−3, 1):",
+          "choices": [
+            "(3/2, 0)",
+            "(0, 9)",
+            "(45/37, −63/37)",
+            "(45/37, 63/37)"
+          ],
+          "answer": 3,
+          "explanation": "y = 9 − 6x. D = (x + 3)² + (8 − 6x)². D′ = 2(x + 3) − 12(8 − 6x) = 74x − 90 = 0 gives x = 45/37, and y = 9 − 270/37 = 63/37."
+        },
+        {
+          "q": "[Ch 4 Review #1 · Q17] Two numbers whose difference is 100 and whose product is a minimum:",
+          "choices": [
+            "100 and 0",
+            "50 and −50",
+            "75 and −25",
+            "50 and 50"
+          ],
+          "answer": 1,
+          "explanation": "Let the numbers be x and x − 100. P = x² − 100x, and P′ = 2x − 100 = 0 gives x = 50, so the other is −50. P = −2500, the minimum (P″ = 2 > 0)."
+        },
+        {
+          "q": "[Ch 4 Review #3 · Q8] x-coordinate of the point on y = 4x + 7 closest to the origin:",
+          "choices": [
+            "−7/4",
+            "−7/17",
+            "28/17",
+            "−28/17"
+          ],
+          "answer": 3,
+          "explanation": "D = x² + (4x + 7)². D′ = 2x + 8(4x + 7) = 34x + 56 = 0 gives x = −28/17."
+        },
+        {
+          "q": "[FRQ Guide (Grok project file) · P4] 2400 ft of fence, a rectangle along a river (no fence on the river side). Dimensions for max area:",
+          "choices": [
+            "800 ft × 800 ft",
+            "600 ft × 600 ft",
+            "1200 ft × 1200 ft",
+            "600 ft × 1200 ft"
+          ],
+          "answer": 3,
+          "explanation": "2x + y = 2400, so A = x(2400 − 2x). A′ = 2400 − 4x = 0 gives x = 600 and y = 1200. A″ = −4 < 0, so it's a max."
+        },
+        {
+          "q": "[Weekend Practice Packet · Q12] Two positive numbers with product 64 and minimum sum:",
+          "choices": [
+            "4 and 16",
+            "2 and 32",
+            "8 and 8",
+            "1 and 64"
+          ],
+          "answer": 2,
+          "explanation": "S = x + 64/x. S′ = 1 − 64/x² = 0 gives x = 8. S″ = 128/x³ > 0, so it's a min."
+        }
+      ]
+    },
+    {
+      "id": "newton",
+      "name": "Newton's Method & Antiderivative Basics",
+      "priority": false,
+      "questions": [
+        {
+          "q": "[Ch 4 Review #1 · Q18] Newton's method on x⁵ + 2 = 0 with x₁ = −1. x₂ = ?",
+          "choices": [
+            "−0.8",
+            "−1.2",
+            "−1.1",
+            "−1.25"
+          ],
+          "answer": 1,
+          "explanation": "x₂ = x₁ − f(x₁)/f′(x₁). f(−1) = 1 and f′ = 5x⁴, so f′(−1) = 5. x₂ = −1 − 1/5 = −1.2."
+        },
+        {
+          "q": "[Ch 4 Review #3 · Q17] Newton's method on x³ + 2x − 4 = 0 with x₁ = 1. x₂ = ?",
+          "choices": [
+            "4/5",
+            "5/4",
+            "7/5",
+            "6/5"
+          ],
+          "answer": 3,
+          "explanation": "f(1) = −1 and f′ = 3x² + 2, so f′(1) = 5. x₂ = 1 − (−1/5) = 6/5."
+        },
+        {
+          "q": "[Concept, Stewart 4.8] Newton's method can fail when:",
+          "choices": [
+            "f(xₙ) is close to 0",
+            "the root is negative",
+            "f is a polynomial",
+            "f′(xₙ) is 0 or close to 0 (a nearly horizontal tangent)"
+          ],
+          "answer": 3,
+          "explanation": "The tangent line is the update. If it is almost flat, it hits the x-axis far away, and if f′ = 0 you divide by zero."
+        },
+        {
+          "q": "[Weekend Practice Packet · Q15b] Most general antiderivative of g(x) = 3/√x − 2sin x:",
+          "choices": [
+            "6√x − 2cos x + C",
+            "6√x + 2cos x + C",
+            "(3/2)√x + 2cos x + C",
+            "−(3/2)x^(−3/2) − 2cos x + C"
+          ],
+          "answer": 1,
+          "explanation": "∫3x^(−1/2) = 3·x^(1/2)/(1/2) = 6√x. ∫−2sin x = +2cos x. Check by differentiating."
+        },
+        {
+          "q": "[Weekend Practice Packet · Q17] f″(x) = 12x² + 6x − 4, f′(0) = 3, f(0) = −2. Find f(x).",
+          "choices": [
+            "x⁴ + x³ − 2x² − 2x + 3",
+            "4x³ + 3x² − 4x + 3",
+            "x⁴ + x³ − 2x² + 3x − 2",
+            "x⁴ + x³ − 4x² + 3x − 2"
+          ],
+          "answer": 2,
+          "explanation": "f′ = 4x³ + 3x² − 4x + 3 (C₁ = 3). f = x⁴ + x³ − 2x² + 3x − 2 (C₂ = −2)."
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "deck": "Limits",
+      "term": "0/0 indeterminate form",
+      "definition": "Plugging in gives 0/0, which means the limit is NOT decided yet. Factor and cancel, rationalize with the conjugate, or combine fractions, then plug in again.",
+      "example": "lim x→2 (x² + x − 6)/(x² − x − 2) = 5/3 after cancelling (x − 2)."
+    },
+    {
+      "deck": "Limits",
+      "term": "Continuity (3-part definition)",
+      "definition": "f is continuous at c if (1) f(c) exists, (2) lim x→c f(x) exists (both one-sided limits agree), and (3) the limit equals f(c).",
+      "example": "x + 1 (x < 1), 1/x (x ≥ 1): left limit 2, right limit 1, so it's discontinuous."
+    },
+    {
+      "deck": "Limits",
+      "term": "Limits at infinity of rational functions",
+      "definition": "Compare degrees: bottom bigger → 0; equal → ratio of leading coefficients; top bigger → ±∞ (a slant asymptote if exactly one degree bigger).",
+      "example": "(12x³ − x + 2)/(1 + 4x² − 3x³) → 12/(−3) = −4."
+    },
+    {
+      "deck": "Limits",
+      "term": "√(x²) as x → −∞",
+      "definition": "√(x²) = |x|, and for negative x, |x| = −x. That's why the sign flips at −∞.",
+      "example": "lim x→−∞ (x + 2)/√(9x² + 1) = −1/3."
+    },
+    {
+      "deck": "Limits",
+      "term": "∞ − ∞ with a square root",
+      "definition": "Multiply by the conjugate to turn it into a fraction, then divide by the highest power.",
+      "example": "lim x→−∞ (x + √(x² + 2x)) = −1."
+    },
+    {
+      "deck": "Limits",
+      "term": "Hole vs vertical asymptote",
+      "definition": "A factor that cancels in the ORIGINAL f gives a hole (y-value from the simplified f). Denominator zeros that remain give vertical asymptotes.",
+      "example": "(x + 3)(x² − 4)/((x² − 9)(x + 4)): hole at x = −3, VAs at x = 3 and −4."
+    },
+    {
+      "deck": "Limits",
+      "term": "Limit definition of the derivative",
+      "definition": "f′(x) = lim h→0 [f(x + h) − f(x)]/h. When you see lim h→0 [f(a + h) − f(a)]/h, it's just f′(a).",
+      "example": "lim h→0 [3(2 + h)⁵ − 96]/h = 15·2⁴ = 240."
+    },
+    {
+      "deck": "Derivatives",
+      "term": "Product rule",
+      "definition": "(fg)′ = f′g + fg′. Use it only when two functions of x are multiplied. A constant times a function is just c·f′.",
+      "example": "(10 sin t)′ = 10cos t (no product rule)."
+    },
+    {
+      "deck": "Derivatives",
+      "term": "Quotient rule",
+      "definition": "(f/g)′ = (f′g − fg′)/g². The order matters (minus sign).",
+      "example": "((x + 2)/(2x − 4))′ = −8/(2x − 4)²."
+    },
+    {
+      "deck": "Derivatives",
+      "term": "Chain rule",
+      "definition": "Differentiate the outside, keep the inside, multiply by the inside's derivative. Repeat for each layer.",
+      "example": "cos³(12x) → 3cos²(12x)·(−sin 12x)·12."
+    },
+    {
+      "deck": "Derivatives",
+      "term": "Trig derivative cycle",
+      "definition": "sin → cos → −sin → −cos → sin. Also tan → sec², sec → sec·tan.",
+      "example": "y = sec x: y″ = sec³x + sec x tan²x."
+    },
+    {
+      "deck": "Derivatives",
+      "term": "Second derivative of a rational function",
+      "definition": "Quotient rule twice, OR rewrite with negative exponents and use the chain rule (often cleaner). Factor out common factors; don't expand.",
+      "example": "f = x/(x + 1) = 1 − (x + 1)⁻¹: f′ = (x + 1)⁻², f″ = −2(x + 1)⁻³."
+    },
+    {
+      "deck": "Derivatives",
+      "term": "Implicit differentiation",
+      "definition": "Differentiate both sides with respect to x; every y-term picks up y′ (chain rule). Collect the y′ terms on one side and factor.",
+      "example": "2y = x² + sin y ⇒ y′ = 2x/(2 − cos y)."
+    },
+    {
+      "deck": "Derivatives",
+      "term": "Linearization",
+      "definition": "L(x) = f(a) + f′(a)(x − a): the tangent line used to approximate f near a.",
+      "example": "1/x at a = 2: L = (4 − x)/4."
+    },
+    {
+      "deck": "Applications",
+      "term": "Related rates recipe",
+      "definition": "Draw and label, write the equation linking the quantities, differentiate with respect to t (every variable gets d/dt), THEN plug in the instant's numbers, solve.",
+      "example": "Cone: r = h/2 ⇒ V = πh³/12 ⇒ dh/dt = 1/π at h = 6."
+    },
+    {
+      "deck": "Applications",
+      "term": "Speeding up vs slowing down",
+      "definition": "Speeding up when v and a have the SAME sign; slowing down when they have opposite signs.",
+      "example": "v(1) = −6, a(1) = 54 ⇒ slowing down."
+    },
+    {
+      "deck": "Applications",
+      "term": "Optimization recipe",
+      "definition": "Primary equation (the thing to max/min) → constraint → one-variable function → domain → derivative = 0 → justify (1st/2nd derivative test or endpoints) → answer with units.",
+      "example": "Area 16 ⇒ P = 2x + 32/x ⇒ x = 4 ⇒ P = 16."
+    },
+    {
+      "deck": "Theorems",
+      "term": "Extreme Value Theorem",
+      "definition": "A function continuous on a CLOSED interval [a, b] has an absolute max and min there, at critical numbers or endpoints.",
+      "example": "y = x + sin x on [0, 2π]: max 2π at the endpoint."
+    },
+    {
+      "deck": "Theorems",
+      "term": "Closed Interval Method",
+      "definition": "1) Find critical numbers in (a, b). 2) Evaluate f at them AND at a and b. 3) Biggest = abs max, smallest = abs min. Forgetting endpoints is the #1 point loss.",
+      "example": "x² − 3x⁴ on [−1, 1]: min −2 at the endpoints."
+    },
+    {
+      "deck": "Theorems",
+      "term": "Mean Value Theorem",
+      "definition": "If f is continuous on [a, b] and differentiable on (a, b), some c in (a, b) has f′(c) = (f(b) − f(a))/(b − a): the tangent is parallel to the secant.",
+      "example": "x/(x + 2) on [1, 4]: c = −2 + 3√2."
+    },
+    {
+      "deck": "Theorems",
+      "term": "Rolle's Theorem",
+      "definition": "MVT plus f(a) = f(b), so the secant slope is 0 and you solve f′(c) = 0, keeping c strictly inside (a, b).",
+      "example": "x³ − 3x² + 2 on [0, 3]: c = 2 (not 0)."
+    },
+    {
+      "deck": "Theorems",
+      "term": "Converse of Rolle (false!)",
+      "definition": "f′(c) = 0 does NOT force f(a) = f(b).",
+      "example": "x³ − 3x on [0, 3]: f′(1) = 0 but f(0) ≠ f(3)."
+    },
+    {
+      "deck": "Theorems",
+      "term": "Critical number",
+      "definition": "An x in the DOMAIN where f′ = 0 or f′ is undefined. For a rational f′, set the numerator = 0; denominator zeros count only if f is defined there.",
+      "example": "x^(2/3) has a critical number at 0 (cusp)."
+    },
+    {
+      "deck": "Curve Analysis",
+      "term": "First Derivative Test",
+      "definition": "Make a sign chart of f′. + → − gives a rel max, − → + gives a rel min, no change gives neither.",
+      "example": "(x − 1)(x + 2)²: max (−2, 0), min (0, −4)."
+    },
+    {
+      "deck": "Curve Analysis",
+      "term": "Second Derivative Test",
+      "definition": "If f′(c) = 0: f″(c) > 0 is a min (cup), f″(c) < 0 is a max (cap), f″(c) = 0 means use the First Derivative Test.",
+      "example": "f = 6x − x², f″ = −2 < 0 ⇒ max at 3."
+    },
+    {
+      "deck": "Curve Analysis",
+      "term": "Inflection point",
+      "definition": "Where f″ changes sign. f″ = 0 is only a candidate; test both sides. The y-value comes from the ORIGINAL f.",
+      "example": "x³(x + 4): IPs (−2, −16) and (0, 0)."
+    },
+    {
+      "deck": "Curve Analysis",
+      "term": "Concavity vs tangent line",
+      "definition": "Concave up (f″ > 0): the curve is above its tangent, so the tangent line UNDER-estimates. Concave down: the tangent OVER-estimates.",
+      "example": "h″(8) > 0 ⇒ the tangent at x = 8 is below h."
+    },
+    {
+      "deck": "Curve Analysis",
+      "term": "Reading a graph of f′",
+      "definition": "f′ above the axis means f is increasing. f′ crossing + to − is a max of f. f′ rising means f is concave up. A peak or valley of f′ is an inflection point of f.",
+      "example": "f′ negative and rising ⇒ f is decreasing AND concave up."
+    },
+    {
+      "deck": "Curve Analysis",
+      "term": "FRQ justification sentence",
+      "definition": "Name the function, the sign change, and the conclusion.",
+      "example": "“f′ changes from positive to negative at x = 2, so f has a relative maximum at x = 2.”"
+    },
+    {
+      "deck": "Curve Analysis",
+      "term": "Curve sketching checklist (Stewart 4.5)",
+      "definition": "A domain, B intercepts, C symmetry, D asymptotes, E increasing/decreasing, F local max/min, G concavity and inflection points, H sketch.",
+      "example": "2x²/(x² − 1): VA x = ±1, HA y = 2, max (0, 0), no IP."
+    },
+    {
+      "deck": "Curve Analysis",
+      "term": "Teacher-focus ‘given h′’ order",
+      "definition": "a) horizontal tangent: h′ = 0. b) critical points of h′: h″ = 0 or undefined. c) extrema: sign chart of h′. d) concavity: sign of h″. e) tangent line: point plus h′(a). f) above or below: sign of h″(a).",
+      "example": "h′ = 1 − x^(−2/3): max at 0, mins at ±1, CU on (0, ∞)."
+    },
+    {
+      "deck": "Antiderivatives",
+      "term": "Basic antiderivatives",
+      "definition": "∫xⁿ = xⁿ⁺¹/(n + 1) + C (n ≠ −1). ∫cos = sin + C. ∫sin = −cos + C. ∫sec² = tan + C.",
+      "example": "∫(3cos x − 2sin x + sec²x)dx = 3sin x + 2cos x + tan x + C."
+    },
+    {
+      "deck": "Antiderivatives",
+      "term": "Initial conditions",
+      "definition": "Integrate once and use the first condition to find C. Integrate again and use the second condition. One constant per integration.",
+      "example": "a = 3/√t, v(4) = 20, x(4) = 7 ⇒ x = 4t^(3/2) + 8t − 57."
+    },
+    {
+      "deck": "Applications",
+      "term": "Newton's method",
+      "definition": "xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ). Follow the tangent line down to the x-axis. It fails if f′(xₙ) ≈ 0.",
+      "example": "x³ + 2x − 4, x₁ = 1 ⇒ x₂ = 6/5."
+    },
+    {
+      "deck": "Calculator",
+      "term": "nDeriv",
+      "definition": "MATH → 8: nDeriv(f(X), X, a) gives f′(a) numerically. nDeriv(Y1, X, X) graphs f′ (or f″ if Y1 is f′).",
+      "example": "nDeriv(Xsin(X), X, 3) = −2.829."
+    },
+    {
+      "deck": "Calculator",
+      "term": "Given f′: increasing intervals",
+      "definition": "Graph f′ and find its zeros. f increases where the graph of f′ is above the x-axis.",
+      "example": "f′ = x² + 6.5sin x ⇒ f decreasing on (−2.249, 0)."
+    },
+    {
+      "deck": "Calculator",
+      "term": "Given f′: inflection points",
+      "definition": "Inflection points of f = sign changes of f″ = turning points (max/min) of the graph of f′.",
+      "example": "f′ = sin(x + sin 2x) on [0, 3]: 5 inflection points."
+    },
+    {
+      "deck": "Calculator",
+      "term": "AP rounding rule",
+      "definition": "Give 3 decimal places (rounded or truncated), never rounding in the middle of a problem. Store intermediate values.",
+      "example": "f′(4) for 3 + x + eˣ: 55.598."
+    }
+  ],
   "passages": [],
-  "tips": []
+  "tips": [
+    "Calculator section = 5 fixed types: derivative at a point, tangent/normal line, increasing/decreasing from f′, concavity/inflection from f′, velocity. Name the type first, then run its routine. RADIAN mode, 3 decimals.",
+    "Given f′ (not f)? Increasing/decreasing comes from the zeros and sign of f′. Concavity and inflection points come from the zeros and sign of f″, which are the peaks and valleys of the graph of f′.",
+    "Closed interval = endpoints. Every absolute max/min and max-height/max-velocity problem on your reviews was decided at an endpoint at least once (x² − 3x⁴, x + sin x, x³ − 3x² + 1).",
+    "0/0 is never the answer. Factor, conjugate, or combine fractions. At x → −∞ with a square root, remember √(x²) = −x.",
+    "Rolle: set f′(c) = 0. MVT: set f′(c) = secant slope. Throw out any c that isn't strictly inside (a, b).",
+    "Inflection points need a sign change of f″, and the y-value comes from the ORIGINAL f, not f″.",
+    "Related rates: differentiate BEFORE plugging in numbers, and eliminate extra variables (cone r = h/2) before differentiating.",
+    "Past Paper Method: do a practice sheet closed-book and timed, mark it with the solutions, then redo only the misses tomorrow. Log every miss as concept, algebra, or forgot-a-step.",
+    "Blurt before checking: write everything you remember about a topic (definitions, theorem hypotheses, steps) on blank paper, then compare it with the Formulas tab and fill the gaps in a different color.",
+    "Answer keys can be wrong. Two on your final reviews are: Review #2 Q8 (min is (−2, −4)) and Review #3 Q13 (max (−2, 0), min (0, −4)). Trust a sign chart you can justify."
+  ],
+  "mode": "math",
+  "calculator": {
+    "intro": "The calculator part of your final is a 5-question section you can get 100% on if you run the same routine every time. Every problem on your two calculator PDFs (Calculator Practice, Calculator Problems Finals Practice) is one of five types. Each type has a fixed calculator move: (1) derivative at a point: nDeriv; (2) tangent or normal line: nDeriv for the slope plus point-slope; (3) where f is increasing or decreasing from a given f′: graph f′ and find its zeros; (4) concavity or inflection points from a given f′: graph nDeriv(f′) (that is f″) and find its zeros; (5) velocity from a position function: nDeriv. Set the calculator to RADIAN mode first and round final answers to 3 decimals. The sets below mix your PDF problems (answers checked) with extra problems written for practice in the same style.",
+    "method": [
+      "MODE → RADIAN. Do it before you start; a degree-mode slip ruins every trig answer.",
+      "Name the type: derivative at a point / tangent or normal line / increasing-decreasing / concavity-inflection / velocity. Watch whether they gave you f or f′.",
+      "Type the function into Y1 exactly, with parentheses around every numerator, denominator, exponent and trig argument. Set a window that matches the interval ([−5, 5], [0, 3], and so on).",
+      "Derivative at a point (or a slope): MATH → 8:nDeriv(Y1, X, a). Store long decimals instead of retyping them (ENTER, then STO→ ALPHA A).",
+      "Given f′ and asked where f increases or decreases: graph Y1 = f′, then 2nd → TRACE → 2:zero at each x-intercept. f increases where the graph of f′ is ABOVE the axis.",
+      "Given f′ and asked about concavity or inflection: graph Y2 = nDeriv(Y1, X, X), which is f″. Find its zeros. Inflection points are where f″ CHANGES sign (crosses, doesn't just touch). Concave up where Y2 > 0.",
+      "Tangent line: y − f(a) = m(x − a) with m from nDeriv. Normal line: slope −1/m.",
+      "Write each answer the way AP grades it: correct to 3 decimal places (round or truncate, both are accepted), intervals with the endpoints you found, and an equation with the point and slope. Don't round in the middle; use stored values.",
+      "Check the answer: does the sign of f′ or f″ on a test point inside your interval match the claim? Exact values are also fine when they exist (for example π/6 ≈ 0.524)."
+    ],
+    "sets": [
+      {
+        "id": "mock-1",
+        "name": "Mock Calculator Section 1 (Calculator Practice #1–5)",
+        "questions": [
+          {
+            "q": "f(x) = 3 + x + eˣ. Find f′(4).",
+            "source": "Calculator Practice #1",
+            "answer": "55.598",
+            "steps": [
+              "f′(x) = 1 + eˣ, so f′(4) = 1 + e⁴.",
+              "e⁴ ≈ 54.59815, so f′(4) ≈ 55.598."
+            ],
+            "calcTip": "nDeriv(3+X+e^(X), X, 4) → 55.59815… (eˣ is 2nd → LN).",
+            "choices": [
+              "54.598",
+              "55.598",
+              "61.598",
+              "56.598"
+            ],
+            "answerIndex": 1,
+            "accept": [
+              55.59815
+            ]
+          },
+          {
+            "q": "Find the equation of the tangent line to y = e^(2x)·cos(πx) at (0, 1).",
+            "source": "Calculator Practice #2",
+            "answer": "y − 1 = 2(x − 0), i.e. y = 2x + 1",
+            "steps": [
+              "Product rule: y′ = 2e^(2x)cos(πx) − πe^(2x)sin(πx).",
+              "At x = 0: y′ = 2(1)(1) − π(1)(0) = 2.",
+              "Point-slope: y − 1 = 2(x − 0)."
+            ],
+            "calcTip": "nDeriv(e^(2X)cos(πX), X, 0) → 2. Make sure you're in RADIAN mode.",
+            "choices": [
+              "y = (2 − π)x + 1",
+              "y = x + 1",
+              "y = 2x + 1",
+              "y = −πx + 1"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "q": "f′(x) = 12x⁵ + 15x⁴ + 9x² − 4x. On what intervals is f increasing?",
+            "source": "Calculator Practice #3",
+            "answer": "(−1.616, 0) ∪ (0.352, ∞)",
+            "steps": [
+              "Graph Y1 = f′(x). Find the zeros: x ≈ −1.616, x = 0, x ≈ 0.352.",
+              "Test the signs: f′ > 0 on (−1.616, 0), f′ < 0 on (0, 0.352), f′ > 0 for x > 0.352, and f′ < 0 for x < −1.616.",
+              "f increases where f′ > 0: (−1.616, 0) ∪ (0.352, ∞). (Your key rounds −1.616 to −1.62 and 0.352 to 0.35. Give 3 decimals.)"
+            ],
+            "calcTip": "Y1 = 12X^5+15X^4+9X²−4X, window [−3, 2] × [−10, 10], 2nd → TRACE → 2:zero three times.",
+            "choices": [
+              "(−1.616, 0) ∪ (0.352, ∞)",
+              "(−∞, −1.616) ∪ (0, 0.352)",
+              "(0.352, ∞) only",
+              "(−1.616, ∞)"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "q": "f′(x) = 1/(x² + 2x + 2). Find the x-value(s) of the inflection point(s) of f.",
+            "source": "Calculator Practice #4",
+            "answer": "x = −1",
+            "steps": [
+              "f″ = −(2x + 2)/(x² + 2x + 2)².",
+              "f″ = 0 at x = −1. The bottom is never 0, since x² + 2x + 2 = (x + 1)² + 1.",
+              "f″ goes + to − at x = −1, so that's an inflection point. (f″ is the slope of f′; the graph of f′ peaks at x = −1.)"
+            ],
+            "calcTip": "Y1 = 1/(X²+2X+2). Use 2nd → TRACE → 4:maximum on Y1 (where f′ peaks), or graph Y2 = nDeriv(Y1, X, X) and use zero.",
+            "choices": [
+              "x = 1",
+              "x = −1 and x = 1",
+              "x = −1",
+              "No inflection points"
+            ],
+            "answerIndex": 2,
+            "accept": [
+              -1.0
+            ]
+          },
+          {
+            "q": "g(x) = x·arcsin(x/4) + √(16 − x²). Find g′(2).",
+            "source": "Calculator Practice #5",
+            "answer": "0.524 (exactly π/6)",
+            "steps": [
+              "Product rule: g′ = arcsin(x/4) + x·(1/4)/√(1 − x²/16) − x/√(16 − x²).",
+              "The middle term simplifies to x/√(16 − x²), which cancels the last term, so g′(x) = arcsin(x/4).",
+              "g′(2) = arcsin(1/2) = π/6 ≈ 0.524."
+            ],
+            "calcTip": "nDeriv(Xsin⁻¹(X/4)+√(16−X²), X, 2) → 0.5235987… (sin⁻¹ is 2nd → SIN).",
+            "choices": [
+              "1.047",
+              "0.866",
+              "0.262",
+              "0.524"
+            ],
+            "answerIndex": 3,
+            "accept": [
+              0.5235988
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mock-2",
+        "name": "Mock Calculator Section 2 (Calculator Practice #6–8, Finals Practice #1–2)",
+        "questions": [
+          {
+            "q": "Find the equation of the tangent line to y = 3·arccos(x/2) at (1, π).",
+            "source": "Calculator Practice #6",
+            "answer": "y − π = −1.732(x − 1)",
+            "steps": [
+              "d/dx arccos u = −u′/√(1 − u²). Here u = x/2, so y′ = 3·(−½)/√(1 − x²/4).",
+              "At x = 1: y′ = −(3/2)/√(3/4) = −√3 ≈ −1.732.",
+              "y − π = −1.732(x − 1). (Exact: −√3.)"
+            ],
+            "calcTip": "nDeriv(3cos⁻¹(X/2), X, 1) → −1.7320508.",
+            "choices": [
+              "y − π = −1.732(x − 1)",
+              "y − π = −3.464(x − 1)",
+              "y − π = −0.577(x − 1)",
+              "y − π = 1.732(x − 1)"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "q": "f′(x) = x² + 6.5·sin(x) on −5 ≤ x ≤ 5. Where is f decreasing?",
+            "source": "Calculator Practice #7",
+            "answer": "(−2.249, 0)",
+            "steps": [
+              "Graph Y1 = X² + 6.5sin(X) on [−5, 5].",
+              "Zeros: x ≈ −2.249 and x = 0.",
+              "f′ < 0 only between them, so f is decreasing on (−2.249, 0)."
+            ],
+            "calcTip": "Window X [−5, 5], Y [−10, 30]. 2nd → TRACE → 2:zero at both crossings.",
+            "choices": [
+              "(−2.249, 0)",
+              "[−5, −2.249) ∪ (0, 5]",
+              "(0, 2.249)",
+              "(−2.249, 5]"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "q": "f′(x) = 4x − tan(x) on −π/2 < x < π/2. Where is f concave up?",
+            "source": "Calculator Practice #8",
+            "answer": "(−1.047, 1.047)",
+            "steps": [
+              "f″ = 4 − sec²x.",
+              "f″ > 0 when sec²x < 4, i.e. cos²x > 1/4, i.e. |x| < π/3.",
+              "Concave up on (−1.047, 1.047), which is exactly (−π/3, π/3)."
+            ],
+            "calcTip": "Y1 = 4X − tan(X), Y2 = nDeriv(Y1, X, X). Find the zeros of Y2: ±1.0471976.",
+            "choices": [
+              "(−π/2, −1.047) ∪ (1.047, π/2)",
+              "(−1.047, 1.047)",
+              "(0, 1.047)",
+              "(−1.396, 1.396)"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "q": "f(x) = ln(1 + e^(2x)). Find f′(0).",
+            "source": "Calculator Problems Finals Practice #1",
+            "answer": "1.000",
+            "steps": [
+              "f′ = 2e^(2x)/(1 + e^(2x)).",
+              "f′(0) = 2/(1 + 1) = 1."
+            ],
+            "calcTip": "nDeriv(ln(1+e^(2X)), X, 0) → 1.",
+            "choices": [
+              "2.000",
+              "1.000",
+              "0.693",
+              "0.500"
+            ],
+            "answerIndex": 1,
+            "accept": [
+              1.0
+            ]
+          },
+          {
+            "q": "f(x) = ln(x)/(1 + x²). Find f′(1).",
+            "source": "Calculator Problems Finals Practice #2",
+            "answer": "0.500",
+            "steps": [
+              "Quotient rule: f′ = [(1/x)(1 + x²) − ln x·2x]/(1 + x²)².",
+              "At x = 1: [(1)(2) − 0]/4 = 1/2.",
+              "Note: if the PDF meant ln(x/(1 + x²)), then f′(1) = 1 − 2/2 = 0. Read the parentheses carefully."
+            ],
+            "calcTip": "nDeriv(ln(X)/(1+X²), X, 1) → 0.5. Put parentheses around the whole denominator.",
+            "choices": [
+              "0.000",
+              "0.500",
+              "0.250",
+              "1.000"
+            ],
+            "answerIndex": 1,
+            "accept": [
+              0.5
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mock-3",
+        "name": "Mock Calculator Section 3 (Finals Practice #3–7)",
+        "questions": [
+          {
+            "q": "f(x) = x³ − 3x. Find the slope of the NORMAL line at x = 2.",
+            "source": "Calculator Problems Finals Practice #3",
+            "answer": "−0.111 (exactly −1/9)",
+            "steps": [
+              "f′ = 3x² − 3, so f′(2) = 9 (tangent slope).",
+              "Normal slope = −1/9 ≈ −0.111."
+            ],
+            "calcTip": "nDeriv(X³−3X, X, 2) → 9, then −1/Ans.",
+            "choices": [
+              "−0.111",
+              "9",
+              "−9",
+              "0.111"
+            ],
+            "answerIndex": 0,
+            "accept": [
+              -0.11111
+            ]
+          },
+          {
+            "q": "Find the tangent line to y = 10ˣ at (1, 10).",
+            "source": "Calculator Problems Finals Practice #4",
+            "answer": "y − 10 = 23.026(x − 1)",
+            "steps": [
+              "d/dx aˣ = aˣ·ln a, so y′ = 10ˣ·ln 10.",
+              "At x = 1: 10·ln 10 ≈ 23.026.",
+              "y − 10 = 23.026(x − 1)."
+            ],
+            "calcTip": "nDeriv(10^X, X, 1) → 23.02585.",
+            "choices": [
+              "y − 10 = 10(x − 1)",
+              "y − 10 = 2.303(x − 1)",
+              "y − 10 = 4.343(x − 1)",
+              "y − 10 = 23.026(x − 1)"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "q": "Find the tangent line to y = ln(x·e^(x²)) at (1, 1).",
+            "source": "Calculator Problems Finals Practice #5",
+            "answer": "y − 1 = 3(x − 1)",
+            "steps": [
+              "Simplify with log rules first: y = ln x + x².",
+              "y′ = 1/x + 2x, so y′(1) = 3.",
+              "y − 1 = 3(x − 1), i.e. y = 3x − 2."
+            ],
+            "calcTip": "nDeriv(ln(Xe^(X²)), X, 1) → 3.",
+            "choices": [
+              "y − 1 = 3(x − 1)",
+              "y − 1 = 2(x − 1)",
+              "y − 1 = x − 1",
+              "y − 1 = 3e(x − 1)"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "q": "s(t) = t·sin(t). Find the velocity at t = 3.",
+            "source": "Calculator Problems Finals Practice #6",
+            "answer": "−2.829",
+            "steps": [
+              "v = s′ = sin t + t·cos t.",
+              "v(3) = sin 3 + 3cos 3 ≈ 0.14112 − 2.96998 ≈ −2.829."
+            ],
+            "calcTip": "nDeriv(Xsin(X), X, 3) → −2.828857 (RADIAN mode).",
+            "choices": [
+              "0.141",
+              "−2.829",
+              "−2.970",
+              "0.423"
+            ],
+            "answerIndex": 1,
+            "accept": [
+              -2.828857
+            ]
+          },
+          {
+            "q": "f′(x) = 5cos(x − x³). On [−1, 1], where is f concave up?",
+            "source": "Calculator Problems Finals Practice #7",
+            "answer": "(−0.577, 0) ∪ (0.577, 1)",
+            "steps": [
+              "f″ = −5sin(x − x³)·(1 − 3x²).",
+              "Zeros inside (−1, 1): x = ±1/√3 ≈ ±0.577 (from 1 − 3x² = 0) and x = 0 (from sin = 0).",
+              "Test points: f″(−0.8) < 0, f″(−0.3) > 0, f″(0.3) < 0, f″(0.8) > 0.",
+              "Concave up on (−0.577, 0) ∪ (0.577, 1)."
+            ],
+            "calcTip": "Y1 = 5cos(X − X³), Y2 = nDeriv(Y1, X, X), window [−1, 1]. Turn Y1 off and find where Y2 is above the axis.",
+            "choices": [
+              "(−1, −0.577) ∪ (0, 0.577)",
+              "(−0.577, 0.577)",
+              "(−0.577, 0) ∪ (0.577, 1)",
+              "(0, 1)"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "mock-4",
+        "name": "Mock Calculator Section 4 (Finals Practice #8–9 + 2 written for practice)",
+        "questions": [
+          {
+            "q": "f′(x) = ln(x⁴·sin²x) on (0, 3]. Where is f increasing and where is it decreasing?",
+            "source": "Calculator Problems Finals Practice #8a",
+            "answer": "Increasing on (1.068, 3); decreasing on (0, 1.068)",
+            "steps": [
+              "Graph Y1 = ln(X⁴·sin(X)²) on (0, 3]. It's undefined at x = 0.",
+              "One zero: x ≈ 1.068.",
+              "f′ < 0 on (0, 1.068) and f′ > 0 on (1.068, 3)."
+            ],
+            "calcTip": "Window X [0.01, 3], Y [−10, 5]. 2nd → TRACE → 2:zero → 1.068224.",
+            "choices": [
+              "Increasing on (0, 1.068); decreasing on (1.068, 3)",
+              "Increasing on (2.289, 3); decreasing on (0, 2.289)",
+              "Increasing on (1.068, 3); decreasing on (0, 1.068)",
+              "Increasing on (0, 2.289); decreasing on (2.289, 3)"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "q": "Same f′(x) = ln(x⁴·sin²x) on (0, 3]. Where is f concave up and where is it concave down?",
+            "source": "Calculator Problems Finals Practice #8b",
+            "answer": "Concave up on (0, 2.289); concave down on (2.289, 3)",
+            "steps": [
+              "f″ = 4/x + 2cot x (log rules: f′ = 4ln x + 2ln|sin x|).",
+              "f″ = 0 at x ≈ 2.289.",
+              "f″ > 0 before it and < 0 after it."
+            ],
+            "calcTip": "Y2 = nDeriv(Y1, X, X), then zero → 2.2889. Or graph 4/X + 2/tan(X).",
+            "choices": [
+              "Concave up on (2.289, 3); concave down on (0, 2.289)",
+              "Concave up on (1.068, 3); concave down on (0, 1.068)",
+              "Concave up on (0, 1.068); concave down on (1.068, 3)",
+              "Concave up on (0, 2.289); concave down on (2.289, 3)"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "q": "f′(x) = sin(x + sin(2x)) on [0, 3]. Find the x-coordinates of the inflection points of f.",
+            "source": "Calculator Problems Finals Practice #9",
+            "answer": "x ≈ 0.623, 1.047, 1.571, 2.094, 2.519",
+            "steps": [
+              "f″ = cos(x + sin 2x)·(1 + 2cos 2x).",
+              "1 + 2cos 2x = 0 gives x = π/3 ≈ 1.047 and 2π/3 ≈ 2.094.",
+              "cos(x + sin 2x) = 0 gives x + sin 2x = π/2, so x ≈ 0.623, 1.571 (π/2) and 2.519.",
+              "f″ changes sign at all five, so there are 5 inflection points (these are where the graph of f′ has peaks and valleys)."
+            ],
+            "calcTip": "Y1 = sin(X+sin(2X)), window [0, 3]. Use 2nd → TRACE → maximum/minimum on Y1 five times, or graph Y2 = nDeriv(Y1, X, X) and use zero five times.",
+            "choices": [
+              "x ≈ 1.047, 2.094 only",
+              "x ≈ 0.623, 1.571, 2.519 only",
+              "x ≈ 0, 1.571, 3",
+              "x ≈ 0.623, 1.047, 1.571, 2.094, 2.519"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "q": "f(x) = x²·e^(sin x). Find f′(1.5).",
+            "source": "Written for practice",
+            "answer": "8.566",
+            "steps": [
+              "f′ = 2x·e^(sin x) + x²·cos x·e^(sin x).",
+              "At 1.5: ≈ 8.566."
+            ],
+            "calcTip": "nDeriv(X²e^(sin(X)), X, 1.5) → 8.565999.",
+            "choices": [
+              "7.250",
+              "8.566",
+              "2.440",
+              "9.123"
+            ],
+            "answerIndex": 1,
+            "accept": [
+              8.565999
+            ]
+          },
+          {
+            "q": "f′(x) = x³ − 4cos(x) on [−3, 3]. Where is f increasing?",
+            "source": "Written for practice",
+            "answer": "(1.165, 3]",
+            "steps": [
+              "Graph Y1 = X³ − 4cos(X) on [−3, 3].",
+              "Only one zero: x ≈ 1.165.",
+              "f′ < 0 before it, f′ > 0 after it."
+            ],
+            "calcTip": "Zero → 1.16472. Check f′(0) = −4 < 0 and f′(2) > 0.",
+            "choices": [
+              "(1.165, 3]",
+              "[−3, 1.165)",
+              "(−1.165, 1.165)",
+              "(0, 3]"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      },
+      {
+        "id": "mock-5",
+        "name": "Mock Calculator Section 5 (all written for practice)",
+        "questions": [
+          {
+            "q": "Find the tangent line to y = arctan(x²) at x = 1.",
+            "source": "Written for practice",
+            "answer": "y − 0.785 = 1(x − 1)  (exact: y − π/4 = x − 1)",
+            "steps": [
+              "y′ = 2x/(1 + x⁴), so y′(1) = 1.",
+              "y(1) = arctan 1 = π/4 ≈ 0.785."
+            ],
+            "calcTip": "nDeriv(tan⁻¹(X²), X, 1) → 1. tan⁻¹(1) → 0.785398.",
+            "choices": [
+              "y − 0.785 = 2(x − 1)",
+              "y − 1 = 0.785(x − 1)",
+              "y − 0.785 = 0.5(x − 1)",
+              "y − 0.785 = 1(x − 1)"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "q": "f′(x) = e^(−x²) − 0.3x. Find the x-coordinates of the inflection points of f.",
+            "source": "Written for practice",
+            "answer": "x ≈ −1.522 and x ≈ −0.154",
+            "steps": [
+              "f″ = −2x·e^(−x²) − 0.3.",
+              "f″ = 0 at x ≈ −1.522 and x ≈ −0.154, and it changes sign at both."
+            ],
+            "calcTip": "Y1 = e^(−X²) − 0.3X, Y2 = nDeriv(Y1, X, X), window [−4, 4]; zero twice.",
+            "choices": [
+              "x = 0 only",
+              "x ≈ 0.154 and x ≈ 1.522",
+              "x ≈ −1.522 and x ≈ −0.154",
+              "x ≈ −0.707 and x ≈ 0.707"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "q": "s(t) = t²·cos(t)/(1 + t). Find the velocity at t = 2.",
+            "source": "Written for practice",
+            "answer": "−1.582",
+            "steps": [
+              "Quotient + product rule, or just nDeriv.",
+              "v(2) ≈ −1.582."
+            ],
+            "calcTip": "nDeriv(X²cos(X)/(1+X), X, 2) → −1.582305.",
+            "choices": [
+              "−0.555",
+              "1.582",
+              "−2.425",
+              "−1.582"
+            ],
+            "answerIndex": 3,
+            "accept": [
+              -1.582305
+            ]
+          },
+          {
+            "q": "f(x) = x·ln(x² + 1). Find the slope of the normal line at x = 1.",
+            "source": "Written for practice",
+            "answer": "−0.591",
+            "steps": [
+              "f′ = ln(x² + 1) + 2x²/(x² + 1), so f′(1) = ln 2 + 1 ≈ 1.693.",
+              "Normal slope = −1/1.693 ≈ −0.591."
+            ],
+            "calcTip": "nDeriv(Xln(X²+1), X, 1) → 1.6931. Then −1/Ans.",
+            "choices": [
+              "1.693",
+              "−1.693",
+              "−0.591",
+              "0.591"
+            ],
+            "answerIndex": 2,
+            "accept": [
+              -0.5906161
+            ]
+          },
+          {
+            "q": "f′(x) = cos(x²) on [0, 2.5]. Where is f concave down?",
+            "source": "Written for practice",
+            "answer": "(0, 1.772)",
+            "steps": [
+              "f″ = −2x·sin(x²).",
+              "For x > 0, f″ < 0 when sin(x²) > 0, i.e. 0 < x² < π, i.e. 0 < x < √π ≈ 1.772.",
+              "On (1.772, 2.5), sin(x²) < 0, so f is concave up there."
+            ],
+            "calcTip": "Y2 = nDeriv(cos(X²), X, X); zero → 1.772454.",
+            "choices": [
+              "(0, 1.772)",
+              "(1.772, 2.5)",
+              "(0, 1.253)",
+              "(1.253, 2.5)"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    ]
+  },
+  "practiceSheets": [
+    {
+      "id": "limits",
+      "title": "Sheet 1 · Limits, Continuity & the Definition of the Derivative",
+      "topic": "Limits",
+      "instructions": "Active recall: cover the solution and work each problem on paper first. Stuck after 2 minutes? Reveal the hint, then try again. Reveal the full solution only to check, and mark each problem ✓ (solid) / ~ (shaky) / ✗ (missed). Redo the ✗ ones tomorrow.",
+      "problems": [
+        {
+          "n": 1,
+          "source": "Final Review #3 Q2",
+          "prompt": "Evaluate lim x→3 (x² + 6x − 27)/(x − 3).",
+          "answer": "12",
+          "hint": "Plugging in gives 0/0. What factor does the top share with the bottom?",
+          "solution": [
+            "Direct substitution: (9 + 18 − 27)/0 = 0/0, which is indeterminate.",
+            "Factor: x² + 6x − 27 = (x + 9)(x − 3).",
+            "Cancel (x − 3): lim x→3 (x + 9).",
+            "= 12."
+          ]
+        },
+        {
+          "n": 2,
+          "source": "Final Review #3 Q4",
+          "prompt": "Evaluate lim x→4 (3 − √(x + 5))/(x − 4).",
+          "answer": "−1/6",
+          "hint": "Square root plus 0/0: multiply top and bottom by the conjugate.",
+          "solution": [
+            "Multiply by (3 + √(x + 5))/(3 + √(x + 5)).",
+            "Top: 9 − (x + 5) = 4 − x = −(x − 4).",
+            "Cancel (x − 4): −1/(3 + √(x + 5)).",
+            "Plug in 4: −1/(3 + 3) = −1/6."
+          ]
+        },
+        {
+          "n": 3,
+          "source": "Final Review #3 Q3",
+          "prompt": "Evaluate lim x→5 (1/5 − 1/x)/(x − 5).",
+          "answer": "1/25",
+          "hint": "Combine the two fractions on top into one fraction first.",
+          "solution": [
+            "1/5 − 1/x = (x − 5)/(5x).",
+            "So the expression is (x − 5)/(5x(x − 5)) = 1/(5x).",
+            "Plug in 5: 1/25."
+          ]
+        },
+        {
+          "n": 4,
+          "source": "Written for practice",
+          "prompt": "Evaluate lim x→−1 (x² − 1)/(x² + 3x + 2).",
+          "answer": "−2",
+          "hint": "Factor both the top and the bottom.",
+          "solution": [
+            "0/0 at x = −1.",
+            "(x − 1)(x + 1)/((x + 1)(x + 2)) = (x − 1)/(x + 2).",
+            "Plug in −1: (−2)/(1) = −2."
+          ]
+        },
+        {
+          "n": 5,
+          "source": "Written for practice",
+          "prompt": "Evaluate lim x→0 (√(x + 9) − 3)/x.",
+          "answer": "1/6",
+          "hint": "Conjugate: (√(x + 9) + 3).",
+          "solution": [
+            "Multiply by (√(x + 9) + 3)/(√(x + 9) + 3).",
+            "Top: (x + 9) − 9 = x.",
+            "x/(x(√(x + 9) + 3)) = 1/(√(x + 9) + 3).",
+            "→ 1/6."
+          ]
+        },
+        {
+          "n": 6,
+          "source": "Final Review #1 Q33",
+          "prompt": "Evaluate lim h→0 [3(2 + h)⁵ − 3(2)⁵]/h without expanding.",
+          "answer": "240",
+          "hint": "Match it to [f(a + h) − f(a)]/h. What are f and a?",
+          "solution": [
+            "This is the derivative definition with f(x) = 3x⁵ and a = 2.",
+            "f′(x) = 15x⁴.",
+            "f′(2) = 15·16 = 240."
+          ]
+        },
+        {
+          "n": 7,
+          "source": "Written for practice",
+          "prompt": "Find k so that f(x) = x² + k for x < 2 and 3x − 1 for x ≥ 2 is continuous at x = 2.",
+          "answer": "k = 1",
+          "hint": "Continuity means the left limit = the right limit = f(2).",
+          "solution": [
+            "Left limit: 4 + k.",
+            "Right limit and f(2): 3(2) − 1 = 5.",
+            "Set them equal: 4 + k = 5, so k = 1."
+          ]
+        },
+        {
+          "n": 8,
+          "source": "Final Review #3 Q19",
+          "prompt": "Use the DEFINITION of the derivative to find y′ for y = x² − 8x + 9.",
+          "answer": "y′ = 2x − 8",
+          "hint": "Write f(x + h) out fully, subtract f(x), and watch the x² and 9 cancel.",
+          "solution": [
+            "f(x + h) = x² + 2xh + h² − 8x − 8h + 9.",
+            "f(x + h) − f(x) = 2xh + h² − 8h.",
+            "Divide by h: 2x + h − 8.",
+            "Let h → 0: y′ = 2x − 8."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derivatives",
+      "title": "Sheet 2 · Derivative Rules: Product, Quotient, Chain & Trig",
+      "topic": "Derivative rules",
+      "instructions": "Active recall: cover the solution and work each problem on paper first. Stuck after 2 minutes? Reveal the hint, then try again. Reveal the full solution only to check, and mark each problem ✓ (solid) / ~ (shaky) / ✗ (missed). Redo the ✗ ones tomorrow.",
+      "problems": [
+        {
+          "n": 1,
+          "source": "Final Review #1 Q13",
+          "prompt": "Differentiate f(x) = (x + 4)/(x² + x + 1).",
+          "answer": "f′(x) = (−x² − 8x − 3)/(x² + x + 1)²",
+          "hint": "Low d-high minus high d-low, over low squared.",
+          "solution": [
+            "f′ = [(x² + x + 1)(1) − (x + 4)(2x + 1)]/(x² + x + 1)².",
+            "(x + 4)(2x + 1) = 2x² + 9x + 4.",
+            "Top: x² + x + 1 − 2x² − 9x − 4 = −x² − 8x − 3."
+          ]
+        },
+        {
+          "n": 2,
+          "source": "Final Review #1 Q15",
+          "prompt": "Differentiate f(x) = (x² + 9x)⁻².",
+          "answer": "f′(x) = (−4x − 18)/(x² + 9x)³",
+          "hint": "Chain rule: outer power, then the inside derivative.",
+          "solution": [
+            "Outer: −2(x² + 9x)⁻³.",
+            "Inner: 2x + 9.",
+            "f′ = −2(2x + 9)/(x² + 9x)³ = (−4x − 18)/(x² + 9x)³."
+          ]
+        },
+        {
+          "n": 3,
+          "source": "Final Review #1 Q16",
+          "prompt": "Differentiate f(x) = cos³(12x).",
+          "answer": "f′(x) = −36cos²(12x)sin(12x)",
+          "hint": "Three layers: cube, cosine, 12x.",
+          "solution": [
+            "Rewrite as [cos(12x)]³.",
+            "Cube: 3[cos(12x)]².",
+            "Cosine: −sin(12x).",
+            "Inside: 12.",
+            "Multiply: −36cos²(12x)sin(12x)."
+          ]
+        },
+        {
+          "n": 4,
+          "source": "Final Review #3 Q11",
+          "prompt": "Differentiate g(x) = sin(2x)cos(3x).",
+          "answer": "g′(x) = 2cos 2x cos 3x − 3sin 2x sin 3x",
+          "hint": "Product rule, with the chain rule inside each factor.",
+          "solution": [
+            "(sin 2x)′ = 2cos 2x and (cos 3x)′ = −3sin 3x.",
+            "g′ = (2cos 2x)(cos 3x) + (sin 2x)(−3sin 3x)."
+          ]
+        },
+        {
+          "n": 5,
+          "source": "Final Review #2 Q4",
+          "prompt": "Find y″ for y = sec x.",
+          "answer": "y″ = sec³x + sec x tan²x",
+          "hint": "y′ = sec x tan x is a product. Use the product rule again.",
+          "solution": [
+            "y′ = sec x tan x.",
+            "y″ = (sec x tan x)(tan x) + (sec x)(sec²x).",
+            "= sec x tan²x + sec³x."
+          ]
+        },
+        {
+          "n": 6,
+          "source": "Final Review #3 Q6",
+          "prompt": "f(x) = 6sin x + cos²x. Find f″(π/3).",
+          "answer": "1 − 3√3",
+          "hint": "Rewrite 2sin x cos x as sin 2x before taking the second derivative.",
+          "solution": [
+            "f′ = 6cos x + 2cos x(−sin x) = 6cos x − sin 2x.",
+            "f″ = −6sin x − 2cos 2x.",
+            "At π/3: −6(√3/2) − 2cos(2π/3) = −3√3 − 2(−½) = 1 − 3√3."
+          ]
+        },
+        {
+          "n": 7,
+          "source": "From your Grok study chat",
+          "prompt": "Differentiate y = sin²(2x).",
+          "answer": "y′ = 4sin 2x cos 2x = 2sin 4x",
+          "hint": "Outer square, middle sin u, inner 2x.",
+          "solution": [
+            "Outer: 2sin(2x).",
+            "Middle: cos(2x).",
+            "Inner: 2.",
+            "y′ = 4sin 2x cos 2x = 2sin 4x."
+          ]
+        },
+        {
+          "n": 8,
+          "source": "Written for practice",
+          "prompt": "Differentiate y = x²√(3x + 1) and simplify to a single fraction.",
+          "answer": "y′ = (15x² + 4x)/(2√(3x + 1))",
+          "hint": "Product rule. The chain rule gives (√(3x + 1))′ = 3/(2√(3x + 1)).",
+          "solution": [
+            "y′ = 2x√(3x + 1) + x²·3/(2√(3x + 1)).",
+            "Common denominator 2√(3x + 1): [4x(3x + 1) + 3x²]/(2√(3x + 1)).",
+            "= (15x² + 4x)/(2√(3x + 1))."
+          ]
+        },
+        {
+          "n": 9,
+          "source": "Written for practice",
+          "prompt": "Find f″(x) for f(x) = x/(x + 1). (2nd derivative of a rational function, a skill you flagged.)",
+          "answer": "f″(x) = −2/(x + 1)³",
+          "hint": "Rewrite f = 1 − (x + 1)⁻¹ so you can avoid the quotient rule twice.",
+          "solution": [
+            "x/(x + 1) = (x + 1 − 1)/(x + 1) = 1 − (x + 1)⁻¹.",
+            "f′ = (x + 1)⁻² = 1/(x + 1)².",
+            "f″ = −2(x + 1)⁻³ = −2/(x + 1)³."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "implicit",
+      "title": "Sheet 3 · Implicit Differentiation, Tangent Lines & Linearization",
+      "topic": "Implicit differentiation",
+      "instructions": "Active recall: cover the solution and work each problem on paper first. Stuck after 2 minutes? Reveal the hint, then try again. Reveal the full solution only to check, and mark each problem ✓ (solid) / ~ (shaky) / ✗ (missed). Redo the ✗ ones tomorrow.",
+      "problems": [
+        {
+          "n": 1,
+          "source": "Final Review #1 Q18",
+          "prompt": "Find y′ if xy² + x²y⁵ − x³ = 3.",
+          "answer": "y′ = (3x² − y² − 2xy⁵)/(2xy + 5x²y⁴)",
+          "hint": "Each term with x and y is a product. Every y-derivative gets a y′.",
+          "solution": [
+            "d/dx(xy²) = y² + 2xyy′.",
+            "d/dx(x²y⁵) = 2xy⁵ + 5x²y⁴y′.",
+            "d/dx(x³) = 3x² and d/dx(3) = 0.",
+            "y′(2xy + 5x²y⁴) = 3x² − y² − 2xy⁵, then divide."
+          ]
+        },
+        {
+          "n": 2,
+          "source": "Final Review #3 Q9",
+          "prompt": "Find dy/dx if xy + 3y² − 4x + 5x² = 10.",
+          "answer": "dy/dx = (4 − y − 10x)/(x + 6y)",
+          "hint": "Product rule on xy.",
+          "solution": [
+            "y + xy′ + 6yy′ − 4 + 10x = 0.",
+            "y′(x + 6y) = 4 − y − 10x.",
+            "y′ = (4 − y − 10x)/(x + 6y)."
+          ]
+        },
+        {
+          "n": 3,
+          "source": "Final Review #1 Q24",
+          "prompt": "Find the tangent line to xy + x²y² = 5 at (2, 1).",
+          "answer": "y − 1 = −(1/2)(x − 2)",
+          "hint": "Differentiate implicitly, then plug in x = 2, y = 1 BEFORE solving.",
+          "solution": [
+            "y + xy′ + 2xy² + 2x²yy′ = 0.",
+            "At (2, 1): 1 + 2y′ + 4 + 8y′ = 0, so 10y′ = −5 and y′ = −1/2.",
+            "y − 1 = −(1/2)(x − 2).",
+            "(Heads-up: (2, 1) makes the left side 6, not 5. The printed constant is probably a typo, but it doesn't affect y′.)"
+          ]
+        },
+        {
+          "n": 4,
+          "source": "Final Review #1 Q21",
+          "prompt": "Find the tangent line to f(x) = (x⁴ − 4)/(x² − 5) at x = 2.",
+          "answer": "y + 12 = −80(x − 2)",
+          "hint": "You need f(2) and f′(2). Quotient rule.",
+          "solution": [
+            "f(2) = (16 − 4)/(4 − 5) = −12.",
+            "f′ = [4x³(x² − 5) − (x⁴ − 4)(2x)]/(x² − 5)².",
+            "f′(2) = [32(−1) − 12(4)]/1 = −80.",
+            "y + 12 = −80(x − 2)."
+          ]
+        },
+        {
+          "n": 5,
+          "source": "Final Review #1 Q23",
+          "prompt": "Find the tangent line to f(x) = (x⁴ − x³ − 1)^(2/3) at x = 1.",
+          "answer": "y − 1 = −(2/3)(x − 1)",
+          "hint": "Chain rule. The cube root of −1 is −1.",
+          "solution": [
+            "f(1) = (−1)^(2/3) = [∛(−1)]² = 1.",
+            "f′ = (2/3)(x⁴ − x³ − 1)^(−1/3)·(4x³ − 3x²).",
+            "f′(1) = (2/3)(−1)^(−1/3)(1) = (2/3)(−1) = −2/3.",
+            "y − 1 = −(2/3)(x − 1)."
+          ]
+        },
+        {
+          "n": 6,
+          "source": "Final Review #1 Q31",
+          "prompt": "Find the linearization of f(x) = x²/(x − 3) at a = 4.",
+          "answer": "L(x) = 48 − 8x",
+          "hint": "L(x) = f(a) + f′(a)(x − a).",
+          "solution": [
+            "f(4) = 16/1 = 16.",
+            "f′ = [2x(x − 3) − x²]/(x − 3)² = (x² − 6x)/(x − 3)².",
+            "f′(4) = (16 − 24)/1 = −8.",
+            "L = 16 − 8(x − 4) = 48 − 8x."
+          ]
+        },
+        {
+          "n": 7,
+          "source": "Written for practice",
+          "prompt": "Find the tangent line to the circle x² + y² = 25 at (3, 4).",
+          "answer": "y − 4 = −(3/4)(x − 3)",
+          "hint": "2x + 2yy′ = 0.",
+          "solution": [
+            "y′ = −x/y.",
+            "At (3, 4): −3/4.",
+            "y − 4 = −(3/4)(x − 3)."
+          ]
+        },
+        {
+          "n": 8,
+          "source": "Written for practice",
+          "prompt": "Use a linearization of √x at a = 9 to approximate √9.2.",
+          "answer": "≈ 3.0333 (exact 3.03315…)",
+          "hint": "f(9) = 3 and f′(9) = 1/(2·3).",
+          "solution": [
+            "L(x) = 3 + (1/6)(x − 9).",
+            "L(9.2) = 3 + 0.2/6 = 3.0333.",
+            "√x is concave down, so this is a slight OVERestimate."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "related-rates",
+      "title": "Sheet 4 · Related Rates",
+      "topic": "Related rates",
+      "instructions": "Active recall: cover the solution and work each problem on paper first. Stuck after 2 minutes? Reveal the hint, then try again. Reveal the full solution only to check, and mark each problem ✓ (solid) / ~ (shaky) / ✗ (missed). Redo the ✗ ones tomorrow.",
+      "problems": [
+        {
+          "n": 1,
+          "source": "Final Review #1 Q41–42",
+          "prompt": "A sphere's radius increases at 30 cm/min (r = 0 at t = 0). Find dV/dt (a) when r = 15 cm and (b) at t = 2 min.",
+          "answer": "(a) 27000π cm³/min (b) 432000π cm³/min",
+          "hint": "dV/dt = 4πr²·dr/dt. For (b), first find r at t = 2.",
+          "solution": [
+            "V = (4/3)πr³, so dV/dt = 4πr²(dr/dt).",
+            "(a) 4π(15)²(30) = 27000π cm³/min.",
+            "(b) r = 30(2) = 60 cm, so dV/dt = 4π(3600)(30) = 432000π cm³/min."
+          ]
+        },
+        {
+          "n": 2,
+          "source": "Final Review #1 Q43",
+          "prompt": "Same sphere: find the rate the surface area changes when r = 40 cm.",
+          "answer": "9600π cm²/min",
+          "hint": "A = 4πr².",
+          "solution": [
+            "dA/dt = 8πr(dr/dt).",
+            "= 8π(40)(30) = 9600π cm²/min."
+          ]
+        },
+        {
+          "n": 3,
+          "source": "Final Review #2 Q10",
+          "prompt": "A police cruiser 0.6 mi north of an intersection drives south toward it at 60 mph. A car is 0.8 mi east of the intersection. The distance between them is increasing at 20 mph. How fast is the car moving east?",
+          "answer": "70 mph",
+          "hint": "z² = x² + y². Moving toward the intersection makes dy/dt negative.",
+          "solution": [
+            "x = 0.8, y = 0.6, so z = 1.",
+            "2zz′ = 2xx′ + 2yy′, so z·z′ = x·x′ + y·y′.",
+            "1(20) = 0.8x′ + 0.6(−60), so 20 = 0.8x′ − 36.",
+            "x′ = 56/0.8 = 70 mph."
+          ]
+        },
+        {
+          "n": 4,
+          "source": "Final Review #2 Q11",
+          "prompt": "A cone-shaped tank (vertex down) is 10 ft tall with a top radius of 5 ft. Water flows in at 9 ft³/min. How fast is the water level rising when h = 6 ft?",
+          "answer": "1/π ft/min ≈ 0.318 ft/min",
+          "hint": "Similar triangles give r/h = 5/10. Substitute BEFORE differentiating.",
+          "solution": [
+            "r = h/2, so V = (1/3)π(h/2)²h = πh³/12.",
+            "dV/dt = (πh²/4)(dh/dt).",
+            "9 = (π·36/4)(dh/dt) = 9π(dh/dt).",
+            "dh/dt = 1/π ft/min."
+          ]
+        },
+        {
+          "n": 5,
+          "source": "Final Review #3 Q16",
+          "prompt": "Two cars start from the same point. One drives south at 25 mph, the other west at 53 mph. At what rate is the distance between them increasing after 4 hours?",
+          "answer": "≈ 58.600 mph",
+          "hint": "Find the positions at t = 4 first, then use z·z′ = x·x′ + y·y′.",
+          "solution": [
+            "At t = 4: y = 100 mi (south), x = 212 mi (west).",
+            "z = √(100² + 212²) = √54944 ≈ 234.401.",
+            "z′ = (100·25 + 212·53)/234.401 = 13736/234.401 ≈ 58.600 mph."
+          ]
+        },
+        {
+          "n": 6,
+          "source": "Written for practice",
+          "prompt": "A 13-ft ladder leans on a wall. The bottom slides away at 2 ft/s. How fast is the top sliding down when the bottom is 5 ft from the wall?",
+          "answer": "5/6 ft/s (dy/dt = −5/6)",
+          "hint": "x² + y² = 169. Find y when x = 5.",
+          "solution": [
+            "x = 5 gives y = 12.",
+            "2x·x′ + 2y·y′ = 0, so 5(2) + 12y′ = 0.",
+            "y′ = −10/12 = −5/6 ft/s, so the top slides DOWN at 5/6 ft/s."
+          ]
+        },
+        {
+          "n": 7,
+          "source": "Written for practice",
+          "prompt": "An oil spill's radius grows at 3 m/s. How fast is the area growing when r = 20 m?",
+          "answer": "120π m²/s",
+          "hint": "A = πr².",
+          "solution": [
+            "dA/dt = 2πr(dr/dt).",
+            "= 2π(20)(3) = 120π m²/s."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mvt",
+      "title": "Sheet 5 · Mean Value Theorem & Rolle's Theorem",
+      "topic": "MVT & Rolle",
+      "instructions": "Active recall: cover the solution and work each problem on paper first. Stuck after 2 minutes? Reveal the hint, then try again. Reveal the full solution only to check, and mark each problem ✓ (solid) / ~ (shaky) / ✗ (missed). Redo the ✗ ones tomorrow.",
+      "problems": [
+        {
+          "n": 1,
+          "source": "Final Review #1 Q26",
+          "prompt": "Find all c guaranteed by the MVT for y = x/(x + 2) on [1, 4].",
+          "answer": "c = −2 + 3√2 ≈ 2.243",
+          "hint": "Secant slope first: [f(4) − f(1)]/(4 − 1).",
+          "solution": [
+            "Hypotheses: a rational function, continuous and differentiable on [1, 4] (x = −2 is outside).",
+            "f(1) = 1/3 and f(4) = 2/3, so the secant slope is (1/3)/3 = 1/9.",
+            "f′ = 2/(x + 2)² = 1/9, so (x + 2)² = 18 and x = −2 ± 3√2.",
+            "Only −2 + 3√2 ≈ 2.243 is in (1, 4)."
+          ]
+        },
+        {
+          "n": 2,
+          "source": "Final Review #1 Q27",
+          "prompt": "Find all c guaranteed by the MVT for y = cos x − sin x on [0, 2π].",
+          "answer": "c = 3π/4, 7π/4",
+          "hint": "f(0) = f(2π), so the secant slope is 0.",
+          "solution": [
+            "Secant slope: (1 − 1)/(2π) = 0.",
+            "f′ = −sin x − cos x = 0, so tan x = −1.",
+            "x = 3π/4 and 7π/4, both in (0, 2π)."
+          ]
+        },
+        {
+          "n": 3,
+          "source": "Final Review #1 Q28",
+          "prompt": "Verify Rolle's Theorem applies to y = x + 1/x on [1/2, 2] and find c.",
+          "answer": "c = 1",
+          "hint": "Check f(1/2) and f(2). Then f′ = 0.",
+          "solution": [
+            "Continuous and differentiable on the interval (x = 0 is not in it).",
+            "f(1/2) = 1/2 + 2 = 5/2 and f(2) = 2 + 1/2 = 5/2. ✓",
+            "f′ = 1 − 1/x² = 0 gives x = ±1, and only c = 1 is in (1/2, 2)."
+          ]
+        },
+        {
+          "n": 4,
+          "source": "Review 4.1-4.5 Q3",
+          "prompt": "Verify the three hypotheses of Rolle's Theorem for f(x) = 3x² − 12x + 5 on [1, 3] and find c.",
+          "answer": "c = 2",
+          "hint": "A polynomial is continuous and differentiable everywhere. Check f(1) = f(3).",
+          "solution": [
+            "Polynomial ⇒ continuous on [1, 3] and differentiable on (1, 3).",
+            "f(1) = 3 − 12 + 5 = −4 and f(3) = 27 − 36 + 5 = −4. ✓",
+            "f′ = 6x − 12 = 0 gives c = 2."
+          ]
+        },
+        {
+          "n": 5,
+          "source": "Review 4.1-4.5 Q4",
+          "prompt": "Verify the MVT for f(x) = x³ + x − 1 on [0, 2] and find c (exact).",
+          "answer": "c = 2√3/3 ≈ 1.155",
+          "hint": "Secant slope: (f(2) − f(0))/2.",
+          "solution": [
+            "Polynomial, so the hypotheses hold.",
+            "f(0) = −1 and f(2) = 9, so the slope is 10/2 = 5.",
+            "3c² + 1 = 5 gives c² = 4/3 and c = ±2/√3.",
+            "Keep c = 2/√3 = 2√3/3, which is in (0, 2)."
+          ]
+        },
+        {
+          "n": 6,
+          "source": "Ch 4 Review #1 Q2",
+          "prompt": "How many values of c satisfy the MVT for f(x) = x³ + 1 on [−1, 1]?",
+          "answer": "2",
+          "hint": "Solve f′(c) = secant slope and count the solutions inside (−1, 1).",
+          "solution": [
+            "f(−1) = 0 and f(1) = 2, so the slope is 1.",
+            "3c² = 1 gives c = ±1/√3 ≈ ±0.577.",
+            "Both are inside, so the answer is 2."
+          ]
+        },
+        {
+          "n": 7,
+          "source": "Written for practice",
+          "prompt": "Find c from the MVT for f(x) = x³ − x² on [0, 2]. (This one needs the quadratic formula.)",
+          "answer": "c = (1 + √7)/3 ≈ 1.215",
+          "hint": "Set 3c² − 2c equal to the secant slope, then use the quadratic formula.",
+          "solution": [
+            "f(0) = 0 and f(2) = 4, so the slope is 2.",
+            "3c² − 2c = 2 gives 3c² − 2c − 2 = 0.",
+            "c = [2 ± √(4 + 24)]/6 = (1 ± √7)/3.",
+            "(1 − √7)/3 ≈ −0.549 is outside the interval, so c = (1 + √7)/3."
+          ]
+        },
+        {
+          "n": 8,
+          "source": "Written for practice",
+          "prompt": "Explain why Rolle's Theorem does NOT apply to f(x) = |x| on [−1, 1], even though f(−1) = f(1).",
+          "answer": "f is not differentiable at x = 0 (corner), so a hypothesis fails. Indeed f′ is never 0.",
+          "hint": "Which of the three hypotheses fails?",
+          "solution": [
+            "Continuous on [−1, 1]: yes.",
+            "f(−1) = f(1) = 1: yes.",
+            "Differentiable on (−1, 1): NO, there's a sharp corner at 0.",
+            "So Rolle's Theorem doesn't apply, and there is no c with f′(c) = 0 (f′ = ±1)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "curve-sketching",
+      "title": "Sheet 6 · Curve Sketching: First & Second Derivative Tests",
+      "topic": "Curve sketching",
+      "instructions": "Active recall: cover the solution and work each problem on paper first. Stuck after 2 minutes? Reveal the hint, then try again. Reveal the full solution only to check, and mark each problem ✓ (solid) / ~ (shaky) / ✗ (missed). Redo the ✗ ones tomorrow.",
+      "problems": [
+        {
+          "n": 1,
+          "source": "Final Review #1 Q35",
+          "prompt": "For f(x) = x³ − 12x² + 21x, find the intervals of increase/decrease and the relative extrema.",
+          "answer": "Inc (−∞, 1) ∪ (7, ∞); dec (1, 7); rel max at x = 1 (f = 10); rel min at x = 7 (f = −98)",
+          "hint": "Factor f′ completely, then make a sign chart.",
+          "solution": [
+            "f′ = 3x² − 24x + 21 = 3(x − 1)(x − 7).",
+            "Sign chart: + on (−∞, 1), − on (1, 7), + on (7, ∞).",
+            "+ → − at x = 1 gives a rel max, f(1) = 10.",
+            "− → + at x = 7 gives a rel min, f(7) = 343 − 588 + 147 = −98."
+          ]
+        },
+        {
+          "n": 2,
+          "source": "Final Review #1 Q37",
+          "prompt": "For f(x) = 7x⁴ − 6x² + 1, find the concavity and inflection points.",
+          "answer": "CU for |x| > √7/7, CD for |x| < √7/7, IPs at x = ±√7/7",
+          "hint": "Set f″ = 0, then check the sign on each side.",
+          "solution": [
+            "f′ = 28x³ − 12x and f″ = 84x² − 12.",
+            "f″ = 0 gives x² = 1/7, so x = ±√7/7 ≈ ±0.378.",
+            "f″ > 0 outside, < 0 between them, so the sign changes and both are IPs."
+          ]
+        },
+        {
+          "n": 3,
+          "source": "Final Review #3 Q13",
+          "prompt": "Find the local extrema of f(x) = (x − 1)(x + 2)².",
+          "answer": "Local max (−2, 0); local min (0, −4). The key prints these swapped.",
+          "hint": "Product rule, then FACTOR out (x + 2), the same move as in your Grok chat about factoring the GCF.",
+          "solution": [
+            "f′ = (x + 2)² + 2(x − 1)(x + 2) = (x + 2)[(x + 2) + 2(x − 1)] = (x + 2)(3x) = 3x(x + 2).",
+            "Critical numbers: x = −2, 0.",
+            "Sign chart: + | − | +.",
+            "Max at x = −2: f(−2) = 0. Min at x = 0: f(0) = −4."
+          ]
+        },
+        {
+          "n": 4,
+          "source": "Final Review #2 Q8",
+          "prompt": "Find the local extrema of f(x) = x√(8 − x²).",
+          "answer": "Local max (2, 4); local min (−2, −4). (The key's ‘(−2, 4)’ is a typo.) Endpoints: (−√8, 0) and (√8, 0).",
+          "hint": "The domain is [−√8, √8]. Use the product rule and a common denominator.",
+          "solution": [
+            "f′ = √(8 − x²) + x·(−x)/√(8 − x²) = (8 − 2x²)/√(8 − x²).",
+            "f′ = 0 gives x = ±2 (f′ is undefined at the endpoints ±√8).",
+            "Sign: − on (−√8, −2), + on (−2, 2), − on (2, √8).",
+            "Min at (−2, f(−2)) = (−2, −4). Max at (2, 4)."
+          ]
+        },
+        {
+          "n": 5,
+          "source": "Final Review #2 Q13",
+          "prompt": "For f(x) = 2x³ − 14x² + 22x − 5: increasing/decreasing and concavity.",
+          "answer": "Inc (−∞, 1) ∪ (11/3, ∞); dec (1, 11/3); CU (7/3, ∞); CD (−∞, 7/3)",
+          "hint": "f′ factors as 2(3x − 11)(x − 1).",
+          "solution": [
+            "f′ = 6x² − 28x + 22 = 2(3x² − 14x + 11) = 2(3x − 11)(x − 1).",
+            "Sign: + | − | + around 1 and 11/3.",
+            "f″ = 12x − 28 = 0 gives x = 7/3, which is the inflection point."
+          ]
+        },
+        {
+          "n": 6,
+          "source": "Ch 4 Review #3 FRQ 1 (teacher-focus problem)",
+          "prompt": "h(8) = 1, h′(x) = (x^(2/3) − 1)/x^(2/3), h continuous. (a) Horizontal tangents? (b) Critical points of h′? (c) Relative extrema of h? (d) Where is h concave up? (e) Tangent line at x = 8. (f) Is it above or below h?",
+          "answer": "(a) x = ±1 (b) x = 0 (c) rel max x = 0, rel mins x = ±1 (d) (0, ∞) (e) y − 1 = (3/4)(x − 8) (f) below, since h″(8) > 0",
+          "hint": "Rewrite h′ = 1 − x^(−2/3) first. Every part gets easier.",
+          "solution": [
+            "(a) h′ = 0 means x^(2/3) = 1, so x = ±1.",
+            "(b) h″ = (2/3)x^(−5/3) = 2/(3x^(5/3)). It is never 0 and undefined at 0, so the only critical point of h′ is x = 0.",
+            "(c) Sign of h′: − on (−∞, −1), + on (−1, 0), − on (0, 1), + on (1, ∞). Mins at ±1, max at 0.",
+            "(d) h″ > 0 for x > 0, so CU on (0, ∞).",
+            "(e) h′(8) = 1 − 8^(−2/3) = 1 − 1/4 = 3/4, so y − 1 = (3/4)(x − 8).",
+            "(f) h″(8) > 0 means concave up, so the tangent line lies BELOW the curve."
+          ]
+        },
+        {
+          "n": 7,
+          "source": "Ch 4 Review #3 FRQ 2",
+          "prompt": "Analyze f(x) = 2x²/(x² − 1): domain, intercepts, asymptotes, inc/dec, extrema, concavity, inflection points.",
+          "answer": "Domain x ≠ ±1; intercept (0, 0); VA x = ±1; HA y = 2; inc (−∞, −1) ∪ (−1, 0), dec (0, 1) ∪ (1, ∞); local max (0, 0); CU on (−∞, −1) ∪ (1, ∞), CD on (−1, 1); no inflection points",
+          "hint": "Even function. f′ = −4x/(x² − 1)².",
+          "solution": [
+            "Domain: x² − 1 ≠ 0, so x ≠ ±1. Nothing cancels, so there are no holes.",
+            "Intercepts: f(0) = 0, so the only one is (0, 0).",
+            "VA x = ±1. Degrees are equal, so the HA is y = 2/1 = 2.",
+            "f′ = [4x(x² − 1) − 2x²(2x)]/(x² − 1)² = −4x/(x² − 1)². Positive for x < 0, negative for x > 0, so there's a local max at (0, 0).",
+            "f″ = 4(3x² + 1)/(x² − 1)³. The top is always > 0, so the sign follows (x² − 1)³: CU for |x| > 1, CD for |x| < 1.",
+            "f″ only changes sign at the VAs (not in the domain), so there are no inflection points."
+          ]
+        },
+        {
+          "n": 8,
+          "source": "Review 4.1-4.5 (curve sketch)",
+          "prompt": "Analyze f(x) = x(x + 2)³: critical numbers, extrema, concavity, inflection points.",
+          "answer": "Dec (−∞, −1/2), inc (−1/2, ∞); local min (−1/2, −27/16); no extremum at x = −2; CU (−∞, −2) ∪ (−1, ∞), CD (−2, −1); IPs (−2, 0) and (−1, −1)",
+          "hint": "Factor out the GCF (x + 2)² from f′.",
+          "solution": [
+            "f′ = (x + 2)³ + 3x(x + 2)² = (x + 2)²(4x + 2).",
+            "Critical numbers: −2, −1/2. (x + 2)² ≥ 0, so f′ doesn't change sign at −2 (no extremum there).",
+            "f′ − → + at −1/2 gives a local min, f(−1/2) = (−1/2)(3/2)³ = −27/16.",
+            "f″ = 2(x + 2)(4x + 2) + 4(x + 2)² = (x + 2)(12x + 12) = 12(x + 1)(x + 2).",
+            "f″ changes sign at −2 and −1, so the IPs are (−2, 0) and (−1, −1)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "optimization",
+      "title": "Sheet 7 · Optimization",
+      "topic": "Optimization",
+      "instructions": "Active recall: cover the solution and work each problem on paper first. Stuck after 2 minutes? Reveal the hint, then try again. Reveal the full solution only to check, and mark each problem ✓ (solid) / ~ (shaky) / ✗ (missed). Redo the ✗ ones tomorrow.",
+      "problems": [
+        {
+          "n": 1,
+          "source": "Final Review #2 Q12",
+          "prompt": "Find the smallest possible perimeter of a rectangle with area 16 in².",
+          "answer": "16 in (4 in × 4 in)",
+          "hint": "Constraint: xy = 16. Write P in terms of x only.",
+          "solution": [
+            "y = 16/x, so P = 2x + 32/x for x > 0.",
+            "P′ = 2 − 32/x² = 0 gives x = 4.",
+            "P″ = 64/x³ > 0, so it's a minimum.",
+            "y = 4 and P = 16 in."
+          ]
+        },
+        {
+          "n": 2,
+          "source": "Final Review #2 Q14",
+          "prompt": "Find the point(s) on y = x² + 1 closest to (0, 2).",
+          "answer": "(±√2/2, 3/2)",
+          "hint": "Minimize the squared distance. Skip the square root.",
+          "solution": [
+            "D = x² + (x² + 1 − 2)² = x² + (x² − 1)² = x⁴ − x² + 1.",
+            "D′ = 4x³ − 2x = 2x(2x² − 1) = 0 gives x = 0, ±1/√2.",
+            "D(0) = 1 and D(±1/√2) = 1/4 − 1/2 + 1 = 3/4, the smaller one.",
+            "y = 1/2 + 1 = 3/2, so the points are (±√2/2, 3/2)."
+          ]
+        },
+        {
+          "n": 3,
+          "source": "Final Review #3 Q17",
+          "prompt": "An open-top box has volume 10 m³ and its length is twice its width. The base costs $13/m² and the sides cost $10/m². Find the minimum cost.",
+          "answer": "≈ $250.90",
+          "hint": "Width w, length 2w, height h. Use the volume to write h = 5/w².",
+          "solution": [
+            "V = 2w²h = 10, so h = 5/w².",
+            "Base: 13·2w². Sides: 10·(2·2wh + 2·wh) = 60wh = 300/w.",
+            "C(w) = 26w² + 300/w.",
+            "C′ = 52w − 300/w² = 0 gives w³ = 300/52, so w ≈ 1.7935 m.",
+            "C ≈ 26(3.2166) + 300/1.7935 ≈ 83.63 + 167.27 ≈ $250.90. (C″ > 0, so it's a min.)"
+          ]
+        },
+        {
+          "n": 4,
+          "source": "Final Review #3 Q20",
+          "prompt": "Find the point on y = 5x + 9 closest to the origin.",
+          "answer": "(−45/26, 9/26)",
+          "hint": "D = x² + (5x + 9)².",
+          "solution": [
+            "D′ = 2x + 2(5x + 9)(5) = 52x + 90.",
+            "D′ = 0 gives x = −45/26.",
+            "y = 5(−45/26) + 9 = 9/26."
+          ]
+        },
+        {
+          "n": 5,
+          "source": "Ch 4 Review #1 Q11",
+          "prompt": "Find the point on 6x + y = 9 closest to (−3, 1).",
+          "answer": "(45/37, 63/37)",
+          "hint": "Solve for y and minimize (x + 3)² + (y − 1)².",
+          "solution": [
+            "y = 9 − 6x, so y − 1 = 8 − 6x.",
+            "D = (x + 3)² + (8 − 6x)².",
+            "D′ = 2(x + 3) − 12(8 − 6x) = 74x − 90 = 0 gives x = 45/37.",
+            "y = 9 − 270/37 = 63/37."
+          ]
+        },
+        {
+          "n": 6,
+          "source": "Ch 4 Review #1 Q17",
+          "prompt": "Find two numbers whose difference is 100 and whose product is a minimum.",
+          "answer": "50 and −50 (product −2500)",
+          "hint": "Call them x and x − 100.",
+          "solution": [
+            "P = x(x − 100) = x² − 100x.",
+            "P′ = 2x − 100 = 0 gives x = 50.",
+            "P″ = 2 > 0, so it's a min. The numbers are 50 and −50."
+          ]
+        },
+        {
+          "n": 7,
+          "source": "FRQ Guide (Grok project file) P4",
+          "prompt": "A farmer has 2400 ft of fencing for a rectangular field along a straight river (no fence on the river side). What dimensions maximize the area?",
+          "answer": "600 ft (perpendicular sides) × 1200 ft (parallel side); area 720,000 ft²",
+          "hint": "Two short sides and one long side use the fence.",
+          "solution": [
+            "2x + y = 2400, so y = 2400 − 2x.",
+            "A = x(2400 − 2x) = 2400x − 2x².",
+            "A′ = 2400 − 4x = 0 gives x = 600, and A″ = −4 < 0, so it's a max.",
+            "y = 1200, and A = 720,000 ft²."
+          ]
+        },
+        {
+          "n": 8,
+          "source": "Written for practice",
+          "prompt": "Squares of side x are cut from the corners of a 12 in × 12 in sheet, and the sides are folded up to make an open box. Find the maximum volume.",
+          "answer": "128 in³ (at x = 2 in)",
+          "hint": "V = x(12 − 2x)² with 0 < x < 6.",
+          "solution": [
+            "V = x(12 − 2x)².",
+            "V′ = (12 − 2x)² − 4x(12 − 2x) = (12 − 2x)(12 − 6x).",
+            "In (0, 6): x = 2.",
+            "V(2) = 2·8² = 128 in³. V → 0 at both ends, so it's a max."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch4-end",
+      "title": "Sheet 8 · Limits at Infinity, Asymptotes, Antiderivatives & Newton's Method",
+      "topic": "Limits at infinity & antiderivatives",
+      "instructions": "Active recall: cover the solution and work each problem on paper first. Stuck after 2 minutes? Reveal the hint, then try again. Reveal the full solution only to check, and mark each problem ✓ (solid) / ~ (shaky) / ✗ (missed). Redo the ✗ ones tomorrow.",
+      "problems": [
+        {
+          "n": 1,
+          "source": "Review 4.1-4.5 Q6",
+          "prompt": "Evaluate lim x→−∞ (x + 2)/√(9x² + 1).",
+          "answer": "−1/3",
+          "hint": "√(9x² + 1) = |x|√(9 + 1/x²), and |x| = −x here.",
+          "solution": [
+            "For x < 0: √(9x² + 1) = −x√(9 + 1/x²).",
+            "Expression = (x + 2)/(−x√(9 + 1/x²)) = (1 + 2/x)/(−√(9 + 1/x²)).",
+            "→ 1/(−3) = −1/3."
+          ]
+        },
+        {
+          "n": 2,
+          "source": "Review 4.1-4.5 Q8",
+          "prompt": "Evaluate lim x→−∞ (x + √(x² + 2x)).",
+          "answer": "−1",
+          "hint": "∞ − ∞: multiply by the conjugate (x − √(x² + 2x)).",
+          "solution": [
+            "(x² − (x² + 2x))/(x − √(x² + 2x)) = −2x/(x − √(x² + 2x)).",
+            "For x < 0: √(x² + 2x) = −x√(1 + 2/x), so the bottom is x(1 + √(1 + 2/x)).",
+            "−2x/(x(1 + √(1 + 2/x))) = −2/(1 + √(1 + 2/x)) → −2/2 = −1."
+          ]
+        },
+        {
+          "n": 3,
+          "source": "Ch 4 Review #3 Q16",
+          "prompt": "Find ALL asymptotes (and any holes) of f(x) = (x + 3)(x² − 4)/((x² − 9)(x + 4)).",
+          "answer": "Hole at (−3, −5/6); VA x = 3 and x = −4; HA y = 1",
+          "hint": "Factor x² − 9 and look for a cancellation.",
+          "solution": [
+            "f = (x + 3)(x − 2)(x + 2)/((x − 3)(x + 3)(x + 4)).",
+            "(x + 3) cancels, giving a hole at x = −3. Simplified f = (x² − 4)/((x − 3)(x + 4)), and f(−3) = 5/(−6) = −5/6.",
+            "VA: x = 3 and x = −4.",
+            "Degree 2 over degree 2 with leading coefficients 1/1, so the HA is y = 1."
+          ]
+        },
+        {
+          "n": 4,
+          "source": "Review 4.1-4.5 Q9",
+          "prompt": "Find the slant asymptote of y = (x³ − x)/(x² − 6x + 5).",
+          "answer": "y = x + 6",
+          "hint": "Long division (or simplify first: x(x + 1)/(x − 5)).",
+          "solution": [
+            "Simplify: x(x − 1)(x + 1)/((x − 1)(x − 5)) = (x² + x)/(x − 5) for x ≠ 1 (hole at x = 1).",
+            "Divide: x² + x = (x − 5)(x + 6) + 30.",
+            "y = x + 6 + 30/(x − 5), so the slant asymptote is y = x + 6."
+          ]
+        },
+        {
+          "n": 5,
+          "source": "Ch 4 Review #1 Q12",
+          "prompt": "a(t) = 3/√t. v(4) = 20 and x(4) = 7. Find x(t).",
+          "answer": "x(t) = 4t^(3/2) + 8t − 57",
+          "hint": "Integrate twice and use one condition after each integration.",
+          "solution": [
+            "v = ∫3t^(−1/2)dt = 6t^(1/2) + C.",
+            "v(4) = 12 + C = 20, so C = 8.",
+            "x = ∫(6t^(1/2) + 8)dt = 4t^(3/2) + 8t + D.",
+            "x(4) = 4·8 + 32 + D = 7, so D = −57."
+          ]
+        },
+        {
+          "n": 6,
+          "source": "Ch 4 Review #3 Q12",
+          "prompt": "a(t) = 4 − 6t + 40t³, v(0) = 1, s(0) = 2. Find s(t).",
+          "answer": "s(t) = 2t⁵ − t³ + 2t² + t + 2",
+          "hint": "Same routine: v first, then s.",
+          "solution": [
+            "v = 4t − 3t² + 10t⁴ + C, and v(0) = 1 gives C = 1.",
+            "s = 2t² − t³ + 2t⁵ + t + D, and s(0) = 2 gives D = 2."
+          ]
+        },
+        {
+          "n": 7,
+          "source": "Ch 4 Review #3 Q17",
+          "prompt": "Use Newton's method on x³ + 2x − 4 = 0 with x₁ = 1 to find x₂.",
+          "answer": "x₂ = 6/5 = 1.2",
+          "hint": "xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ).",
+          "solution": [
+            "f(1) = 1 + 2 − 4 = −1.",
+            "f′ = 3x² + 2, so f′(1) = 5.",
+            "x₂ = 1 − (−1)/5 = 6/5."
+          ]
+        },
+        {
+          "n": 8,
+          "source": "Ch 4 Review #1 Q16",
+          "prompt": "f″(x) = 20x³ + 12x² + 4, f(0) = 8, f(1) = 5. Find f(2).",
+          "answer": "50",
+          "hint": "Two unknown constants. Use both conditions on f itself.",
+          "solution": [
+            "f′ = 5x⁴ + 4x³ + 4x + C.",
+            "f = x⁵ + x⁴ + 2x² + Cx + D.",
+            "f(0) = D = 8. f(1) = 1 + 1 + 2 + C + 8 = 5, so C = −7.",
+            "f(2) = 32 + 16 + 8 − 14 + 8 = 50."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mock-final",
+      "title": "Sheet 9 · Past Paper: Mock Semester Final (mixed, timed)",
+      "topic": "Mixed: full final",
+      "instructions": "Active recall: cover the solution and work each problem on paper first. Stuck after 2 minutes? Reveal the hint, then try again. Reveal the full solution only to check, and mark each problem ✓ (solid) / ~ (shaky) / ✗ (missed). Redo the ✗ ones tomorrow. Timed: 50 minutes, no notes, no calculator, like a past paper. Score it, then log each miss as concept / algebra / forgot a step.",
+      "problems": [
+        {
+          "n": 1,
+          "source": "Written for practice",
+          "prompt": "Evaluate lim x→∞ (5x³ − 2x)/(7 − 2x³).",
+          "answer": "−5/2",
+          "hint": "Equal degrees.",
+          "solution": [
+            "Leading terms: 5x³ and −2x³.",
+            "Ratio: 5/(−2) = −5/2."
+          ]
+        },
+        {
+          "n": 2,
+          "source": "Written for practice",
+          "prompt": "Evaluate lim x→2 (x² − 4)/(x² + x − 6).",
+          "answer": "4/5",
+          "hint": "0/0. Factor both.",
+          "solution": [
+            "(x − 2)(x + 2)/((x − 2)(x + 3)) = (x + 2)/(x + 3).",
+            "→ 4/5."
+          ]
+        },
+        {
+          "n": 3,
+          "source": "Written for practice",
+          "prompt": "Differentiate f(x) = (2x + 1)⁴·sin x.",
+          "answer": "f′ = 8(2x + 1)³sin x + (2x + 1)⁴cos x",
+          "hint": "Product rule, with the chain rule on (2x + 1)⁴.",
+          "solution": [
+            "[(2x + 1)⁴]′ = 4(2x + 1)³·2 = 8(2x + 1)³.",
+            "f′ = 8(2x + 1)³sin x + (2x + 1)⁴cos x."
+          ]
+        },
+        {
+          "n": 4,
+          "source": "Written for practice",
+          "prompt": "Find the tangent line to x³ + xy + y² = 7 at (1, 2).",
+          "answer": "y − 2 = −(x − 1)",
+          "hint": "Differentiate implicitly, then plug in the point.",
+          "solution": [
+            "3x² + y + xy′ + 2yy′ = 0.",
+            "At (1, 2): 3 + 2 + y′ + 4y′ = 0, so y′ = −1.",
+            "y − 2 = −1(x − 1)."
+          ]
+        },
+        {
+          "n": 5,
+          "source": "Written for practice",
+          "prompt": "The edge of a cube grows at 2 cm/s. How fast is the volume growing when the edge is 5 cm?",
+          "answer": "150 cm³/s",
+          "hint": "V = s³.",
+          "solution": [
+            "dV/dt = 3s²(ds/dt).",
+            "= 3(25)(2) = 150 cm³/s."
+          ]
+        },
+        {
+          "n": 6,
+          "source": "Written for practice",
+          "prompt": "Find c guaranteed by the MVT for f(x) = x² − 4x + 1 on [0, 5].",
+          "answer": "c = 5/2",
+          "hint": "Secant slope = (f(5) − f(0))/5.",
+          "solution": [
+            "f(0) = 1 and f(5) = 6, so the slope is 1.",
+            "f′ = 2c − 4 = 1 gives c = 5/2, which is in (0, 5)."
+          ]
+        },
+        {
+          "n": 7,
+          "source": "Written for practice",
+          "prompt": "For f(x) = x³ − 6x² + 9x + 1, find the relative extrema and the inflection point.",
+          "answer": "Rel max (1, 5); rel min (3, 1); inflection point (2, 3)",
+          "hint": "f′ = 3(x − 1)(x − 3).",
+          "solution": [
+            "f′ = 3x² − 12x + 9 = 3(x − 1)(x − 3), sign + | − | +.",
+            "Max at x = 1: f(1) = 5. Min at x = 3: f(3) = 1.",
+            "f″ = 6x − 12 = 0 at x = 2, where the sign changes. f(2) = 3."
+          ]
+        },
+        {
+          "n": 8,
+          "source": "Written for practice",
+          "prompt": "Find the absolute max and min of f(x) = x³ − 3x on [0, 3].",
+          "answer": "Abs max 18 at x = 3; abs min −2 at x = 1",
+          "hint": "Closed Interval Method: don't forget the endpoints.",
+          "solution": [
+            "f′ = 3x² − 3 = 0 gives x = ±1, and only x = 1 is in [0, 3].",
+            "f(0) = 0, f(1) = −2, f(3) = 18."
+          ]
+        },
+        {
+          "n": 9,
+          "source": "Written for practice",
+          "prompt": "Two positive numbers add to 20. Maximize the product of one number and the SQUARE of the other.",
+          "answer": "40/3 (the squared one) and 20/3",
+          "hint": "P = x²(20 − x) on 0 < x < 20.",
+          "solution": [
+            "P = 20x² − x³.",
+            "P′ = 40x − 3x² = x(40 − 3x) = 0 gives x = 40/3.",
+            "P″ = 40 − 6x < 0 at 40/3, so it's a max. The other number is 20/3."
+          ]
+        },
+        {
+          "n": 10,
+          "source": "Written for practice",
+          "prompt": "a(t) = 6t, v(0) = −3, s(0) = 2. Find s(t) and when the particle is at rest.",
+          "answer": "s(t) = t³ − 3t + 2; at rest at t = 1",
+          "hint": "At rest means v = 0.",
+          "solution": [
+            "v = 3t² − 3 (C = −3).",
+            "s = t³ − 3t + 2 (D = 2).",
+            "v = 0 gives t² = 1, so t = 1 (t ≥ 0)."
+          ]
+        }
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "group": "Limits",
+      "items": [
+        {
+          "name": "0/0 means more algebra",
+          "formula": "Factor and cancel · multiply by the conjugate · combine fractions",
+          "note": "Final Review #1 Q3–4, #3 Q2–4"
+        },
+        {
+          "name": "Limits at ±∞ (rational)",
+          "formula": "deg top < deg bottom → 0 · equal → ratio of leading coefficients · top bigger → ±∞ (slant if exactly +1)",
+          "note": "Divide by the highest power in the denominator"
+        },
+        {
+          "name": "Square roots at −∞",
+          "formula": "√(x²) = |x| = −x when x < 0",
+          "note": "Review 4.1-4.5 Q6, Q8"
+        },
+        {
+          "name": "Continuity at x = c",
+          "formula": "f(c) exists, lim x→c f(x) exists, and lim x→c f(x) = f(c)",
+          "note": "Check both one-sided limits for piecewise functions"
+        },
+        {
+          "name": "Definition of the derivative",
+          "formula": "f′(x) = lim h→0 [f(x + h) − f(x)]/h",
+          "note": "lim h→0 [f(a + h) − f(a)]/h is just f′(a)"
+        }
+      ]
+    },
+    {
+      "group": "Derivative rules",
+      "items": [
+        {
+          "name": "Power",
+          "formula": "d/dx xⁿ = n·xⁿ⁻¹",
+          "note": "Rewrite roots and fractions: √x = x^(1/2), 1/x² = x⁻²"
+        },
+        {
+          "name": "Product",
+          "formula": "(fg)′ = f′g + fg′",
+          "note": ""
+        },
+        {
+          "name": "Quotient",
+          "formula": "(f/g)′ = (f′g − fg′)/g²",
+          "note": "‘Low d-high minus high d-low, over low squared’"
+        },
+        {
+          "name": "Chain",
+          "formula": "d/dx f(g(x)) = f′(g(x))·g′(x)",
+          "note": "Peel the layers outside-in, e.g. cos³(12x)"
+        },
+        {
+          "name": "Exponential & log",
+          "formula": "(eˣ)′ = eˣ · (aˣ)′ = aˣ ln a · (ln x)′ = 1/x",
+          "note": "Use log rules first: ln(x e^(x²)) = ln x + x²"
+        }
+      ]
+    },
+    {
+      "group": "Trig derivatives",
+      "items": [
+        {
+          "name": "sin and cos",
+          "formula": "(sin x)′ = cos x · (cos x)′ = −sin x",
+          "note": "Cycle: sin → cos → −sin → −cos"
+        },
+        {
+          "name": "tan and cot",
+          "formula": "(tan x)′ = sec²x · (cot x)′ = −csc²x",
+          "note": ""
+        },
+        {
+          "name": "sec and csc",
+          "formula": "(sec x)′ = sec x tan x · (csc x)′ = −csc x cot x",
+          "note": ""
+        },
+        {
+          "name": "Inverse trig",
+          "formula": "(arcsin x)′ = 1/√(1 − x²) · (arccos x)′ = −1/√(1 − x²) · (arctan x)′ = 1/(1 + x²)",
+          "note": "Calculator Practice #5, #6"
+        }
+      ]
+    },
+    {
+      "group": "Lines & approximation",
+      "items": [
+        {
+          "name": "Tangent line",
+          "formula": "y − f(a) = f′(a)(x − a)",
+          "note": ""
+        },
+        {
+          "name": "Normal line",
+          "formula": "slope = −1/f′(a)",
+          "note": "Finals Practice #3"
+        },
+        {
+          "name": "Linearization",
+          "formula": "L(x) = f(a) + f′(a)(x − a)",
+          "note": "Final Review #1 Q30–31"
+        },
+        {
+          "name": "Newton's method",
+          "formula": "xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ)",
+          "note": "Fails when f′(xₙ) ≈ 0"
+        },
+        {
+          "name": "Implicit differentiation",
+          "formula": "Differentiate both sides; every y-term gets ·y′; solve for y′",
+          "note": "Product rule on xy terms"
+        }
+      ]
+    },
+    {
+      "group": "Theorems",
+      "items": [
+        {
+          "name": "Extreme Value Theorem",
+          "formula": "f continuous on [a, b] ⇒ f has an absolute max and min on [a, b]",
+          "note": "Closed Interval Method: critical numbers + endpoints"
+        },
+        {
+          "name": "Mean Value Theorem",
+          "formula": "f continuous on [a, b], differentiable on (a, b) ⇒ some c in (a, b) has f′(c) = [f(b) − f(a)]/(b − a)",
+          "note": "Instantaneous slope = average slope"
+        },
+        {
+          "name": "Rolle's Theorem",
+          "formula": "Same hypotheses + f(a) = f(b) ⇒ some c in (a, b) has f′(c) = 0",
+          "note": "Set f′ = 0; keep c strictly inside"
+        },
+        {
+          "name": "Critical number",
+          "formula": "c in the domain with f′(c) = 0 or f′(c) undefined",
+          "note": "x^(2/3) at 0 counts"
+        }
+      ]
+    },
+    {
+      "group": "Curve analysis",
+      "items": [
+        {
+          "name": "First Derivative Test",
+          "formula": "f′ + → − ⇒ rel max · f′ − → + ⇒ rel min · no sign change ⇒ neither",
+          "note": "Justify with a sentence"
+        },
+        {
+          "name": "Second Derivative Test",
+          "formula": "f′(c) = 0 and f″(c) > 0 ⇒ min · f″(c) < 0 ⇒ max · f″(c) = 0 ⇒ inconclusive",
+          "note": ""
+        },
+        {
+          "name": "Concavity",
+          "formula": "f″ > 0 ⇒ concave up · f″ < 0 ⇒ concave down",
+          "note": "Concave up ⇒ curve sits ABOVE its tangent line"
+        },
+        {
+          "name": "Inflection point",
+          "formula": "f″ changes sign (and f is continuous there); y-value from the ORIGINAL f",
+          "note": "f″ = 0 alone isn't enough (x⁴ at 0)"
+        },
+        {
+          "name": "Reading a graph of f′",
+          "formula": "Above the axis ⇒ f increasing · crosses + → − ⇒ max · f′ rising ⇒ f concave up · peak/valley of f′ ⇒ inflection of f",
+          "note": "Final Review #1 Q40"
+        },
+        {
+          "name": "Rational graphing checklist",
+          "formula": "Factor → holes → domain → intercepts → VA/HA/slant → f′ sign chart → f″ sign chart → sketch",
+          "note": "Holes come from cancelling in the ORIGINAL f"
+        }
+      ]
+    },
+    {
+      "group": "Related rates & optimization geometry",
+      "items": [
+        {
+          "name": "Sphere",
+          "formula": "V = (4/3)πr³ ⇒ V′ = 4πr²r′ · A = 4πr² ⇒ A′ = 8πr r′",
+          "note": "Final Review #1 Q41–43"
+        },
+        {
+          "name": "Cone",
+          "formula": "V = (1/3)πr²h; use similar triangles to remove r first",
+          "note": "Final Review #2 Q11 (r = h/2)"
+        },
+        {
+          "name": "Right triangle / distance",
+          "formula": "z² = x² + y² ⇒ z z′ = x x′ + y y′",
+          "note": "Final Review #2 Q10, #3 Q16"
+        },
+        {
+          "name": "Circle",
+          "formula": "A = πr² ⇒ A′ = 2πr r′",
+          "note": ""
+        },
+        {
+          "name": "Distance to a point",
+          "formula": "Minimize D = (x − a)² + (y − b)² (no square root needed)",
+          "note": "Final Review #2 Q14, #3 Q20"
+        }
+      ]
+    },
+    {
+      "group": "Antiderivatives & motion",
+      "items": [
+        {
+          "name": "Power rule (reverse)",
+          "formula": "∫xⁿ dx = xⁿ⁺¹/(n + 1) + C, n ≠ −1",
+          "note": ""
+        },
+        {
+          "name": "Trig",
+          "formula": "∫cos x dx = sin x + C · ∫sin x dx = −cos x + C · ∫sec²x dx = tan x + C",
+          "note": ""
+        },
+        {
+          "name": "Motion",
+          "formula": "v = s′, a = v′ = s″ · v = ∫a dt, s = ∫v dt (use v(0), s(0) for the constants)",
+          "note": "Speeding up ⇔ v and a have the same sign"
+        }
+      ]
+    }
+  ]
 }

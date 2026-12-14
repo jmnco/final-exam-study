@@ -458,6 +458,21 @@ export function handleAction(action, el) {
     check();
     return true;
   }
+  if (action === "apply-ext") {
+    const key = el.dataset.key;
+    const area = document.querySelector(`[data-ui="ext-${key}"]`);
+    const text = area?.value?.trim() || "";
+    try {
+      if (!text) delete data[key];
+      else data[key] = JSON.parse(text);
+      editor.extError = "";
+      store.touch();
+    } catch (error) {
+      editor.extError = error.message;
+    }
+    requestRender({ keepScroll: true });
+    return true;
+  }
   if (action === "publish") {
     publish();
     return true;
@@ -755,6 +770,32 @@ function tipsSection(data) {
   `;
 }
 
+function extensionsSection(data) {
+  const blocks = [
+    ["practiceSheets", "Practice sheets"],
+    ["calculator", "Calculator"],
+    ["formulas", "Formulas"],
+  ];
+  return `
+    <section>
+      <h2>Sheets, calculator, and formulas</h2>
+      <p class="hint">These are stored as JSON. Edit the text, then apply. An empty box removes that block.</p>
+      ${editor.extError ? `<p class="status is-bad" role="alert">${esc(editor.extError)}</p>` : ""}
+      ${blocks
+        .map(([key, label]) => {
+          const value = data[key];
+          const text = value == null ? "" : JSON.stringify(value, null, 2);
+          return `
+          <label class="field">${label}
+            <textarea data-ui="ext-${key}" rows="12" spellcheck="false">${esc(text)}</textarea>
+          </label>
+          <button type="button" class="btn" data-action="apply-ext" data-key="${key}">Apply ${esc(label)}</button>`;
+        })
+        .join("")}
+    </section>
+  `;
+}
+
 function publishSection(entry) {
   const paths = ["data/index.json", ...(store.working?.index.classes || []).map((item) => `data/classes/${item.file}`)];
   const incomplete = store.working ? incompleteCount(store.working) : 0;
@@ -836,6 +877,7 @@ export function renderEdit(classId) {
     ["cards", "Flashcards"],
     ["passages", "Passages"],
     ["tips", "Tips"],
+    ["extensions", "Sheets & formulas"],
     ["publish", "Publish"],
   ];
   return `
@@ -891,8 +933,9 @@ export function renderEdit(classId) {
       ${editor.section === "cards" ? cardsSection(data) : ""}
       ${editor.section === "passages" ? passagesSection(data) : ""}
       ${editor.section === "tips" ? tipsSection(data) : ""}
+      ${editor.section === "extensions" ? extensionsSection(data) : ""}
       ${editor.section === "publish" ? publishSection(entry) : ""}
-      ${editor.section === "topics" || !["cards", "passages", "tips", "publish"].includes(editor.section) ? topicsSection(data) : ""}
+      ${editor.section === "topics" || !["cards", "passages", "tips", "extensions", "publish"].includes(editor.section) ? topicsSection(data) : ""}
     </section>
   `;
 }

@@ -11,6 +11,7 @@ import {
   dealQuestion,
   detectImport,
   ensureCollections,
+  gradeNumeric,
   isPlaceholder,
   isValidQuestion,
   makeItems,
@@ -19,6 +20,7 @@ import {
   sectionFlags,
   slugify,
   speedPoints,
+  splitSource,
   takeCount,
   uniqueId,
 } from "../src/logic.js";
@@ -71,8 +73,8 @@ test("ensureCollections does not dirty the published AP Lit file", () => {
 });
 
 test("empty classes are placeholders and hide every section", () => {
-  const empty = JSON.parse(readFileSync(new URL("../data/classes/class-4.json", import.meta.url), "utf8"));
-  assert.equal(empty.class, "Class 4");
+  const empty = JSON.parse(readFileSync(new URL("../data/classes/class-5.json", import.meta.url), "utf8"));
+  assert.equal(empty.class, "Class 5");
   assert.equal(isPlaceholder(empty), true);
   assert.deepEqual(sectionFlags(empty), { quiz: false, cards: false, passages: false, tips: false });
 });
@@ -81,7 +83,7 @@ test("forensics and physics fill two tabs and hide empty passages", () => {
   const index = JSON.parse(readFileSync(new URL("../data/index.json", import.meta.url), "utf8"));
   assert.deepEqual(
     index.classes.map((entry) => entry.id),
-    ["ap-lit", "forensics", "ap-physics-1", "class-4", "class-5"],
+    ["ap-lit", "forensics", "ap-physics-1", "ap-calc", "class-5"],
   );
   assert.equal(index.classes[1].short, "Forensics");
   assert.equal(index.classes[2].short, "Physics");
@@ -113,6 +115,17 @@ test("forensics and physics fill two tabs and hide empty passages", () => {
   assert.match(displacement.explanation, /√\(40² \+ 30²\)/);
   const friction = physics.topics.find((topic) => topic.id === "friction").questions[0];
   assert.equal(friction.choices[0], "Ff = μk FN");
+  assert.equal(physics.practiceSheets.length, 5);
+  assert.ok(physics.formulas.length >= 1);
+  const calc = JSON.parse(readFileSync(new URL("../data/classes/class-4.json", import.meta.url), "utf8"));
+  assert.equal(calc.class, "AP Calculus AB");
+  assert.equal(calc.mode, "math");
+  assert.equal(calc.calculator.sets.every((set) => set.questions.length === 5), true);
+  assert.equal(splitSource(calc.topics[0].questions[0].q).source.includes("Final Review"), true);
+  assert.equal(gradeNumeric("55.598", [55.59815]), true);
+  assert.equal(gradeNumeric("55.5981", [55.59815]), true);
+  assert.equal(gradeNumeric("55.59", [55.59815]), false);
+  assert.equal(gradeNumeric("-1", [-1]), true);
 });
 
 test("answer order is shuffled without losing the correct choice", () => {

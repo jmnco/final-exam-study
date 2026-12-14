@@ -1,14 +1,18 @@
-import "@fontsource/fraunces/600.css";
-import "@fontsource/fraunces/700.css";
 import "@fontsource/source-sans-3/400.css";
+import "@fontsource/source-serif-4/600.css";
+import "@fontsource/source-serif-4/700.css";
 import "@fontsource/source-sans-3/600.css";
 import "@fontsource/source-sans-3/700.css";
 import "./styles.css";
 import { afterQuizRender, handleAction as quizAction, isActivePlay, onField as quizField, onKey as quizKey, practiceTopic, renderPassageStart, renderPlayer, renderQuiz, playingPassage } from "./quiz.js";
-import { handleAction as cardAction, onKey as cardKey, renderCards } from "./cards.js";
+import { handleAction as cardAction, onKey as cardKey, onUi as cardUi, renderCards } from "./cards.js";
 import { consumeToastHold, dismissToast, editor, handleAction as editAction, importFile, onUi, renderEdit, takeFocus } from "./edit.js";
 import { esc, isAccent, isPlaceholder, sectionFlags } from "./logic.js";
 import { renderOverview, renderPassages, renderTips } from "./pages.js";
+import { courseModules, defaultModule, renderCourseHead, renderCrumbs, renderHome, renderSidebar, renderTipsRail } from "./course.js";
+import { afterRender as afterSheets, handleAction as sheetAction, onKey as sheetKey, onUi as sheetUi, renderSheet, renderSheetList } from "./sheets.js";
+import { handleAction as formulaAction, renderFormulas } from "./formulas.js";
+import { afterRender as afterCalc, handleAction as calcAction, onUi as calcUi, renderCalculator } from "./calculator.js";
 import { setRenderer, requestRender } from "./bus.js";
 import { store } from "./store.js";
 
@@ -23,6 +27,7 @@ function parseRoute(hash) {
       return part;
     }
   });
+  if (!parts.length) return { name: "home" };
   if (parts[0] === "edit") return { name: "edit", classId: parts[1] || null };
   if (parts[0] === "class" && parts[1]) {
     const classId = parts[1];
@@ -30,30 +35,42 @@ function parseRoute(hash) {
       const passageIndex = Number(parts[3]);
       return { name: "passage", classId, passageIndex: Number.isInteger(passageIndex) ? passageIndex : 0 };
     }
+    if (parts[2] === "sheet") return { name: "sheet", classId, sheetId: parts[3] || "" };
+    if (parts[2] === "calc") return { name: "calc", classId, setId: parts[3] || "" };
     const name = parts[2] || "overview";
-    if (["overview", "quiz", "cards", "passages", "tips"].includes(name)) return { name, classId };
+    if (["overview", "quiz", "cards", "passages", "tips", "sheets", "formulas", "calculator"].includes(name)) {
+      return { name, classId };
+    }
     return { name: "overview", classId };
   }
-  return { name: "overview", classId: null };
+  return { name: "home" };
 }
 
 function routeToHash(route) {
+  if (route.name === "home") return "#/";
   if (route.name === "edit") return route.classId ? `#/edit/${encodeURIComponent(route.classId)}` : "#/edit";
   if (!route.classId) return "#/";
   const id = encodeURIComponent(route.classId);
   if (route.name === "overview") return `#/class/${id}`;
   if (route.name === "passage") return `#/class/${id}/passage/${route.passageIndex || 0}`;
+  if (route.name === "sheet") return `#/class/${id}/sheet/${encodeURIComponent(route.sheetId || "")}`;
+  if (route.name === "calc") return `#/class/${id}/calc/${encodeURIComponent(route.setId || "")}`;
   return `#/class/${id}/${route.name}`;
 }
 
 function normalize(route) {
+  if (route.name === "home") return route;
   const ids = store.working.index.classes.map((entry) => entry.id);
   if (route.name === "edit") {
     const classId = route.classId && ids.includes(route.classId) ? route.classId : ids[0] || null;
     return { name: "edit", classId };
   }
-  const classId = route.classId && ids.includes(route.classId) ? route.classId : ids[0] || null;
-  if (!classId) return { name: "overview", classId: null };
+  const classId = route.classId && ids.includes(route.classId) ? route.classId : null;
+  if (!classId) return { name: "home" };
+  if (route.name === "overview") {
+    const module = defaultModule(store.classData(classId));
+    return { name: module, classId };
+  }
   return { ...route, classId };
 }
 
@@ -68,6 +85,7 @@ function titleFor(route) {
     tips: "Tips",
     edit: "Edit",
   };
+  if (route.name === "home") return "Final Exam Study · Fall 2026";
   if (!name) return "Final Exam Study";
   return `${labels[route.name] || "Study"} · ${name}`;
 }
@@ -121,13 +139,13 @@ function topbar(route) {
   const entries = store.working.index.classes;
   const currentId = route.classId || entries[0]?.id;
   const editHref = currentId ? `#/edit/${encodeURIComponent(currentId)}` : "#/edit";
-  const homeHref = currentId ? `#/class/${encodeURIComponent(currentId)}` : "#/";
+  const homeHref = "#/";
   return `
     <header class="topbar">
       <div class="wrap topbar-row">
         <a class="brand" href="${homeHref}">
           <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 8.5c3-1.6 6.2-1.2 10 1.2 3.8-2.4 7-2.8 10-1.2V24c-3-1.6-6.2-1.2-10 1.2C12.2 22.8 9 22.4 6 24V8.5z"></path><path d="M16 9.7v14.2"></path></svg>
-          <span>Final Exam Study</span>
+          <span>Final Exam Study <span class="brand-term">· Fall 2026</span></span>
         </a>
         <div class="top-actions">
           <button type="button" class="icon-btn" data-action="toggle-theme" aria-label="${theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}">${icon(theme)}</button>
@@ -176,13 +194,7 @@ function banner(route) {
   `;
 }
 
-function body(route) {
-  if (route.name === "edit") return renderEdit(route.classId);
-  if (!route.classId) {
-    return `<section class="empty"><h1>No classes yet</h1><p><a class="btn primary" href="#/edit">Add a class</a></p></section>`;
-  }
-  const data = store.classData(route.classId);
-  if (!data) return `<p>That class is missing.</p>`;
+function moduleBody(route, data) {
   const flags = sectionFlags(data);
   if (route.name === "quiz" && flags.quiz) return renderQuiz(route.classId, data);
   if (route.name === "cards" && flags.cards) return renderCards(route.classId, data);
@@ -196,7 +208,33 @@ function body(route) {
     return `<div class="passage-play">${renderPassageStart(route.classId, passage, route.passageIndex)}</div>`;
   }
   if (route.name === "tips" && flags.tips) return renderTips(data);
+  if (route.name === "sheets" && data.practiceSheets?.length) return renderSheetList(route.classId, data);
+  if (route.name === "sheet") return renderSheet(route.classId, data, route.sheetId);
+  if (route.name === "formulas" && data.formulas?.length) return renderFormulas(data);
+  if ((route.name === "calculator" || route.name === "calc") && data.calculator) return renderCalculator(route.classId, data);
   return renderOverview(route.classId, data);
+}
+
+function body(route) {
+  if (route.name === "home") return renderHome(store.working.index.classes, store.working.classes);
+  if (route.name === "edit") return renderEdit(route.classId);
+  if (!route.classId) {
+    return `<section class="empty"><h1>No classes yet</h1><p><a class="btn primary" href="#/edit">Add a class</a></p></section>`;
+  }
+  const data = store.classData(route.classId);
+  const entry = store.classEntry(route.classId);
+  if (!data || !entry) return `<p>That class is missing.</p>`;
+  if (!courseModules(data).length && route.name !== "overview") return renderOverview(route.classId, data);
+  if (!courseModules(data).length) return renderOverview(route.classId, data);
+  return `
+    ${renderCrumbs(entry, data, route)}
+    ${renderCourseHead(entry, data, route)}
+    <div class="course-layout">
+      ${renderSidebar(route.classId, data, route)}
+      <div class="course-main">${moduleBody(route, data)}</div>
+      ${renderTipsRail(data)}
+    </div>
+  `;
 }
 
 function toastHtml() {
@@ -266,7 +304,6 @@ function render(options = {}) {
       ${topbar(route)}
       <main class="wrap page" id="main">
         ${banner(route)}
-        ${modeNav(route, data)}
         ${body(route)}
       </main>
       ${playing ? "" : `<footer class="wrap footer"><p>Scores, card marks, and edits stay in this browser until you publish.</p></footer>`}
@@ -281,6 +318,8 @@ function render(options = {}) {
     document.querySelector(`[data-bind="${CSS.escape(pending)}"]`)?.focus({ preventScroll: true });
   }
   afterQuizRender(route);
+  afterSheets();
+  afterCalc();
 }
 
 function toggleTheme() {
@@ -319,6 +358,9 @@ function onClick(event) {
   }
   if (quizAction(action, control)) return;
   if (cardAction(action, control)) return;
+  if (sheetAction(action, control)) return;
+  if (formulaAction(action, control)) return;
+  if (calcAction(action, control)) return;
   editAction(action, control);
 }
 
@@ -330,6 +372,7 @@ function onInput(event) {
     quizField(el);
     return;
   }
+  if (sheetUi(el) || calcUi(el) || cardUi(el)) return;
   if (el.dataset.bind) {
     store.apply(routeNow.classId, el.dataset.bind, el.value);
     requestRender({ keepScroll: true });
@@ -350,6 +393,7 @@ function onChange(event) {
   if (!el.matches("input[type=checkbox], input[type=radio], select")) return;
   if (el.dataset.action) {
     if (cardAction(el.dataset.action, el)) return;
+    if (calcAction(el.dataset.action, el)) return;
     if (editAction(el.dataset.action, el)) return;
     return;
   }
@@ -363,6 +407,7 @@ function onChange(event) {
 function onKey(event) {
   if (!store.ready || event.metaKey || event.ctrlKey || event.altKey || isTyping(event.target)) return;
   if (quizKey(event)) return;
+  if (sheetKey(event)) return;
   cardKey(event);
 }
 

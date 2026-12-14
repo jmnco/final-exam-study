@@ -245,6 +245,28 @@ function assignQuestionField(question, field, extra, raw) {
   }
 }
 
+export function splitSource(text) {
+  const match = /^\[([^\]]+)\]\s*/.exec(text || "");
+  if (!match) return { source: "", stem: text || "" };
+  return { source: match[1], stem: String(text).slice(match[0].length) };
+}
+
+export function gradeNumeric(raw, accept) {
+  const text = String(raw ?? "").trim();
+  if (!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(text)) return false;
+  const value = Number(text);
+  if (!Number.isFinite(value) || !Array.isArray(accept) || !accept.length) return false;
+  const close = accept.some((target) => Math.abs(value - Number(target)) < 0.001);
+  if (!close) return false;
+  const exactInteger = accept.some((target) => {
+    const number = Number(target);
+    return Number.isInteger(number) && value === number && !text.includes(".");
+  });
+  if (exactInteger) return true;
+  const fraction = text.includes(".") ? text.split(".")[1] : "";
+  return fraction.length >= 3;
+}
+
 export function isAccent(value) {
   return typeof value === "string" && /^#[0-9a-fA-F]{6}$/.test(value);
 }
