@@ -22,10 +22,11 @@
       "accent": "#1d4f91"
     },
     {
-      "id": "class-4",
+      "id": "ap-calc",
       "file": "class-4.json",
-      "name": "Class 4",
-      "short": "Class 4"
+      "name": "AP Calculus AB",
+      "short": "Calc",
+      "accent": "#3f5e3a"
     },
     {
       "id": "class-5",

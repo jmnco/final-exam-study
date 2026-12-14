@@ -2,7 +2,7 @@
 
 Live site: [https://jmnco.github.io/final-exam-study/](https://jmnco.github.io/final-exam-study/)
 
-One tab per class. Each class can have a Kahoot-style quiz, flashcards, practice passages, and test tips. AP Literature & Composition, Forensics, and AP Physics 1 are filled in. Class 4 and Class 5 are open slots.
+One tab per class. AP Literature, Forensics, AP Physics 1, and AP Calculus AB are filled in. Class 5 is an open slot. Calculus opens on practice sheets and adds a calculator section; Physics adds practice sheets and a formula sheet. Empty sections stay hidden.
 
 Scores, card marks, and edits stay in the browser until you publish them.
 

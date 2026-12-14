@@ -2146,5 +2146,575 @@
     "Square or square-root check: v² in ac = v²/r and KE = ½mv², d² in gravitation, d = ½at² (t²). Forgetting to square is the most common mistake; so is dropping the ½.",
     "Kepler: 1 = Ellipses, 2 = Equal areas, 3 = T² ∝ R³ (R³ = T² only with AU and years). Gravitation uses the distance from the CENTER (radius + altitude).",
     "Energy and power: W = F·d only for parallel force and distance (use cosθ). P = W/t, and P = Fv at constant speed. Friction removes energy, so add a work term to rebalance."
+  ],
+  "practiceSheets": [
+    {
+      "id": "kinematics",
+      "title": "Sheet 1 · Kinematics & v–t Graphs",
+      "topic": "Kinematics",
+      "instructions": "Use the class method: picture → chart of knowns/unknowns → equation WITHOUT numbers → substitution → answer with units. Try each problem first, reveal the hint if stuck, then check the full solution.",
+      "problems": [
+        {
+          "n": 1,
+          "source": "Class notes example",
+          "prompt": "A hovercraft moves at a constant 19.3 m/s for 857 m. How long does it take?",
+          "answer": "44.4 s",
+          "hint": "Constant speed means a = 0, so use v = Δx/t.",
+          "solution": [
+            "Type: constant speed (a = 0).",
+            "t = Δx/v.",
+            "t = 857 m / 19.3 m/s.",
+            "t = 44.4 s."
+          ]
+        },
+        {
+          "n": 2,
+          "source": "Class notes example",
+          "prompt": "A rodeo clown runs at 16 m/s for 1.8 s. How far does he go?",
+          "answer": "28.8 m",
+          "hint": "Δx = v·t.",
+          "solution": [
+            "Δx = v·t = (16 m/s)(1.8 s) = 28.8 m."
+          ]
+        },
+        {
+          "n": 3,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "A car starts at rest and accelerates at 3.2 m/s² for 5.0 s. Find its final velocity and its displacement.",
+          "answer": "vf = 16 m/s; Δx = 40 m",
+          "hint": "‘Starts at rest’ means vo = 0. You know vo, a and t.",
+          "solution": [
+            "Chart: vo = 0, a = 3.2 m/s², t = 5.0 s; vf = ?, Δx = ?",
+            "vf = vo + at = 0 + (3.2)(5.0) = 16 m/s.",
+            "Δx = vo·t + ½at² = ½(3.2)(5.0)² = 40 m."
+          ]
+        },
+        {
+          "n": 4,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "A car moving at 24 m/s brakes to a stop in 48 m. Find its acceleration and the stopping time.",
+          "answer": "a = −6.0 m/s²; t = 4.0 s",
+          "hint": "‘Comes to rest’ means vf = 0. No time given, so use vf² = vo² + 2aΔx.",
+          "solution": [
+            "Chart: vo = 24, vf = 0, Δx = 48; a = ?",
+            "a = (vf² − vo²)/(2Δx) = (0 − 576)/96 = −6.0 m/s².",
+            "t = (vf − vo)/a = (0 − 24)/(−6.0) = 4.0 s."
+          ]
+        },
+        {
+          "n": 5,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "A ball is dropped from a 45 m roof. How long does it fall, and how fast is it going at the ground?",
+          "answer": "t ≈ 3.03 s; v ≈ 29.7 m/s (downward)",
+          "hint": "‘Dropped’ means vo = 0 and a = −9.8 m/s². Take Δy = −45 m.",
+          "solution": [
+            "Δy = vo·t + ½at², so −45 = ½(−9.8)t².",
+            "t = √(2·45/9.8) ≈ 3.03 s.",
+            "vf = vo + at = −9.8(3.03) ≈ −29.7 m/s, i.e. 29.7 m/s downward."
+          ]
+        },
+        {
+          "n": 6,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "A ball is thrown straight up at 14.7 m/s. Find the time to the top and the maximum height.",
+          "answer": "1.5 s; ≈ 11.0 m",
+          "hint": "At the top vf = 0.",
+          "solution": [
+            "t = (0 − 14.7)/(−9.8) = 1.5 s.",
+            "Δy = (vf² − vo²)/(2a) = (0 − 216.09)/(−19.6) ≈ 11.0 m."
+          ]
+        },
+        {
+          "n": 7,
+          "source": "Class notes example",
+          "prompt": "On a v–t graph, velocity goes from −12 m/s to 18 m/s between t = 4 s and t = 9 s. What is the acceleration? Separately, the areas are 48 and 12 m² below the axis and 27, 72 and 45 m² above it. Find the distance and the displacement.",
+          "answer": "a = +6 m/s²; distance 204 m; displacement 84 m",
+          "hint": "Slope = acceleration. Area = displacement (areas below the axis count negative); distance adds all of them.",
+          "solution": [
+            "Slope = Δv/Δt = (18 − (−12))/(9 − 4) = 30/5 = 6 m/s².",
+            "Distance = 48 + 12 + 27 + 72 + 45 = 204 m.",
+            "Displacement = (27 + 72 + 45) − (48 + 12) = 84 m."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "projectiles",
+      "title": "Sheet 2 · Projectile Motion",
+      "topic": "Projectiles",
+      "instructions": "Use the class method: picture → chart of knowns/unknowns → equation WITHOUT numbers → substitution → answer with units. Try each problem first, reveal the hint if stuck, then check the full solution.",
+      "problems": [
+        {
+          "n": 1,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "A ball rolls off a 1.25 m high table at 3.0 m/s. How long is it in the air, and how far from the table does it land?",
+          "answer": "t ≈ 0.505 s; Δx ≈ 1.52 m",
+          "hint": "Horizontal launch: vyi = 0. The vertical motion sets the time.",
+          "solution": [
+            "y: Δy = ½at², so −1.25 = ½(−9.8)t² and t = √(2·1.25/9.8) ≈ 0.505 s.",
+            "x: Δx = vx·t = 3.0(0.505) ≈ 1.52 m."
+          ]
+        },
+        {
+          "n": 2,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "A rock is thrown horizontally at 15 m/s off an 80 m cliff. Find the time of flight, the horizontal distance, and the vertical speed at impact.",
+          "answer": "t ≈ 4.04 s; Δx ≈ 60.6 m; vy ≈ 39.6 m/s downward",
+          "hint": "Time from the vertical motion first.",
+          "solution": [
+            "t = √(2·80/9.8) ≈ 4.04 s.",
+            "Δx = 15(4.04) ≈ 60.6 m.",
+            "vyf = 0 + (−9.8)(4.04) ≈ −39.6 m/s."
+          ]
+        },
+        {
+          "n": 3,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "A ball is launched at 20 m/s, 30° above level ground. Find vx, vy, the time of flight, the range, and the max height.",
+          "answer": "vx ≈ 17.3 m/s; vyi = 10 m/s; t ≈ 2.04 s; range ≈ 35.3 m; max height ≈ 5.10 m",
+          "hint": "Split v into components first: vx = v·cosθ, vy = v·sinθ.",
+          "solution": [
+            "vx = 20cos30° ≈ 17.3 m/s and vyi = 20sin30° = 10 m/s.",
+            "Same launch and landing height: t = 2·vyi/9.8 ≈ 2.04 s.",
+            "Range = vx·t ≈ 17.3(2.04) ≈ 35.3 m.",
+            "Max height = vyi²/(2·9.8) = 100/19.6 ≈ 5.10 m."
+          ]
+        },
+        {
+          "n": 4,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "The same ball is launched at 20 m/s but at 60°. How does the range compare with the 30° launch?",
+          "answer": "The same range (≈ 35.3 m): 30° and 60° are complementary",
+          "hint": "Complementary angles (adding to 90°) give equal ranges.",
+          "solution": [
+            "vx = 20cos60° = 10 m/s and vyi = 20sin60° ≈ 17.3 m/s.",
+            "t = 2(17.3)/9.8 ≈ 3.53 s.",
+            "Range = 10(3.53) ≈ 35.3 m, the same as at 30°. It goes higher and stays up longer, but moves slower horizontally."
+          ]
+        },
+        {
+          "n": 5,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "At the peak of the 30° launch above, what are the velocity and the acceleration?",
+          "answer": "v = 17.3 m/s horizontal (vy = 0); a = 9.8 m/s² downward",
+          "hint": "Which component never changes? Does gravity switch off at the top?",
+          "solution": [
+            "At the peak vy = 0, so only vx = 17.3 m/s remains.",
+            "Acceleration is ALWAYS 9.8 m/s² downward in projectile motion, even at the top."
+          ]
+        },
+        {
+          "n": 6,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "Which launch angle gives the maximum range on level ground, and what is that range for 20 m/s?",
+          "answer": "45°; ≈ 40.8 m",
+          "hint": "At 45°, vx = vy = v/√2.",
+          "solution": [
+            "vx = vyi = 20/√2 ≈ 14.14 m/s.",
+            "t = 2(14.14)/9.8 ≈ 2.886 s.",
+            "Range = 14.14(2.886) ≈ 40.8 m (= v²/g)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forces",
+      "title": "Sheet 3 · Forces, Friction, Inclines & Multi-Body",
+      "topic": "Forces & friction",
+      "instructions": "Use the class method: picture → chart of knowns/unknowns → equation WITHOUT numbers → substitution → answer with units. Try each problem first, reveal the hint if stuck, then check the full solution.",
+      "problems": [
+        {
+          "n": 1,
+          "source": "Class notes example",
+          "prompt": "A 10 kg box sits on a floor with μs = 0.40 and μk = 0.30. (a) Max static friction? (b) Push 10 N: friction? (c) Push 40 N: friction and acceleration?",
+          "answer": "(a) 39.2 N (b) 10 N, and the box stays put (c) kinetic 29.4 N; a ≈ 1.06 m/s²",
+          "hint": "Static friction matches the push up to μs·FN.",
+          "solution": [
+            "FN = mg = 98 N.",
+            "(a) Ff,max = μs·FN = 0.40(98) = 39.2 N.",
+            "(b) 10 N < 39.2 N, so static friction = 10 N and a = 0.",
+            "(c) 40 N > 39.2 N, so it slides: Ff = μk·FN = 0.30(98) = 29.4 N.",
+            "ΣFx = ma gives 40 − 29.4 = 10a, so a = 1.06 m/s²."
+          ]
+        },
+        {
+          "n": 2,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "A 20 kg crate is pulled with a horizontal 100 N force across a floor with μk = 0.25. Find the acceleration.",
+          "answer": "≈ 2.55 m/s²",
+          "hint": "y-equation → FN, FN → friction, friction → x-equation.",
+          "solution": [
+            "ΣFy = 0: FN = mg = 196 N.",
+            "Ff = μk·FN = 49 N.",
+            "ΣFx: Fapp − Ff = ma, so a = (100 − 49)/20 = 2.55 m/s²."
+          ]
+        },
+        {
+          "n": 3,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "Same crate, but the 100 N pull is 30° above horizontal. Find FN, the friction, and the acceleration.",
+          "answer": "FN ≈ 146 N; Ff ≈ 36.5 N; a ≈ 2.51 m/s²",
+          "hint": "Break the pull into components. The upward component REDUCES the normal force.",
+          "solution": [
+            "ΣFy = 0: FN + 100sin30° − mg = 0, so FN = 196 − 50 = 146 N.",
+            "Ff = 0.25(146) = 36.5 N.",
+            "ΣFx: 100cos30° − Ff = ma, so a = (86.6 − 36.5)/20 ≈ 2.51 m/s²."
+          ]
+        },
+        {
+          "n": 4,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "A 5.0 kg block slides down a frictionless 25° incline. Find its acceleration and the normal force.",
+          "answer": "a ≈ 4.14 m/s² down the slope; FN ≈ 44.4 N",
+          "hint": "Tilt your axes: along the slope, mg·sinθ. Perpendicular, mg·cosθ.",
+          "solution": [
+            "ΣF along the slope: mg·sinθ = ma, so a = 9.8sin25° ≈ 4.14 m/s².",
+            "ΣF perpendicular: FN = mg·cosθ = 49cos25° ≈ 44.4 N."
+          ]
+        },
+        {
+          "n": 5,
+          "source": "Class notes example",
+          "prompt": "A 45 N push acts on a 5 kg box that pushes a 10 kg box (frictionless). Find the acceleration and the contact force between the boxes.",
+          "answer": "a = 3.0 m/s²; contact force = 30 N",
+          "hint": "Whole system first, then an FBD of just the 10 kg box.",
+          "solution": [
+            "System: a = F/(m1 + m2) = 45/15 = 3.0 m/s².",
+            "10 kg box: the only horizontal force is the contact force, so Fc = 10(3.0) = 30 N."
+          ]
+        },
+        {
+          "n": 6,
+          "source": "Class notes example",
+          "prompt": "Atwood machine: 200 g and 50 g masses hang over a frictionless pulley. Find the acceleration and the tension.",
+          "answer": "a = 5.88 m/s²; T ≈ 0.784 N",
+          "hint": "Both masses share the same |a|, and the tension is the same throughout the string.",
+          "solution": [
+            "Heavy: m1·g − T = m1·a. Light: T − m2·g = m2·a.",
+            "Add them: a = (m1 − m2)g/(m1 + m2) = (0.15)(9.8)/0.25 = 5.88 m/s².",
+            "T = m2(g + a) = 0.05(15.68) ≈ 0.784 N."
+          ]
+        },
+        {
+          "n": 7,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "A 60 kg person stands on a scale in an elevator accelerating UP at 2.0 m/s². What does the scale read?",
+          "answer": "708 N",
+          "hint": "The scale reads the normal force.",
+          "solution": [
+            "ΣFy = ma: FN − mg = ma.",
+            "FN = m(g + a) = 60(11.8) = 708 N (heavier than the 588 N weight)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "circular",
+      "title": "Sheet 4 · Circular Motion & Gravitation",
+      "topic": "Circular motion",
+      "instructions": "Use the class method: picture → chart of knowns/unknowns → equation WITHOUT numbers → substitution → answer with units. Try each problem first, reveal the hint if stuck, then check the full solution.",
+      "problems": [
+        {
+          "n": 1,
+          "source": "Class notes example",
+          "prompt": "A 0.150 kg ball on a 1.10 m string moves in a vertical circle. What is the minimum speed at the top?",
+          "answer": "≈ 3.28 m/s",
+          "hint": "At the minimum speed, T = 0 at the top, so gravity alone supplies the centripetal force.",
+          "solution": [
+            "ΣFrad (inward +): T + mg = mv²/r, with T = 0.",
+            "v = √(g·r) = √(9.8·1.10) ≈ 3.28 m/s (the mass cancels)."
+          ]
+        },
+        {
+          "n": 2,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "The same ball moves at 5.0 m/s at the BOTTOM of the circle. Find the tension.",
+          "answer": "≈ 4.88 N",
+          "hint": "At the bottom, the tension points inward (up) and the weight points outward (down).",
+          "solution": [
+            "ΣFrad: T − mg = mv²/r.",
+            "T = 0.150(9.8) + 0.150(25)/1.10 = 1.47 + 3.41 ≈ 4.88 N."
+          ]
+        },
+        {
+          "n": 3,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "A 1200 kg car rounds a flat curve of radius 50 m at 15 m/s. Find the required centripetal force and the minimum μs.",
+          "answer": "Fc = 5400 N; μs ≈ 0.459",
+          "hint": "Static friction IS the centripetal force on a flat curve.",
+          "solution": [
+            "Fc = mv²/r = 1200(225)/50 = 5400 N.",
+            "μs·mg = mv²/r, so μs = v²/(rg) = 225/490 ≈ 0.459."
+          ]
+        },
+        {
+          "n": 4,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "A ball on a 0.50 m string makes 30 revolutions in 12 s. Find the period, frequency, speed and centripetal acceleration.",
+          "answer": "T = 0.40 s; f = 2.5 Hz; v ≈ 7.85 m/s; ac ≈ 123 m/s²",
+          "hint": "T = time/cycles, f = 1/T, v = 2πr/T.",
+          "solution": [
+            "T = 12/30 = 0.40 s, so f = 2.5 Hz.",
+            "v = 2π(0.50)/0.40 ≈ 7.85 m/s.",
+            "ac = v²/r ≈ 61.7/0.50 ≈ 123 m/s² toward the center."
+          ]
+        },
+        {
+          "n": 5,
+          "source": "Written for practice (from your class notes' methods) (standard AP fact)",
+          "prompt": "Mars has M = 6.42 × 10²³ kg and r = 3.39 × 10⁶ m. Find g at its surface.",
+          "answer": "≈ 3.73 m/s²",
+          "hint": "g = GM/r², with G = 6.67 × 10⁻¹¹ N·m²/kg².",
+          "solution": [
+            "g = (6.67 × 10⁻¹¹)(6.42 × 10²³)/(3.39 × 10⁶)².",
+            "≈ 4.28 × 10¹³/1.149 × 10¹³ ≈ 3.73 m/s²."
+          ]
+        },
+        {
+          "n": 6,
+          "source": "Written for practice (from your class notes' methods) (standard AP fact)",
+          "prompt": "Two masses attract with force F. One mass doubles and the distance triples. What is the new force?",
+          "answer": "(2/9)F",
+          "hint": "F ∝ m1·m2/d².",
+          "solution": [
+            "Mass factor: ×2.",
+            "Distance factor: 1/3² = 1/9.",
+            "New force = (2/9)F."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "title": "Sheet 5 · Energy, Work & Power",
+      "topic": "Energy & power",
+      "instructions": "Use the class method: picture → chart of knowns/unknowns → equation WITHOUT numbers → substitution → answer with units. Try each problem first, reveal the hint if stuck, then check the full solution.",
+      "problems": [
+        {
+          "n": 1,
+          "source": "Class notes example",
+          "prompt": "A 172 kg barbell is raised 2.15 m. Find the work done, then the power if it's done in 0.18 s vs 0.82 s.",
+          "answer": "W ≈ 3624 J; ≈ 20,100 W (0.18 s); ≈ 4,420 W (0.82 s)",
+          "hint": "Work = gain in PE = mgh. Power = W/t.",
+          "solution": [
+            "W = mgh = 172(9.8)(2.15) ≈ 3624 J (the same for both lifters).",
+            "P = 3624/0.18 ≈ 20,100 W.",
+            "P = 3624/0.82 ≈ 4,420 W."
+          ]
+        },
+        {
+          "n": 2,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "You pull a sled 8.0 m with a 50 N force. Find the work if the rope is (a) horizontal, (b) at 60° above horizontal.",
+          "answer": "(a) 400 J (b) 200 J",
+          "hint": "W = F·d·cosθ: only the force component PARALLEL to the motion does work.",
+          "solution": [
+            "(a) W = 50(8.0)cos0° = 400 J.",
+            "(b) W = 50(8.0)cos60° = 200 J."
+          ]
+        },
+        {
+          "n": 3,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "A 2.0 kg ball is dropped from 5.0 m. Ignoring air, how fast is it moving just before it hits the ground?",
+          "answer": "≈ 9.90 m/s",
+          "hint": "Energy statement: PE at the top = KE at the bottom.",
+          "solution": [
+            "mgh = ½mv² (the mass cancels).",
+            "v = √(2gh) = √(2·9.8·5.0) ≈ 9.90 m/s."
+          ]
+        },
+        {
+          "n": 4,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "A 500 kg roller coaster starts from rest at 30 m and rolls (frictionless) down to 10 m. Find its speed there.",
+          "answer": "≈ 19.8 m/s",
+          "hint": "PEtop = PE + KE at 10 m. Only the height DROP matters.",
+          "solution": [
+            "mg(30) = mg(10) + ½mv².",
+            "v = √(2g·20) = √392 ≈ 19.8 m/s."
+          ]
+        },
+        {
+          "n": 5,
+          "source": "Written for practice (from your class notes' methods)",
+          "prompt": "A 40 kg sled moving at 8.0 m/s slides onto flat snow with μk = 0.20. How far does it go before stopping?",
+          "answer": "≈ 16.3 m",
+          "hint": "Energy isn't conserved: friction does negative work. KE = Ff·d.",
+          "solution": [
+            "KE = ½(40)(8.0)² = 1280 J.",
+            "Ff = μk·mg = 0.20(40)(9.8) = 78.4 N.",
+            "KE − Ff·d = 0, so d = 1280/78.4 ≈ 16.3 m."
+          ]
+        },
+        {
+          "n": 6,
+          "source": "Class notes example (P = Fv condition)",
+          "prompt": "A winch pulls a crate at a constant 2.5 m/s with an 800 N force. What power does it deliver?",
+          "answer": "2000 W",
+          "hint": "Constant speed under a constant force means P = F·v.",
+          "solution": [
+            "P = Fv = 800(2.5) = 2000 W."
+          ]
+        }
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "group": "Kinematics (constant a)",
+      "items": [
+        {
+          "name": "Average velocity / speed",
+          "formula": "v̄ = Δx/Δt · speed = distance/time",
+          "note": "Constant speed: vo = vf = v̄, a = 0"
+        },
+        {
+          "name": "Big 4 #1",
+          "formula": "vf = vo + at",
+          "note": "No Δx"
+        },
+        {
+          "name": "Big 4 #2",
+          "formula": "Δx = vo·t + ½at²",
+          "note": "No vf"
+        },
+        {
+          "name": "Big 4 #3",
+          "formula": "vf² = vo² + 2aΔx",
+          "note": "No t"
+        },
+        {
+          "name": "Big 4 #4",
+          "formula": "Δx = ½(vo + vf)t",
+          "note": "No a"
+        },
+        {
+          "name": "Free fall",
+          "formula": "a = −9.8 m/s² (kinematics) · dropped ⇒ vo = 0",
+          "note": ""
+        },
+        {
+          "name": "v–t graph",
+          "formula": "slope = a · area = displacement",
+          "note": "Crossing the axis = turning around"
+        }
+      ]
+    },
+    {
+      "group": "Projectiles",
+      "items": [
+        {
+          "name": "Components",
+          "formula": "vx = v·cosθ · vyi = v·sinθ",
+          "note": "vx stays constant"
+        },
+        {
+          "name": "Horizontal",
+          "formula": "Δx = vx·t",
+          "note": ""
+        },
+        {
+          "name": "Vertical",
+          "formula": "Δy = vyi·t + ½at² · vyf = vyi + at · vyf² = vyi² + 2aΔy",
+          "note": "a = −9.8 m/s²"
+        },
+        {
+          "name": "Symmetry",
+          "formula": "time up = time down; vy = 0 at the peak",
+          "note": "45° gives max range; complementary angles give equal range"
+        }
+      ]
+    },
+    {
+      "group": "Forces & friction",
+      "items": [
+        {
+          "name": "Newton's 2nd law",
+          "formula": "ΣF = ma (separately in x and y)",
+          "note": "Direction of motion = positive"
+        },
+        {
+          "name": "Weight",
+          "formula": "Fg = mg (g = +9.8 m/s² here)",
+          "note": ""
+        },
+        {
+          "name": "Friction",
+          "formula": "kinetic Ff = μk·FN · static Ff ≤ μs·FN",
+          "note": "μs > μk usually"
+        },
+        {
+          "name": "Incline",
+          "formula": "along the slope mg·sinθ · perpendicular mg·cosθ",
+          "note": "Frictionless: a = g·sinθ"
+        },
+        {
+          "name": "Atwood",
+          "formula": "a = (m1 − m2)g/(m1 + m2)",
+          "note": "Same tension throughout one string"
+        }
+      ]
+    },
+    {
+      "group": "Circular motion & gravity",
+      "items": [
+        {
+          "name": "Centripetal",
+          "formula": "ac = v²/r · ΣFrad = mv²/r (inward +)",
+          "note": ""
+        },
+        {
+          "name": "Period & frequency",
+          "formula": "T = 1/f · v = 2πr/T",
+          "note": ""
+        },
+        {
+          "name": "Vertical circle (top, minimum speed)",
+          "formula": "v = √(gr)",
+          "note": "T = 0 at the top"
+        },
+        {
+          "name": "Universal gravitation",
+          "formula": "F = Gm1m2/d² · G = 6.67 × 10⁻¹¹ N·m²/kg²",
+          "note": "Inverse square"
+        },
+        {
+          "name": "Surface gravity",
+          "formula": "g = GM/r²",
+          "note": "Orbit: Fg = mv²/r"
+        }
+      ]
+    },
+    {
+      "group": "Energy, work & power",
+      "items": [
+        {
+          "name": "Kinetic energy",
+          "formula": "KE = ½mv²",
+          "note": ""
+        },
+        {
+          "name": "Potential energy",
+          "formula": "PE = mgh",
+          "note": ""
+        },
+        {
+          "name": "Work",
+          "formula": "W = F·d·cosθ",
+          "note": "Only the component parallel to d"
+        },
+        {
+          "name": "Energy statement",
+          "formula": "KEi + PEi + W = KEf + PEf",
+          "note": "Friction work is negative"
+        },
+        {
+          "name": "Power",
+          "formula": "P = W/t · P = F·v (constant force and speed)",
+          "note": "Watts = J/s"
+        }
+      ]
+    }
   ]
 }
