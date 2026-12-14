@@ -34,7 +34,7 @@ Fine-grained tokens usually start with `github_pat_`. **Check token** confirms t
 
 ## Edit the JSON on github.com
 
-1. Open this repo and go to `data/classes/ap-lit.json`, or `class-2.json` through `class-5.json`.
+1. Open this repo and go to `data/classes/ap-lit.json`, `forensics.json`, `ap-physics-1.json`, or `class-4.json` and `class-5.json`.
 2. Use the pencil (**Edit this file**).
 3. Keep the shape below. Don’t remove a comma or the quiz can’t read the file.
 4. Commit the change to the `main` branch.
@@ -43,7 +43,7 @@ Fine-grained tokens usually start with `github_pat_`. **Check token** confirms t
 To add a class from the website editor:
 
 1. Add a new file `data/classes/biology.json` using **Add file → Create new file**.
-2. Edit `data/index.json` and add `{ "id": "biology", "file": "biology.json", "name": "Biology" }` inside `classes`.
+2. Edit `data/index.json` and add `{ "id": "biology", "file": "biology.json", "name": "Biology", "short": "Bio", "accent": "#1d4f91" }` inside `classes`. `short` is the tab label. `accent` is a `#rrggbb` color for that class. Both are optional.
 3. Commit both to `main`. Edit mode’s Publish button writes the index and the class files in one commit, which is easier if you are changing several files.
 
 Rename a class by changing `name` in `data/index.json` and `class` inside the class file. They should match.

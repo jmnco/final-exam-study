@@ -2,7 +2,7 @@
 
 Live site: [https://jmnco.github.io/final-exam-study/](https://jmnco.github.io/final-exam-study/)
 
-One tab per class. Each class can have a Kahoot-style quiz, flashcards, practice passages, and test tips. AP Literature & Composition is filled in. Class 2 through Class 5 are open slots.
+One tab per class. Each class can have a Kahoot-style quiz, flashcards, practice passages, and test tips. AP Literature & Composition, Forensics, and AP Physics 1 are filled in. Class 4 and Class 5 are open slots.
 
 Scores, card marks, and edits stay in the browser until you publish them.
 
@@ -24,7 +24,7 @@ Any of these work. The class file uses the same shape as `data/classes/ap-lit.js
 2. Add a row to `data/index.json`:
 
 ```json
-{ "id": "biology", "file": "biology.json", "name": "Biology" }
+{ "id": "biology", "file": "biology.json", "name": "Biology", "short": "Bio", "accent": "#1d4f91" }
 ```
 
 3. Commit both files to `main`. GitHub Pages rebuilds from that push.

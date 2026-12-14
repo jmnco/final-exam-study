@@ -1,0 +1,2150 @@
+{
+  "class": "AP Physics 1",
+  "about": "Built from your AP Physics 1 Semester 1 Final Exam Review Guide and class slides. Numeric answers use g = 9.8 m/s². Newton’s laws, gravitation/Kepler and energy/work questions use standard AP Physics 1 facts because they are on the guide but not in your slides.",
+  "topics": [
+    {
+      "id": "vectors",
+      "name": "Vectors & Scalars",
+      "priority": true,
+      "questions": [
+        {
+          "q": "Which quantity is a vector?",
+          "choices": [
+            "Distance",
+            "Displacement",
+            "Speed",
+            "Mass"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: displacement has magnitude AND direction. Distance, speed and mass are scalars."
+        },
+        {
+          "q": "Which quantity is a scalar?",
+          "choices": [
+            "Kinetic energy",
+            "Velocity",
+            "Force",
+            "Acceleration"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: kinetic energy is a scalar (magnitude only, no direction). Velocity, force and acceleration are vectors."
+        },
+        {
+          "q": "Which pair lists ONLY vectors?",
+          "choices": [
+            "Speed and force",
+            "Velocity and force",
+            "Distance and acceleration",
+            "Velocity and potential energy"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: velocity, force, acceleration and displacement are vectors. Speed, distance, PE and KE are scalars."
+        },
+        {
+          "q": "Which pair lists ONLY scalars?",
+          "choices": [
+            "Speed and potential energy",
+            "Speed and acceleration",
+            "Distance and displacement",
+            "Kinetic energy and force"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: speed, distance, PE, KE, mass, work and power are scalars."
+        },
+        {
+          "q": "A vector represents two things. They are",
+          "choices": [
+            "magnitude and units",
+            "direction and time",
+            "distance and displacement",
+            "magnitude and direction"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: a vector has a magnitude (number + units) and a direction."
+        },
+        {
+          "q": "When you draw a vector as an arrow, the length of the arrow shows the",
+          "choices": [
+            "magnitude",
+            "direction",
+            "time",
+            "starting point"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: arrow length = magnitude, arrow direction = direction. The arrowhead is the tip and the other end is the tail."
+        },
+        {
+          "q": "When adding vectors tip-to-tail, the resultant is drawn from",
+          "choices": [
+            "the tail of the first vector to the tip of the last",
+            "the tip of the first vector to the tail of the last",
+            "the tail of the first vector to the tail of the last",
+            "the tip of the first vector to the tip of the last"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: place the tip of one vector at the tail of the next. The resultant runs from the first tail to the last tip."
+        },
+        {
+          "q": "A hiker walks 40 m east and then 30 m north. What are the distance and displacement magnitude?",
+          "choices": [
+            "Distance 50 m, displacement 70 m",
+            "Distance 70 m, displacement 50 m",
+            "Distance 70 m, displacement 70 m",
+            "Distance 10 m, displacement 50 m"
+          ],
+          "answer": 1,
+          "explanation": "Distance adds the path: 40 + 30 = 70 m. Displacement is the straight line from start to end: √(40² + 30²) = √2500 = 50 m."
+        },
+        {
+          "q": "A runner completes one 400 m lap and ends where she started in 50 s. What is her average velocity and average speed?",
+          "choices": [
+            "8 m/s and 8 m/s",
+            "0 m/s and 8 m/s",
+            "0 m/s and 0 m/s",
+            "8 m/s and 0 m/s"
+          ],
+          "answer": 1,
+          "explanation": "Displacement = 0, so average velocity = 0 / 50 = 0 m/s. Average speed = 400 m / 50 s = 8 m/s."
+        },
+        {
+          "q": "12 m/s east is added to 5 m/s west (1-D). The resultant is",
+          "choices": [
+            "7 m/s east",
+            "17 m/s east",
+            "7 m/s west",
+            "13 m/s east"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: same direction add, opposite directions subtract, and the bigger one wins the direction: 12 − 5 = 7 m/s east."
+        },
+        {
+          "q": "A boat moves 4 m/s east relative to the water and the current carries it 8 m/s north. What is the magnitude of the resultant velocity?",
+          "choices": [
+            "12 m/s",
+            "80 m/s",
+            "8.94 m/s",
+            "4 m/s"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: right angles → Pythagorean theorem: √(4² + 8²) = √80 = 8.94 m/s."
+        },
+        {
+          "q": "For the 4 m/s east and 8 m/s north velocities, which direction is the resultant?",
+          "choices": [
+            "63.4° north of east",
+            "26.6° north of east",
+            "63.4° south of east",
+            "45° north of east"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: tanθ = opposite/adjacent = 8/4, so θ = 63.43° north of east (the same vector is 26.57° east of north)."
+        },
+        {
+          "q": "A 20 m/s velocity points 30° above the +x axis. What are its x and y components?",
+          "choices": [
+            "x = 10 m/s, y = 17.3 m/s",
+            "x = 17.3 m/s, y = 17.3 m/s",
+            "x = 17.3 m/s, y = 10 m/s",
+            "x = 23.1 m/s, y = 40 m/s"
+          ],
+          "answer": 2,
+          "explanation": "The angle is measured from x, so x = v cosθ = 20 cos30° = 17.32 m/s and y = v sinθ = 20 sin30° = 10 m/s. Swapping sin and cos is the common mistake."
+        },
+        {
+          "q": "A plane flies 63.5 m/s at 32° south of east. What is its eastward component?",
+          "choices": [
+            "33.65 m/s",
+            "74.88 m/s",
+            "53.85 m/s",
+            "39.7 m/s"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: east is the adjacent side: x = 63.5 cos32° = 53.85 m/s (south component y = 63.5 sin32° = 33.65 m/s)."
+        },
+        {
+          "q": "Which statement about a vector with magnitude 6 m/s pointing west is correct?",
+          "choices": [
+            "Its speed is −6 m/s",
+            "Its speed is 0 m/s",
+            "Its speed is 6 m/s",
+            "It has no direction because speed has none"
+          ],
+          "answer": 2,
+          "explanation": "Speed is the magnitude of velocity, so it is 6 m/s. Signs only show direction, never speed."
+        }
+      ]
+    },
+    {
+      "id": "kinematics",
+      "name": "Kinematics",
+      "priority": true,
+      "questions": [
+        {
+          "q": "A hovercraft travels at a constant 19.3 m/s for 857 m. How long does that take?",
+          "choices": [
+            "44.4 s",
+            "22.2 s",
+            "88.8 s",
+            "0.0225 s"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: constant speed, a = 0: t = d / v = 857 / 19.3 = 44.4 s."
+        },
+        {
+          "q": "A bee flies 49 m in 261 s. What is its average speed?",
+          "choices": [
+            "5.33 m/s",
+            "0.188 m/s",
+            "0.375 m/s",
+            "0.0939 m/s"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: average speed = distance / time = 49 / 261 = 0.188 m/s."
+        },
+        {
+          "q": "In a kinematics problem, the phrase “comes to rest” means",
+          "choices": [
+            "vf = 0",
+            "vo = 0",
+            "a = 0",
+            "t = 0"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: “comes to rest” gives vf = 0. “Starts at rest” gives vo = 0."
+        },
+        {
+          "q": "A ball is DROPPED from a balcony. What is its initial velocity?",
+          "choices": [
+            "9.8 m/s",
+            "0 m/s",
+            "−9.8 m/s",
+            "Not enough information"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: “dropped” means vo = 0. “Thrown” means vo is not zero."
+        },
+        {
+          "q": "A rock is dropped from a bridge and falls for 4 s. How far does it fall? (g = 9.8 m/s²)",
+          "choices": [
+            "157 m",
+            "39.2 m",
+            "78.4 m",
+            "19.6 m"
+          ],
+          "answer": 2,
+          "explanation": "vo = 0, so d = ½gt² = ½(9.8)(4)² = 78.4 m. Forgetting the ½ gives 157 m."
+        },
+        {
+          "q": "A pebble is dropped from rest and falls freely for 3 s. What is its speed just before it lands?",
+          "choices": [
+            "44.1 m/s",
+            "29.4 m/s",
+            "3.27 m/s",
+            "14.7 m/s"
+          ],
+          "answer": 1,
+          "explanation": "vf = vo + at = 0 + (9.8)(3) = 29.4 m/s (magnitude)."
+        },
+        {
+          "q": "A car starts from rest and speeds up at 3.0 m/s² for 4.0 s. How far does it travel?",
+          "choices": [
+            "12 m",
+            "48 m",
+            "6 m",
+            "24 m"
+          ],
+          "answer": 3,
+          "explanation": "vo = 0: d = ½at² = ½(3.0)(4.0)² = 24 m. Forgetting the ½ gives 48 m; forgetting to square t gives 6 m."
+        },
+        {
+          "q": "A car slows from 20 m/s to rest in 5.0 s. What is its acceleration?",
+          "choices": [
+            "−4.0 m/s²",
+            "+4.0 m/s²",
+            "−100 m/s²",
+            "−0.25 m/s²"
+          ],
+          "answer": 0,
+          "explanation": "a = (vf − vo)/t = (0 − 20)/5.0 = −4.0 m/s². The sign is negative because the car slows while moving in the + direction."
+        },
+        {
+          "q": "A car starts from rest and reaches 12 m/s after 36 m of constant acceleration. What is its acceleration?",
+          "choices": [
+            "4 m/s²",
+            "0.333 m/s²",
+            "6 m/s²",
+            "2 m/s²"
+          ],
+          "answer": 3,
+          "explanation": "vf² = vo² + 2ad → a = vf²/(2d) = 144/(2×36) = 2 m/s². Forgetting the 2 gives 4."
+        },
+        {
+          "q": "An object moves at constant speed in a straight line. Which statement is true?",
+          "choices": [
+            "a = 9.8 m/s² and Fnet = 0",
+            "a = 0 and Fnet = 0",
+            "a = 0 and Fnet ≠ 0",
+            "vf > vo and Fnet ≠ 0"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: constant speed: vavg = vo = vf, a = 0, Fnet = 0."
+        },
+        {
+          "q": "For an object with constant acceleration, the position-vs-time graph is",
+          "choices": [
+            "a horizontal line",
+            "a straight diagonal line",
+            "a parabola",
+            "a vertical line"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: constant acceleration: velocity changes linearly with time and position changes quadratically (a parabola)."
+        },
+        {
+          "q": "Two cars start 12 m apart and drive toward each other at constant speeds of 4 m/s and 2 m/s. How long until they meet?",
+          "choices": [
+            "2 s",
+            "3 s",
+            "6 s",
+            "1.5 s"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: this is a parallel problem (same time for both). Positions meet when 4t + 2t = 12, so t = 12/6 = 2 s. Using only one speed or subtracting speeds are the common mistakes."
+        },
+        {
+          "q": "A ball is thrown straight up at 19.6 m/s. How long does it take to reach its highest point?",
+          "choices": [
+            "4 s",
+            "2 s",
+            "1 s",
+            "19.6 s"
+          ],
+          "answer": 1,
+          "explanation": "At the top vf = 0: t = (vf − vo)/a = (0 − 19.6)/(−9.8) = 2 s. The full round trip would be twice that (4 s)."
+        },
+        {
+          "q": "At the very top of a ball’s straight-up flight, its acceleration is",
+          "choices": [
+            "9.8 m/s² downward",
+            "zero",
+            "9.8 m/s² upward",
+            "equal to its velocity"
+          ],
+          "answer": 0,
+          "explanation": "At the top v = 0 but gravity still acts, so a = −9.8 m/s² the whole flight. Velocity is momentarily zero; acceleration is not."
+        },
+        {
+          "q": "A feather and a hammer are dropped on the Moon at the same time. Ignoring any air, they hit the ground",
+          "choices": [
+            "the hammer first",
+            "at the same time",
+            "the feather first",
+            "at the same time only if their masses are equal"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: free fall: only gravity acts, so all objects have the same acceleration regardless of mass."
+        }
+      ]
+    },
+    {
+      "id": "vt-graphs",
+      "name": "Velocity-Time Graphs",
+      "priority": true,
+      "questions": [
+        {
+          "q": "The slope of a velocity-vs-time graph represents",
+          "choices": [
+            "displacement",
+            "speed",
+            "force",
+            "acceleration"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: slope = Δv/Δt = acceleration (units m/s ÷ s = m/s²)."
+        },
+        {
+          "q": "The area under a velocity-vs-time graph represents",
+          "choices": [
+            "acceleration",
+            "velocity",
+            "time",
+            "displacement (or distance)"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: area = v × t, which has units m/s × s = m: distance/displacement."
+        },
+        {
+          "q": "A horizontal line lying ON the time axis of a v-t graph means the object is",
+          "choices": [
+            "moving at constant positive velocity",
+            "speeding up",
+            "at rest",
+            "moving at constant negative velocity"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: on the axis means v = 0 (at rest), regardless of position."
+        },
+        {
+          "q": "On a v-t graph, a horizontal line below the axis means the object is",
+          "choices": [
+            "at rest",
+            "slowing down in the positive direction",
+            "moving at constant velocity in the negative direction",
+            "accelerating in the negative direction"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: a horizontal line is constant velocity. Below the axis means negative direction."
+        },
+        {
+          "q": "On a v-t graph, the line crossing from above to below the time axis shows the object",
+          "choices": [
+            "coming to a permanent stop",
+            "starting from rest",
+            "moving at constant speed",
+            "changing direction"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: crossing the axis switches the sign of v, so the direction reverses."
+        },
+        {
+          "q": "A v-t line moving away from the axis (in either direction) means the object is",
+          "choices": [
+            "slowing down",
+            "at rest",
+            "speeding up",
+            "changing direction"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: diagonal line moving away from the axis = speeding up. Moving toward the axis = slowing down."
+        },
+        {
+          "q": "An object has negative velocity and its speed is increasing. Its acceleration is",
+          "choices": [
+            "positive",
+            "zero",
+            "negative",
+            "cannot be determined"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: negative velocity speeding up = negative acceleration (same sign = speeding up)."
+        },
+        {
+          "q": "An object has negative velocity and is slowing down. Its acceleration is",
+          "choices": [
+            "positive",
+            "negative",
+            "zero",
+            "equal to its velocity"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: negative velocity slowing down = positive acceleration (opposite signs = slowing down)."
+        },
+        {
+          "q": "A v-t graph goes from −12 m/s at 4 s to +18 m/s at 9 s in a straight line. What is the acceleration?",
+          "choices": [
+            "+1.2 m/s²",
+            "−6 m/s²",
+            "+3.33 m/s²",
+            "+6 m/s²"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: slope = Δv/Δt = (18 − (−12))/(9 − 4) = 30/5 = +6 m/s². Forgetting the negative sign on −12 gives 6/5 = 1.2."
+        },
+        {
+          "q": "A v-t graph goes from 18 m/s at 13 s down to 0 m/s at 18 s. What is the acceleration?",
+          "choices": [
+            "+3.6 m/s²",
+            "−1 m/s²",
+            "−3.6 m/s²",
+            "−0.28 m/s²"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: slope = (0 − 18)/(18 − 13) = −18/5 = −3.6 m/s². The line slopes down, so a is negative."
+        },
+        {
+          "q": "A v-t graph is a horizontal line at 6 m/s from 0 to 5 s. How far does the object travel?",
+          "choices": [
+            "1.2 m",
+            "11 m",
+            "30 m",
+            "15 m"
+          ],
+          "answer": 2,
+          "explanation": "The area is a rectangle: v × t = 6 × 5 = 30 m. Using ½ is only for triangles."
+        },
+        {
+          "q": "A v-t graph rises in a straight line from 0 to 10 m/s over 4 s. How far does the object travel?",
+          "choices": [
+            "40 m",
+            "2.5 m",
+            "1.25 m",
+            "20 m"
+          ],
+          "answer": 3,
+          "explanation": "The area is a triangle: ½ × base × height = ½ × 4 × 10 = 20 m. Forgetting the ½ gives 40 m."
+        },
+        {
+          "q": "A v-t graph has areas of 48 and 12 below the axis and 27, 72 and 45 above the axis (in meters). What is the TOTAL DISTANCE traveled?",
+          "choices": [
+            "84 m",
+            "144 m",
+            "204 m",
+            "60 m"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: distance adds all the areas: 48 + 12 + 27 + 72 + 45 = 204 m."
+        },
+        {
+          "q": "For the same graph (areas 48 and 12 below the axis, 27, 72 and 45 above), what is the DISPLACEMENT?",
+          "choices": [
+            "204 m",
+            "−84 m",
+            "+84 m",
+            "+144 m"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: displacement subtracts the areas below the axis: (27 + 72 + 45) − (48 + 12) = 84 m."
+        },
+        {
+          "q": "Which statement about a v-t graph is correct?",
+          "choices": [
+            "−2 m/s is slower than +2 m/s",
+            "−2 m/s means the object is at rest",
+            "−2 m/s means the object is slowing down",
+            "−2 m/s and +2 m/s are the same speed in opposite directions"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: −2 m/s is the same speed as +2 m/s; the sign only shows direction."
+        }
+      ]
+    },
+    {
+      "id": "projectile",
+      "name": "Projectile Motion",
+      "priority": true,
+      "questions": [
+        {
+          "q": "For a projectile (ignoring air resistance), the accelerations are",
+          "choices": [
+            "ax = 9.8 m/s² and ay = 0",
+            "ax = 0 and ay = −9.8 m/s²",
+            "ax = 0 and ay = 0",
+            "ax = −9.8 m/s² and ay = −9.8 m/s²"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: projectile: ax = 0, ay = −9.8 m/s² (g)."
+        },
+        {
+          "q": "A projectile’s horizontal and vertical motions are",
+          "choices": [
+            "independent of each other",
+            "both affected by gravity",
+            "always equal in magnitude",
+            "linked so that vx changes as vy changes"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: x and y motion are independent. They share only the time."
+        },
+        {
+          "q": "At the highest point of a projectile launched at an angle, the velocity is",
+          "choices": [
+            "zero",
+            "only horizontal (vy = 0)",
+            "only vertical",
+            "equal to the launch speed"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: at the peak only vx remains; vy = 0 (but the object is not at rest)."
+        },
+        {
+          "q": "A ball is launched and lands at the same height. Compared with launch, its landing speed is",
+          "choices": [
+            "equal",
+            "greater",
+            "smaller",
+            "zero"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: same launch and landing height: time up = time down, and landing speed = launch speed."
+        },
+        {
+          "q": "Which launch angle gives the maximum range at the same speed (same launch/landing height)?",
+          "choices": [
+            "30°",
+            "60°",
+            "45°",
+            "90°"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: 45° gives the max range."
+        },
+        {
+          "q": "Which pair of launch angles gives the same range at the same launch speed?",
+          "choices": [
+            "30° and 45°",
+            "30° and 60°",
+            "15° and 60°",
+            "40° and 50° and 90°"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: complementary angles (adding to 90°) give the same range."
+        },
+        {
+          "q": "A marble rolls horizontally off a table 19.6 m high. How long until it hits the floor?",
+          "choices": [
+            "4 s",
+            "1.41 s",
+            "1 s",
+            "2 s"
+          ],
+          "answer": 3,
+          "explanation": "Vertical: Δy = ½gt² (vyi = 0) → t = √(2h/g) = √(2×19.6/9.8) = 2 s. Forgetting the square root gives 4 s."
+        },
+        {
+          "q": "The same marble leaves the 19.6 m table at 5 m/s. How far from the table’s edge does it land?",
+          "choices": [
+            "20 m",
+            "2.5 m",
+            "19.6 m",
+            "10 m"
+          ],
+          "answer": 3,
+          "explanation": "t = 2 s from the fall. Horizontal: Δx = vx t = 5 × 2 = 10 m."
+        },
+        {
+          "q": "A ball is kicked at 20 m/s at 30° above the horizontal. What are vx and vy at launch?",
+          "choices": [
+            "vx = 10 m/s, vy = 17.3 m/s",
+            "vx = 17.3 m/s, vy = 10 m/s",
+            "vx = 17.3 m/s, vy = 17.3 m/s",
+            "vx = 20 m/s, vy = 0 m/s"
+          ],
+          "answer": 1,
+          "explanation": "vx = v cosθ = 20 cos30° = 17.3 m/s and vy = v sinθ = 20 sin30° = 10 m/s. Swapping sin and cos is the common mistake."
+        },
+        {
+          "q": "For that kick (vy = 10 m/s up), what is the total time of flight back to the launch height?",
+          "choices": [
+            "1.02 s",
+            "3.53 s",
+            "2.04 s",
+            "4.08 s"
+          ],
+          "answer": 2,
+          "explanation": "Time up = vy/g = 10/9.8 = 1.02 s. Time down is equal, so total t = 2.04 s. (Time to the peak is only half.)"
+        },
+        {
+          "q": "For that same kick, what is the maximum height above launch?",
+          "choices": [
+            "0.51 m",
+            "20.4 m",
+            "10.2 m",
+            "5.1 m"
+          ],
+          "answer": 3,
+          "explanation": "vyf² = vyi² + 2aΔy with vyf = 0: Δy = vyi²/(2g) = 10²/19.6 = 5.1 m. Forgetting to square gives 0.51; using the full 20 m/s gives 20.4."
+        },
+        {
+          "q": "A ball is thrown horizontally at 6 m/s from a cliff. After 1.0 s, what are vx and the vertical speed (ignore air)?",
+          "choices": [
+            "vx = 6 m/s, vy = 0",
+            "vx = 0, vy = 9.8 m/s downward",
+            "vx = 6 − 9.8 = −3.8 m/s, vy = 9.8 m/s",
+            "vx = 6 m/s, vy = 9.8 m/s downward"
+          ],
+          "answer": 3,
+          "explanation": "ax = 0 so vx stays 6 m/s. vy = gt = 9.8 × 1.0 = 9.8 m/s downward. Gravity never changes vx."
+        },
+        {
+          "q": "Ball A is dropped from a cliff and ball B is thrown horizontally from the same height at the same instant. Which hits first?",
+          "choices": [
+            "Ball A",
+            "Ball B",
+            "Ball B, because it has more speed",
+            "They land at the same time"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: x and y are independent. Both start with vy = 0 and have the same ay, so they fall for the same time."
+        },
+        {
+          "q": "At the peak of a projectile’s flight, its acceleration is",
+          "choices": [
+            "9.8 m/s² downward",
+            "zero",
+            "9.8 m/s² horizontal",
+            "equal to vx"
+          ],
+          "answer": 0,
+          "explanation": "ay = −9.8 m/s² the whole flight, including the peak. Only vy is zero there."
+        }
+      ]
+    },
+    {
+      "id": "forces",
+      "name": "Forces & FBDs",
+      "priority": true,
+      "questions": [
+        {
+          "q": "A force is a",
+          "choices": [
+            "push or pull, measured in joules",
+            "push or pull, measured in newtons",
+            "type of energy, measured in newtons",
+            "speed change, measured in m/s²"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: force = push or pull, unit newton (N). It is a vector."
+        },
+        {
+          "q": "Which is a long-range force (acts at a distance)?",
+          "choices": [
+            "Friction",
+            "Gravity",
+            "Normal force",
+            "Tension"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: contact forces need touching (friction, normal, tension, applied). Gravity acts at a distance."
+        },
+        {
+          "q": "What is the weight of a 6 kg object on Earth?",
+          "choices": [
+            "58.8 N",
+            "0.612 N",
+            "6 N",
+            "29.4 N"
+          ],
+          "answer": 0,
+          "explanation": "Fg = mg = 6 × 9.8 = 58.8 N. Dividing by g is the common mistake."
+        },
+        {
+          "q": "A 10 kg object is on a planet where g = 3.7 m/s². What is its weight and mass there?",
+          "choices": [
+            "Weight 98 N, mass 10 kg",
+            "Weight 37 N, mass 10 kg",
+            "Weight 37 N, mass 3.7 kg",
+            "Weight 10 N, mass 37 kg"
+          ],
+          "answer": 1,
+          "explanation": "Mass does not change with location (10 kg). Weight Fg = mg = 10 × 3.7 = 37 N."
+        },
+        {
+          "q": "A 4 kg book rests on a table while you push straight down on it with 10 N. What is the normal force?",
+          "choices": [
+            "39.2 N",
+            "29.2 N",
+            "49.2 N",
+            "10 N"
+          ],
+          "answer": 2,
+          "explanation": "ΣFy = 0: FN − mg − F = 0 → FN = mg + F = 39.2 + 10 = 49.2 N. Subtracting is a sign error."
+        },
+        {
+          "q": "A 10 kg box on a level floor is pulled with 30 N at 30° above the horizontal. What is the normal force?",
+          "choices": [
+            "83 N",
+            "72 N",
+            "113 N",
+            "98 N"
+          ],
+          "answer": 0,
+          "explanation": "ΣFy = 0: FN + F sinθ − mg = 0 → FN = mg − F sin30° = 98 − 15 = 83 N. Using cos instead of sin or adding gives the wrong choices."
+        },
+        {
+          "q": "Which statement about the normal force is correct?",
+          "choices": [
+            "It always equals the weight",
+            "It always points straight up",
+            "It points along the surface",
+            "It is perpendicular to the surface and does not always equal the weight"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: FN is the force of the surface on the object, perpendicular to the surface, “often equals weight on level ground but NOT necessarily.”"
+        },
+        {
+          "q": "Which statement about tension is correct?",
+          "choices": [
+            "The object feels every other mass in the system",
+            "Tension is the same as weight",
+            "Tension acts perpendicular to the rope",
+            "The object only feels the force of what is directly attached to it"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: “Every mass is a blind man”: an object only sees what is directly attached to it."
+        },
+        {
+          "q": "If all the forces on an object are balanced, the object",
+          "choices": [
+            "is at rest or moves at constant velocity",
+            "must be at rest",
+            "must be accelerating",
+            "must be speeding up"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: balanced forces → at rest OR constant velocity. You cannot tell which from the FBD."
+        },
+        {
+          "q": "From a free-body diagram you can determine the object’s",
+          "choices": [
+            "direction of motion",
+            "speed",
+            "position",
+            "direction of acceleration"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: an FBD gives the direction of acceleration (net force) but NOT the direction of motion."
+        },
+        {
+          "q": "A problem says a cart is “coasting” along a level track. What does that cue tell you?",
+          "choices": [
+            "There is a large applied force",
+            "There is no gravity",
+            "There is no applied force",
+            "The normal force is zero"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: “coasting” or “rolling” = no applied force. “Frictionless” = ignore friction."
+        },
+        {
+          "q": "In a free-body diagram, the arrows",
+          "choices": [
+            "start at the dot and have lengths proportional to the force magnitudes",
+            "can be anywhere as long as they point in the right direction",
+            "show the direction of motion",
+            "include the x and y components of the weight"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: arrows must connect to the dot (College Board marks it off otherwise), and length = magnitude."
+        },
+        {
+          "q": "A 4 kg cart feels a 20 N force to the right and an 8 N force to the left. What is its acceleration?",
+          "choices": [
+            "7 m/s² to the right",
+            "5 m/s² to the right",
+            "3 m/s² to the right",
+            "48 m/s² to the right"
+          ],
+          "answer": 2,
+          "explanation": "Fnet = 20 − 8 = 12 N right. a = Fnet/m = 12/4 = 3 m/s². Adding the forces is a sign error."
+        },
+        {
+          "q": "A crate moves at a constant 2 m/s while you push it with 15 N. How large is the friction force on it?",
+          "choices": [
+            "0 N",
+            "30 N",
+            "15 N",
+            "Cannot be known"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: constant velocity means balanced forces (Fnet = 0), so friction equals the applied force, 15 N, opposite in direction."
+        }
+      ]
+    },
+    {
+      "id": "friction",
+      "name": "Friction",
+      "priority": true,
+      "questions": [
+        {
+          "q": "The kinetic friction force is calculated with",
+          "choices": [
+            "Ff = μk FN",
+            "Ff = μk mg always",
+            "Ff = μk/FN",
+            "Ff = FN/μk"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: Ff = μFN. It is only mg times μ when FN happens to equal mg."
+        },
+        {
+          "q": "The coefficient of friction μ has",
+          "choices": [
+            "units of N",
+            "no units",
+            "units of N/kg",
+            "units of m/s²"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: μ is unitless: it is a ratio of two forces (Ff / FN)."
+        },
+        {
+          "q": "Compared with kinetic friction, the coefficient of static friction is typically",
+          "choices": [
+            "smaller",
+            "exactly equal",
+            "larger",
+            "zero"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: typically μs > μk: it takes more force to start an object sliding than to keep it sliding."
+        },
+        {
+          "q": "Static friction satisfies which condition?",
+          "choices": [
+            "Ff = μk FN",
+            "Ff ≤ μs FN",
+            "Ff = mg",
+            "Ff ≥ μs FN"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: static friction is present even without sliding and can take any value up to the maximum μsFN."
+        },
+        {
+          "q": "A 10 kg box has μs = 0.40 and μk = 0.30. What is the maximum static friction force?",
+          "choices": [
+            "29.4 N",
+            "39.2 N",
+            "4 N",
+            "98 N"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: Ffmax = μs FN = 0.40 × 10 × 9.8 = 39.2 N."
+        },
+        {
+          "q": "The same 10 kg box (μs = 0.40) is pushed with 10 N and does not move. What is the friction force?",
+          "choices": [
+            "10 N",
+            "39.2 N",
+            "29.4 N",
+            "0 N"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: it stays at rest, so static friction exactly balances the push: Ff = 10 N (less than the max 39.2 N)."
+        },
+        {
+          "q": "The same 10 kg box is now pushed with 40 N. What is the friction force once it is sliding?",
+          "choices": [
+            "29.4 N",
+            "39.2 N",
+            "40 N",
+            "10.6 N"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: 40 N > 39.2 N, so it slides. Kinetic friction = μk FN = 0.30 × 10 × 9.8 = 29.4 N."
+        },
+        {
+          "q": "A 20 kg crate slides on a level floor with μk = 0.25. What is the kinetic friction force?",
+          "choices": [
+            "49 N",
+            "5 N",
+            "784 N",
+            "196 N"
+          ],
+          "answer": 0,
+          "explanation": "FN = mg = 20 × 9.8 = 196 N, so Ff = μk FN = 0.25 × 196 = 49 N. Forgetting g gives 5 N."
+        },
+        {
+          "q": "A 5 kg block is pushed across a level floor by a 20 N horizontal force. μk = 0.2. What is its acceleration?",
+          "choices": [
+            "5.96 m/s²",
+            "4 m/s²",
+            "2.04 m/s²",
+            "1.96 m/s²"
+          ],
+          "answer": 2,
+          "explanation": "Ff = μmg = 0.2 × 5 × 9.8 = 9.8 N. ΣFx = F − Ff = ma → a = (20 − 9.8)/5 = 2.04 m/s². Adding the friction is a sign error."
+        },
+        {
+          "q": "A block slides on a level surface with μk = 0.5 and no applied force. Starting at 7 m/s, how far does it slide before stopping?",
+          "choices": [
+            "10 m",
+            "1.43 m",
+            "240 m",
+            "5 m"
+          ],
+          "answer": 3,
+          "explanation": "a = −μg = −4.9 m/s². 0 = v² + 2ad → d = v²/(2μg) = 49/9.8 = 5 m. Forgetting the 2 gives 10 m."
+        },
+        {
+          "q": "A 20 kg box is on the verge of slipping when pushed with 98 N. What is μs?",
+          "choices": [
+            "4.9",
+            "0.5",
+            "2",
+            "0.25"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: at the verge of slipping Ff = μs FN: μs = Ff/FN = 98/(20 × 9.8) = 98/196 = 0.5."
+        },
+        {
+          "q": "Doubling the mass of a block on a level floor (same surfaces), the kinetic friction force",
+          "choices": [
+            "stays the same",
+            "is cut in half",
+            "doubles",
+            "quadruples"
+          ],
+          "answer": 2,
+          "explanation": "Ff = μk FN = μk mg, so it is proportional to mass. Doubling m doubles Ff."
+        },
+        {
+          "q": "A rougher surface has",
+          "choices": [
+            "a smaller coefficient of friction",
+            "a negative coefficient of friction",
+            "no friction force",
+            "a larger coefficient of friction"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: friction depends on the surface roughness (μ) and the normal force. Rougher = higher μ."
+        },
+        {
+          "q": "Which two things does the friction force depend on?",
+          "choices": [
+            "The surfaces’ roughness and the normal force",
+            "The object’s speed and the contact area",
+            "The object’s color and speed",
+            "Only the weight, never the normal force"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: friction depends on surface roughness (μ) and the normal force."
+        }
+      ]
+    },
+    {
+      "id": "newton",
+      "name": "Newton's Laws",
+      "priority": true,
+      "questions": [
+        {
+          "q": "Which statement is Newton’s First Law (the law of inertia)?",
+          "choices": [
+            "The net force on an object equals its mass times its acceleration",
+            "An object at rest stays at rest, and an object in motion stays in motion at constant velocity, unless acted on by a net external force",
+            "For every action there is an equal and opposite reaction",
+            "The force between two masses is proportional to the product of the masses"
+          ],
+          "answer": 1,
+          "explanation": "Standard AP Physics 1 fact (not in your slides): Newton’s 1st Law: an object keeps its state of motion (constant velocity, including at rest) unless a net external force acts."
+        },
+        {
+          "q": "Newton’s Second Law is",
+          "choices": [
+            "F = mv",
+            "F = m/a",
+            "ΣF = ma",
+            "ΣF = m + a"
+          ],
+          "answer": 2,
+          "explanation": "Standard AP Physics 1 fact (not in your slides): Newton’s 2nd Law: the acceleration of an object is directly proportional to the net force and inversely proportional to its mass: ΣF = ma."
+        },
+        {
+          "q": "Which statement is Newton’s Third Law?",
+          "choices": [
+            "The net force on an object equals its mass times its acceleration",
+            "An object’s velocity does not change if no force acts",
+            "If object A exerts a force on B, then B exerts an equal-magnitude, opposite-direction force on A",
+            "Forces always come in balanced pairs on the same object"
+          ],
+          "answer": 2,
+          "explanation": "Standard AP Physics 1 fact (not in your slides): Newton’s 3rd Law: forces come in pairs acting on two different objects, equal in size and opposite in direction."
+        },
+        {
+          "q": "A bus brakes suddenly and the passengers lurch forward. Which law explains it?",
+          "choices": [
+            "The second law",
+            "The third law",
+            "The law of gravitation",
+            "The first law (inertia)"
+          ],
+          "answer": 3,
+          "explanation": "Standard AP Physics 1 fact (not in your slides): passengers keep moving forward at constant velocity (inertia) while the bus slows."
+        },
+        {
+          "q": "A rocket moves forward by pushing exhaust gases backward. Which law is this?",
+          "choices": [
+            "The first law",
+            "The third law",
+            "The second law",
+            "Kepler’s first law"
+          ],
+          "answer": 1,
+          "explanation": "Standard AP Physics 1 fact (not in your slides): the rocket pushes the gas backward, and the gas pushes the rocket forward with an equal and opposite force."
+        },
+        {
+          "q": "The same force pushes a 2 kg cart and a 4 kg cart. Compared with the 2 kg cart, the 4 kg cart’s acceleration is",
+          "choices": [
+            "twice as large",
+            "half as large",
+            "the same",
+            "four times as large"
+          ],
+          "answer": 1,
+          "explanation": "Standard AP Physics 1 fact (not in your slides): a = F/m: with m doubled and F the same, a is halved."
+        },
+        {
+          "q": "A net force of 12 N acts on a 3 kg object. What is its acceleration?",
+          "choices": [
+            "36 m/s²",
+            "4 m/s²",
+            "0.25 m/s²",
+            "15 m/s²"
+          ],
+          "answer": 1,
+          "explanation": "a = ΣF/m = 12/3 = 4 m/s². Multiplying instead of dividing is the common mistake."
+        },
+        {
+          "q": "A 1200 kg car speeds up at 2.5 m/s². What net force acts on it?",
+          "choices": [
+            "480 N",
+            "11760 N",
+            "3000 N",
+            "1202.5 N"
+          ],
+          "answer": 2,
+          "explanation": "ΣF = ma = 1200 × 2.5 = 3000 N."
+        },
+        {
+          "q": "The net force on an object is doubled and its mass is tripled. Its acceleration becomes",
+          "choices": [
+            "2/3 of the original",
+            "6 times the original",
+            "3/2 of the original",
+            "1/6 of the original"
+          ],
+          "answer": 0,
+          "explanation": "a = F/m, so the new a = (2F)/(3m) = (2/3)(F/m)."
+        },
+        {
+          "q": "The Earth pulls on you with a force of 600 N. How hard do you pull on the Earth?",
+          "choices": [
+            "0 N",
+            "600 N",
+            "Much less than 600 N",
+            "9.8 N"
+          ],
+          "answer": 1,
+          "explanation": "Standard AP Physics 1 fact (not in your slides): Newton’s 3rd Law: the force pair is equal in magnitude and opposite in direction."
+        },
+        {
+          "q": "Why don’t the two forces in a Newton’s third law pair cancel each other?",
+          "choices": [
+            "They are different sizes",
+            "They act in the same direction",
+            "They act on different objects",
+            "They only act when the objects touch"
+          ],
+          "answer": 2,
+          "explanation": "Standard AP Physics 1 fact (not in your slides): action-reaction pairs act on two different objects, so they do not cancel in either object’s FBD."
+        },
+        {
+          "q": "A large truck hits a small car head-on. The force of the truck on the car is",
+          "choices": [
+            "greater than the force of the car on the truck",
+            "less than the force of the car on the truck",
+            "zero because the truck is moving",
+            "equal in size to the force of the car on the truck"
+          ],
+          "answer": 3,
+          "explanation": "Standard AP Physics 1 fact (not in your slides): third-law pairs are always equal in magnitude. The car’s greater acceleration comes from its smaller mass (a = F/m)."
+        },
+        {
+          "q": "A hockey puck slides on frictionless ice with no forces acting horizontally. It will",
+          "choices": [
+            "gradually slow down",
+            "continue at constant velocity",
+            "speed up",
+            "stop immediately"
+          ],
+          "answer": 1,
+          "explanation": "Standard AP Physics 1 fact (not in your slides): 1st law: no net force means constant velocity."
+        },
+        {
+          "q": "An object’s inertia depends on its",
+          "choices": [
+            "speed",
+            "weight direction",
+            "velocity",
+            "mass"
+          ],
+          "answer": 3,
+          "explanation": "Standard AP Physics 1 fact (not in your slides): inertia is an object’s resistance to changes in motion, and it is measured by mass."
+        },
+        {
+          "q": "A 5 kg object accelerates at 2 m/s². What net force acts on it?",
+          "choices": [
+            "2.5 N",
+            "49 N",
+            "7 N",
+            "10 N"
+          ],
+          "answer": 3,
+          "explanation": "ΣF = ma = 5 × 2 = 10 N."
+        }
+      ]
+    },
+    {
+      "id": "inclines",
+      "name": "Inclines & Multi-Body",
+      "priority": true,
+      "questions": [
+        {
+          "q": "For a block on an incline, which axes are used?",
+          "choices": [
+            "x horizontal and y vertical",
+            "x perpendicular and y along the incline",
+            "x vertical and y horizontal",
+            "x along the incline and y perpendicular to it"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: tilt the axes: x along the incline, y perpendicular (into/out of the plane)."
+        },
+        {
+          "q": "Which force components should NEVER be drawn in an FBD?",
+          "choices": [
+            "The normal force",
+            "The x and y components of the weight",
+            "The friction force",
+            "The tension"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: the weight Fg is drawn straight down; its components are used in the equations but never drawn in the FBD."
+        },
+        {
+          "q": "What is the acceleration of a block sliding down a frictionless 30° incline?",
+          "choices": [
+            "8.49 m/s²",
+            "9.8 m/s²",
+            "4.9 m/s²",
+            "5.66 m/s²"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: a = g sinθ = 9.8 sin30° = 4.9 m/s². Using cos is the common sin/cos swap."
+        },
+        {
+          "q": "A toy car and a heavy truck slide down the same frictionless ramp. Which accelerates more?",
+          "choices": [
+            "They accelerate equally",
+            "The truck",
+            "The toy car",
+            "Whichever starts higher"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: a = g sinθ: the mass cancels, so only the angle matters."
+        },
+        {
+          "q": "A 10 kg block rests on a 30° incline. What is the component of its weight parallel to the incline (along x)?",
+          "choices": [
+            "49 N",
+            "84.9 N",
+            "98 N",
+            "56.6 N"
+          ],
+          "answer": 0,
+          "explanation": "Fgx = mg sinθ = 10 × 9.8 × sin30° = 49 N. The angle between the weight and the −y axis equals θ, so the perpendicular part uses cos."
+        },
+        {
+          "q": "What is the normal force on a 10 kg block resting on a 30° incline (no other forces)?",
+          "choices": [
+            "84.9 N",
+            "49 N",
+            "98 N",
+            "113 N"
+          ],
+          "answer": 0,
+          "explanation": "ΣFy = 0: FN = mg cosθ = 10 × 9.8 × cos30° = 84.9 N, which is less than mg."
+        },
+        {
+          "q": "A block slides down a 30° incline with μk = 0.2. What is its acceleration?",
+          "choices": [
+            "7.51 m/s²",
+            "3.2 m/s²",
+            "6.6 m/s²",
+            "2.94 m/s²"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: a = g(sinθ − μ cosθ) = 9.8(sin30° − 0.2 cos30°) = 9.8(0.5 − 0.173) = 3.2 m/s². Swapping sin/cos, adding the friction, or leaving out cosθ are the wrong choices."
+        },
+        {
+          "q": "Two boxes in contact (5 kg and 10 kg) are pushed on a frictionless floor by a 45 N force on the 5 kg box. What is the acceleration of the system?",
+          "choices": [
+            "3 m/s²",
+            "9 m/s²",
+            "4.5 m/s²",
+            "675 m/s²"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: all objects in the system share the same acceleration: a = F/(m1 + m2) = 45/15 = 3 m/s²."
+        },
+        {
+          "q": "In the same setup (45 N on the 5 kg box pushing the 10 kg box, frictionless), what force does the 5 kg box exert on the 10 kg box?",
+          "choices": [
+            "45 N",
+            "15 N",
+            "30 N",
+            "22.5 N"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: the 10 kg box accelerates at 3.0 m/s², so the contact force is F = ma = 10 × 3.0 = 30 N."
+        },
+        {
+          "q": "An Atwood machine has masses of 200 g and 50 g on a light string over a frictionless pulley. What is the acceleration?",
+          "choices": [
+            "5.88 m/s²",
+            "1.47 m/s²",
+            "7.35 m/s²",
+            "9.8 m/s²"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: a = (m1 − m2)g/(m1 + m2) = (0.200 − 0.050)(9.8)/(0.250) = 5.88 m/s². Forgetting to divide by the total mass gives 1.47."
+        },
+        {
+          "q": "For that Atwood machine (200 g and 50 g), what is the tension in the string?",
+          "choices": [
+            "1.96 N",
+            "0.49 N",
+            "2.45 N",
+            "0.784 N"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: for the light mass: T − m2g = m2a → T = 0.050(9.8 + 5.88) = 0.784 N. It is NOT equal to either weight."
+        },
+        {
+          "q": "A 3 kg glider on a frictionless track is pulled by a string over a pulley to a 1 kg hanging mass. What is the acceleration?",
+          "choices": [
+            "3.27 m/s²",
+            "2.45 m/s²",
+            "9.8 m/s²",
+            "7.35 m/s²"
+          ],
+          "answer": 1,
+          "explanation": "Net driving force is the hanging weight: mh g = 9.8 N, moving a total mass of 4 kg: a = 9.8/4 = 2.45 m/s². Ignoring the hanging mass in the total gives 3.27."
+        },
+        {
+          "q": "In the same glider setup, what is the tension in the string?",
+          "choices": [
+            "9.8 N",
+            "2.45 N",
+            "29.4 N",
+            "7.35 N"
+          ],
+          "answer": 3,
+          "explanation": "Glider: T = m_glider × a = 3 × 2.45 = 7.35 N. It is less than the hanging weight 9.8 N because the hanging mass is accelerating."
+        },
+        {
+          "q": "A 10 kg mass hangs at rest from a movable pulley supported by two vertical rope strands. What is the tension in each strand?",
+          "choices": [
+            "98 N",
+            "196 N",
+            "5 N",
+            "49 N"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: the weight is shared equally by the strands that directly support it: T = mg/2 = 98/2 = 49 N."
+        },
+        {
+          "q": "In a two-object problem connected by one light string, which statements are true?",
+          "choices": [
+            "The tension is greater near the heavier object, and the accelerations differ",
+            "The tension is the same throughout the string, and both objects have the same acceleration magnitude",
+            "The tension equals the larger weight, and the accelerations differ",
+            "The tension is zero, and the accelerations are equal"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: tension is the same throughout one string, and all objects in the system share the same acceleration (magnitude)."
+        }
+      ]
+    },
+    {
+      "id": "circular",
+      "name": "Circular Motion",
+      "priority": true,
+      "questions": [
+        {
+          "q": "A car drives around a circular track at a constant 20 m/s. Its acceleration is",
+          "choices": [
+            "nonzero and points toward the center",
+            "zero because the speed is constant",
+            "nonzero and points forward",
+            "nonzero and points away from the center"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: constant speed but the velocity direction changes, so the car IS accelerating. Centripetal acceleration points toward the center."
+        },
+        {
+          "q": "What is the centripetal acceleration of an object moving at 6 m/s in a circle of radius 3 m?",
+          "choices": [
+            "2 m/s²",
+            "108 m/s²",
+            "18 m/s²",
+            "12 m/s²"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: ac = v²/r = 6²/3 = 12 m/s². Forgetting to square v gives 2."
+        },
+        {
+          "q": "The centripetal force is",
+          "choices": [
+            "the net force toward the center (the sum of the radial forces)",
+            "a separate inward force drawn on the FBD in addition to tension or friction",
+            "an outward force that pushes objects away from the center",
+            "equal to the object’s weight"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: centripetal force is the NET force toward the center, not any one inward force. It is never drawn separately on an FBD."
+        },
+        {
+          "q": "Which statement about “centrifugal force” is correct?",
+          "choices": [
+            "It is a real outward force that balances the centripetal force",
+            "It is the force that keeps planets in orbit",
+            "It is another name for centripetal force",
+            "It is not a real force; it is the feeling of inertia"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: centrifugal (“center fleeing”) is NOT a real force: it is a feeling from inertia (Newton’s 1st law). “Forces aren’t feelings.”"
+        },
+        {
+          "q": "A rotating object has frequency f = 4 Hz. What is its period?",
+          "choices": [
+            "4 s",
+            "1.57 s",
+            "0.0625 s",
+            "0.25 s"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: T = 1/f = 1/4 = 0.25 s."
+        },
+        {
+          "q": "An object moves in a circle of radius 2 m with a period of 4 s. What is its speed?",
+          "choices": [
+            "1.57 m/s",
+            "0.5 m/s",
+            "50.3 m/s",
+            "3.14 m/s"
+          ],
+          "answer": 3,
+          "explanation": "One circle is 2πr = 12.6 m. v = 2πr/T = 12.6/4 = 3.14 m/s. Forgetting 2π gives 0.5."
+        },
+        {
+          "q": "A 2 kg ball moves at 5 m/s in a horizontal circle of radius 2.5 m. What is the centripetal force?",
+          "choices": [
+            "20 N",
+            "4 N",
+            "50 N",
+            "125 N"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: Fc = mv²/r = 2 × 5² / 2.5 = 20 N. Forgetting to square v gives 4 N."
+        },
+        {
+          "q": "If the speed of an object in circular motion doubles (same radius), the centripetal force",
+          "choices": [
+            "doubles",
+            "is cut in half",
+            "stays the same",
+            "becomes four times larger"
+          ],
+          "answer": 3,
+          "explanation": "Fc = mv²/r, so Fc is proportional to v². Doubling v multiplies Fc by 2² = 4."
+        },
+        {
+          "q": "A ball on a string moves in a vertical circle of radius 2.5 m. What is the minimum speed at the top for the string to stay taut?",
+          "choices": [
+            "24.5 m/s",
+            "4.95 m/s",
+            "1.98 m/s",
+            "7 m/s"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: at the minimum speed the tension is zero and gravity alone gives the centripetal force: mg = mv²/r → v = √(gr) = √(24.5) = 4.95 m/s. Forgetting the square root gives 24.5."
+        },
+        {
+          "q": "A 2 kg ball swings through the BOTTOM of a vertical circle at 4 m/s (r = 2 m). What is the string tension?",
+          "choices": [
+            "35.6 N",
+            "3.6 N",
+            "16 N",
+            "19.6 N"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: inward is up at the bottom: ΣFrad = T − mg = mv²/r → T = mg + mv²/r = 19.6 + 16 = 35.6 N. Subtracting is a sign error."
+        },
+        {
+          "q": "A car rounds a flat curve. Which force supplies the centripetal force?",
+          "choices": [
+            "The normal force",
+            "Static friction between the tires and the road",
+            "Gravity",
+            "The engine force"
+          ],
+          "answer": 1,
+          "explanation": "On a flat curve, the normal force and weight are vertical and balance. The tires’ static friction points toward the center and provides the centripetal force."
+        },
+        {
+          "q": "What is the maximum speed a car can take on a flat curve of radius 25 m with μs = 0.4?",
+          "choices": [
+            "98 m/s",
+            "0.396 m/s",
+            "15.7 m/s",
+            "9.9 m/s"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: friction provides Fc: μmg = mv²/r → v = √(μgr) = √(0.4 × 9.8 × 25) = √98 = 9.9 m/s."
+        },
+        {
+          "q": "The Earth spinning once a day is an example of",
+          "choices": [
+            "revolution (external axis)",
+            "uniform linear motion",
+            "centrifugal motion",
+            "rotation (internal axis)"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: rotation = turning around an internal axis (Earth spinning, 24 h). Revolution = an external axis (Earth around the Sun, 365.25 days)."
+        },
+        {
+          "q": "How many radians are in 6 revolutions?",
+          "choices": [
+            "18.8 rad",
+            "37.7 rad",
+            "2160 rad",
+            "12 rad"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: 1 rev = 2π rad, so 6 rev = 12π = 37.7 rad."
+        },
+        {
+          "q": "In circular motion problems, which direction is always taken as positive in the radial direction?",
+          "choices": [
+            "Outward, away from the center",
+            "In the direction of velocity",
+            "Inward, toward the center",
+            "Downward"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: the positive radial direction is always inward (toward the center)."
+        }
+      ]
+    },
+    {
+      "id": "gravitation",
+      "name": "Gravitation & Kepler",
+      "priority": true,
+      "questions": [
+        {
+          "q": "Newton’s Law of Universal Gravitation is",
+          "choices": [
+            "F = G m1 m2 / d",
+            "F = G (m1 + m2) / d²",
+            "F = m1 m2 d² / G",
+            "F = G m1 m2 / d²"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: the gravitational force is proportional to both masses and inversely proportional to the square of the distance between their centers."
+        },
+        {
+          "q": "The distance between two masses is doubled. The gravitational force between them becomes",
+          "choices": [
+            "one-half as large",
+            "twice as large",
+            "one-fourth as large",
+            "four times as large"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: F ∝ 1/d². Doubling d gives 1/2² = 1/4."
+        },
+        {
+          "q": "The mass of ONE of two objects is tripled and the distance is unchanged. The gravitational force becomes",
+          "choices": [
+            "9 times larger",
+            "3 times larger",
+            "1/3 as large",
+            "unchanged"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: F is directly proportional to each mass: tripling one mass triples F."
+        },
+        {
+          "q": "Both masses are doubled and the distance is doubled. The gravitational force becomes",
+          "choices": [
+            "twice as large",
+            "unchanged",
+            "four times as large",
+            "half as large"
+          ],
+          "answer": 1,
+          "explanation": "Masses: ×2 × 2 = ×4. Distance doubled: ÷2² = ÷4. Net factor 4/4 = 1."
+        },
+        {
+          "q": "What is the value of the universal gravitational constant G, and how does it differ from g?",
+          "choices": [
+            "G = 9.8 m/s² everywhere; g = 6.67 × 10⁻¹¹",
+            "G = 6.67 × 10⁻¹¹ N·m²/kg² is a universal constant; g depends on the planet",
+            "G = 9.8 N/kg on Earth only; g is universal",
+            "G and g are the same quantity with different symbols"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: G = 6.67 × 10⁻¹¹ N·m²/kg², the same everywhere. g (about 9.8 m/s² on Earth) changes with the planet."
+        },
+        {
+          "q": "Which equation gives the gravitational field strength g at the surface of a planet of mass M and radius r?",
+          "choices": [
+            "g = GM/r²",
+            "g = GM/r",
+            "g = GMm/r²",
+            "g = G/(Mr²)"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: set mg = GMm/r²; the small mass m cancels, leaving g = GM/r²."
+        },
+        {
+          "q": "A planet has the same mass as Earth but twice Earth’s radius. What is g at its surface?",
+          "choices": [
+            "4.9 m/s²",
+            "19.6 m/s²",
+            "39.2 m/s²",
+            "2.45 m/s²"
+          ],
+          "answer": 3,
+          "explanation": "g ∝ 1/r². Doubling r gives g/4 = 9.8/4 = 2.45 m/s². Forgetting to square gives 4.9."
+        },
+        {
+          "q": "A planet has 2 times Earth’s mass and 2 times Earth’s radius. What is g at its surface?",
+          "choices": [
+            "4.9 m/s²",
+            "2.45 m/s²",
+            "9.8 m/s²",
+            "19.6 m/s²"
+          ],
+          "answer": 0,
+          "explanation": "g = GM/r² → factor = 2/2² = 1/2, so g = 9.8/2 = 4.9 m/s²."
+        },
+        {
+          "q": "An astronaut weighs 800 N on Earth’s surface. She is now at an altitude equal to one Earth radius above the surface. What is her weight?",
+          "choices": [
+            "200 N",
+            "400 N",
+            "88.9 N",
+            "0 N"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: use the distance from Earth’s CENTER, not the surface: d = r + r = 2r. F ∝ 1/d², so the weight is 800/2² = 200 N."
+        },
+        {
+          "q": "Two 1000 kg objects are 10 m apart (center to center). What is the gravitational force between them?",
+          "choices": [
+            "6.67 × 10⁻⁶ N",
+            "1.33 × 10⁻⁹ N",
+            "6.67 × 10⁻⁷ N",
+            "6.67 × 10⁻³ N"
+          ],
+          "answer": 2,
+          "explanation": "F = G m1 m2/d² = (6.67 × 10⁻¹¹)(1000)(1000)/(10)² = 6.67 × 10⁻⁷ N. Using d instead of d² gives 6.67 × 10⁻⁶ N."
+        },
+        {
+          "q": "Which statement is Kepler’s First Law?",
+          "choices": [
+            "Planets orbit the Sun in perfect circles",
+            "A planet sweeps out equal areas in equal times",
+            "T² is proportional to R³",
+            "Planets orbit the Sun in ellipses with the Sun at one focus"
+          ],
+          "answer": 3,
+          "explanation": "Standard AP Physics 1 fact (not in your slides): Kepler’s 1st law (law of ellipses): each planet’s orbit is an ellipse with the Sun at one focus."
+        },
+        {
+          "q": "Kepler’s Second Law says a planet moves fastest when it is",
+          "choices": [
+            "farthest from the Sun",
+            "at the end of the minor axis only",
+            "closest to the Sun",
+            "at the same speed everywhere"
+          ],
+          "answer": 2,
+          "explanation": "Standard AP Physics 1 fact (not in your slides): Kepler’s 2nd law (equal areas in equal times): a line from the Sun to a planet sweeps equal areas in equal times, so the planet speeds up near the Sun."
+        },
+        {
+          "q": "Using Kepler’s Third Law in AU and years, a planet orbits the Sun at 4 AU. What is its orbital period?",
+          "choices": [
+            "8 years",
+            "16 years",
+            "64 years",
+            "2 years"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: with AU and years, R³ = T². T = √(4³) = √64 = 8 years. Using R² gives 16 and using R³ without the root gives 64."
+        },
+        {
+          "q": "Kepler’s Third Law (T² = R³) works in AU and years. In the Newton version with G and M, what units must be used?",
+          "choices": [
+            "AU and years",
+            "Kilometers and hours",
+            "Any units",
+            "Meters and seconds"
+          ],
+          "answer": 3,
+          "explanation": "From your review guide: original form: any units work if consistent; R³ = T² only when AU and years. The Newton version needs meters and seconds."
+        },
+        {
+          "q": "A satellite orbits a planet at a constant speed. Which force provides the centripetal force?",
+          "choices": [
+            "A centrifugal force from the satellite’s motion",
+            "The gravitational force of the planet",
+            "The satellite’s engine",
+            "The normal force from space"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: for an orbiting body, the gravitational force IS the centripetal force: GMm/r² = mv²/r."
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "name": "Energy, Work & Power",
+      "priority": true,
+      "questions": [
+        {
+          "q": "What is the kinetic energy of a 2 kg cart moving at 3 m/s?",
+          "choices": [
+            "18 J",
+            "9 J",
+            "3 J",
+            "6 J"
+          ],
+          "answer": 1,
+          "explanation": "KE = ½mv² = ½(2)(3)² = 9 J. Forgetting the ½ gives 18; forgetting to square v gives 3."
+        },
+        {
+          "q": "What is the gravitational potential energy of a 3 kg object 5 m above the ground?",
+          "choices": [
+            "147 J",
+            "15 J",
+            "29.4 J",
+            "73.5 J"
+          ],
+          "answer": 0,
+          "explanation": "PE = mgh = 3 × 9.8 × 5 = 147 J."
+        },
+        {
+          "q": "A 20 N force pushes a box 5 m in the same direction as the push. How much work is done?",
+          "choices": [
+            "4 J",
+            "25 J",
+            "100 J",
+            "980 J"
+          ],
+          "answer": 2,
+          "explanation": "W = Fd = 20 × 5 = 100 J."
+        },
+        {
+          "q": "A rope pulls a sled 4 m along level ground with a 50 N force at 60° above the horizontal. How much work does the rope do?",
+          "choices": [
+            "173 J",
+            "200 J",
+            "346 J",
+            "100 J"
+          ],
+          "answer": 3,
+          "explanation": "Only the force component parallel to the motion counts: W = F d cosθ = 50 × 4 × cos60° = 100 J. Using sin instead of cos (or no angle) are the wrong choices."
+        },
+        {
+          "q": "A student carries a heavy backpack at constant speed across a level hallway. How much work does the force of gravity do on the pack?",
+          "choices": [
+            "A positive amount",
+            "0 J",
+            "A negative amount",
+            "mg × the distance"
+          ],
+          "answer": 1,
+          "explanation": "Gravity is perpendicular to the horizontal motion, and work needs force and distance PARALLEL, so W = 0."
+        },
+        {
+          "q": "Power is",
+          "choices": [
+            "the total work done",
+            "the rate at which work is done (or energy is transferred)",
+            "the force times time",
+            "the energy stored at height"
+          ],
+          "answer": 1,
+          "explanation": "From your review guide: P = W/t, with units watts (W = J/s)."
+        },
+        {
+          "q": "A motor does 600 J of work in 3 s. What is its power?",
+          "choices": [
+            "1800 W",
+            "0.005 W",
+            "100 W",
+            "200 W"
+          ],
+          "answer": 3,
+          "explanation": "P = W/t = 600/3 = 200 W. Multiplying by t is the common mistake."
+        },
+        {
+          "q": "A constant 500 N force pushes a cart at a constant 4 m/s. What power is delivered?",
+          "choices": [
+            "2000 W",
+            "125 W",
+            "19600 W",
+            "8000 W"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: constant force and constant speed: P = Fv = 500 × 4 = 2000 W."
+        },
+        {
+          "q": "A weightlifter raises a 172 kg barbell 2.15 m. How much energy (work) does that take, to the nearest 10 J?",
+          "choices": [
+            "3620 J",
+            "370 J",
+            "1686 J",
+            "1810 J"
+          ],
+          "answer": 0,
+          "explanation": "From your review guide: W = PE = mgh = 172 × 9.8 × 2.15 = 3624 J ≈ 3620 J."
+        },
+        {
+          "q": "For that barbell lift (about 3620 J), lifter A takes 0.18 s and lifter B takes 0.82 s. Which statement is correct?",
+          "choices": [
+            "A does more work; both have the same power",
+            "Same work; B’s power ≈ 20100 W and A’s ≈ 4420 W",
+            "Same work; A’s power ≈ 20100 W and B’s ≈ 4420 W",
+            "Same work and same power"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: the work is the same for both. P = W/t: A = 3624/0.18 ≈ 20130 W; B = 3624/0.82 ≈ 4420 W. Less time means more power."
+        },
+        {
+          "q": "The speed of an object doubles. Its kinetic energy",
+          "choices": [
+            "doubles",
+            "stays the same",
+            "becomes four times larger",
+            "becomes half as large"
+          ],
+          "answer": 2,
+          "explanation": "KE = ½mv² ∝ v². Doubling v multiplies KE by 4."
+        },
+        {
+          "q": "A ball is dropped from 19.6 m (ignore air). What is its speed just before it hits the ground?",
+          "choices": [
+            "192 m/s",
+            "13.9 m/s",
+            "19.6 m/s",
+            "384.2 m/s"
+          ],
+          "answer": 2,
+          "explanation": "Energy conservation: mgh = ½mv² → v = √(2gh) = √(2 × 9.8 × 19.6) = √384.16 = 19.6 m/s. Forgetting the 2, or the square root, gives the wrong choices."
+        },
+        {
+          "q": "A 2 kg block sliding at 6 m/s is stopped by a constant 6 N friction force. How far does it slide?",
+          "choices": [
+            "3 m",
+            "12 m",
+            "6 m",
+            "2 m"
+          ],
+          "answer": 2,
+          "explanation": "Friction removes all the KE: KE = ½mv² = ½(2)(6)² = 36 J. Wf = Ff d → d = 36/6 = 6 m."
+        },
+        {
+          "q": "A 4 kg cart starts from rest and is pushed by a net force of 10 N over 5 m. What is its final speed?",
+          "choices": [
+            "12.5 m/s",
+            "3.54 m/s",
+            "5 m/s",
+            "50 m/s"
+          ],
+          "answer": 2,
+          "explanation": "W = Fd = 50 J = ΔKE = ½mv² → v = √(2W/m) = √(2×50/4) = 5 m/s."
+        },
+        {
+          "q": "A roller coaster car has more total energy at the top of a hill than at the bottom of the next valley because friction removes energy. In the energy method, how is that handled?",
+          "choices": [
+            "Ignore the friction",
+            "Subtract the car’s mass from both sides",
+            "Add a work-by-friction term to balance the equation",
+            "Change g"
+          ],
+          "answer": 2,
+          "explanation": "From your review guide: state the energy equivalence, check if it is true; if not, write an inequality and add a work term to rebalance (friction removes energy; an external push adds it)."
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "deck": "Basics",
+      "term": "Mass",
+      "definition": "Symbol: m. Units: kilograms (kg). Equation: none (a given property). Scalar.",
+      "example": "A cart with m = 2 kg."
+    },
+    {
+      "deck": "Basics",
+      "term": "Distance",
+      "definition": "Symbol: d (or Δx path length). Units: meters (m). Equation: total path length. Scalar.",
+      "example": "Walking 40 m east then 30 m north: d = 70 m."
+    },
+    {
+      "deck": "Basics",
+      "term": "Displacement",
+      "definition": "Symbol: Δx (or d⃗). Units: meters (m). Equation: Δx = xf − xo. Vector.",
+      "example": "The same walk: displacement is 50 m northeast-ish (straight line)."
+    },
+    {
+      "deck": "Basics",
+      "term": "Time",
+      "definition": "Symbol: t. Units: seconds (s). Equation: none (measured). Scalar.",
+      "example": "A fall that lasts 2.0 s."
+    },
+    {
+      "deck": "Basics",
+      "term": "Average velocity",
+      "definition": "Symbol: v̄ (vavg). Units: meters per second (m/s). Equation: vavg = Δx / Δt. Vector.",
+      "example": "A full lap: Δx = 0, so vavg = 0."
+    },
+    {
+      "deck": "Basics",
+      "term": "Average speed",
+      "definition": "Symbol: speed. Units: meters per second (m/s). Equation: speed = total distance / total time. Scalar.",
+      "example": "400 m lap in 50 s: speed = 8 m/s."
+    },
+    {
+      "deck": "Basics",
+      "term": "Acceleration",
+      "definition": "Symbol: a. Units: meters per second squared (m/s²). Equation: a = Δv / Δt. Vector.",
+      "example": "A car from 0 to 12 m/s in 4 s: a = 3 m/s²."
+    },
+    {
+      "deck": "Forces",
+      "term": "Net force",
+      "definition": "Symbol: ΣF (Fnet). Units: newtons (N). Equation: ΣF = ma. Vector.",
+      "example": "12 N net on 3 kg gives a = 4 m/s²."
+    },
+    {
+      "deck": "Forces",
+      "term": "Weight (gravitational force)",
+      "definition": "Symbol: Fg (or W). Units: newtons (N). Equation: Fg = mg, with g = 9.8 m/s². Vector (straight down).",
+      "example": "A 5 kg bag weighs 49 N."
+    },
+    {
+      "deck": "Forces",
+      "term": "Normal force",
+      "definition": "Symbol: FN. Units: newtons (N). Equation: from ΣFy = 0 (on a level floor with no vertical forces FN = mg). Vector (perpendicular to the surface).",
+      "example": "Pulling up on a box lowers FN."
+    },
+    {
+      "deck": "Forces",
+      "term": "Tension",
+      "definition": "Symbol: FT (or T). Units: newtons (N). Equation: no single equation, found from ΣF. Vector (along the rope).",
+      "example": "A rope pulling a cart. “Every mass is a blind man.”"
+    },
+    {
+      "deck": "Forces",
+      "term": "Applied force",
+      "definition": "Symbol: Fapp. Units: newtons (N). Equation: no equation, given. Vector.",
+      "example": "Your push on a crate."
+    },
+    {
+      "deck": "Forces",
+      "term": "Friction force",
+      "definition": "Symbol: Ff. Units: newtons (N). Equation: kinetic: Ff = μk FN. static: Ff ≤ μs FN. Vector (opposes motion or impending motion).",
+      "example": "20 kg crate, μk = 0.25: Ff = 49 N."
+    },
+    {
+      "deck": "Forces",
+      "term": "Gravitational force (universal)",
+      "definition": "Symbol: Fg. Units: newtons (N). Equation: Fg = G m1 m2 / d². Vector (attractive).",
+      "example": "Earth pulling on the Moon."
+    },
+    {
+      "deck": "Circular Motion",
+      "term": "Centripetal force",
+      "definition": "Symbol: Fc (the net radial force). Units: newtons (N). Equation: Fc = ΣFrad = mv²/r. Vector (toward the center).",
+      "example": "Tension on a string whirling a ball."
+    },
+    {
+      "deck": "Circular Motion",
+      "term": "Centripetal acceleration",
+      "definition": "Symbol: ac. Units: meters per second squared (m/s²). Equation: ac = v²/r. Vector (toward the center).",
+      "example": "6 m/s on a 3 m radius: ac = 12 m/s²."
+    },
+    {
+      "deck": "Energy",
+      "term": "Potential energy (gravitational)",
+      "definition": "Symbol: PE (or Ug). Units: joules (J). Equation: PE = mgh. Scalar.",
+      "example": "3 kg at 5 m: 147 J."
+    },
+    {
+      "deck": "Energy",
+      "term": "Kinetic energy",
+      "definition": "Symbol: KE (or K). Units: joules (J). Equation: KE = ½mv². Scalar.",
+      "example": "2 kg at 3 m/s: 9 J."
+    },
+    {
+      "deck": "Energy",
+      "term": "Work",
+      "definition": "Symbol: W. Units: joules (J = N·m). Equation: W = Fd cosθ (force parallel to d). Scalar.",
+      "example": "20 N over 5 m in line with the push: 100 J."
+    },
+    {
+      "deck": "Energy",
+      "term": "Power",
+      "definition": "Symbol: P. Units: watts (W = J/s). Equation: P = W/t, and P = Fv for constant force and speed. Scalar.",
+      "example": "600 J in 3 s: 200 W."
+    },
+    {
+      "deck": "Circular Motion",
+      "term": "Period",
+      "definition": "Symbol T (seconds). Time for one cycle or revolution. T = 1/f.",
+      "example": "f = 4 Hz gives T = 0.25 s."
+    },
+    {
+      "deck": "Circular Motion",
+      "term": "Frequency",
+      "definition": "Symbol f (hertz, Hz = s⁻¹). Cycles per second. f = 1/T.",
+      "example": "A wheel with T = 0.5 s has f = 2 Hz."
+    },
+    {
+      "deck": "Vectors",
+      "term": "Vector",
+      "definition": "A quantity with magnitude (number and units) AND direction, drawn as an arrow with a tip and a tail.",
+      "example": "Velocity, displacement, acceleration, force."
+    },
+    {
+      "deck": "Vectors",
+      "term": "Scalar",
+      "definition": "A quantity with magnitude only (number and units).",
+      "example": "Mass, distance, speed, time, KE, PE, work, power."
+    },
+    {
+      "deck": "Vectors",
+      "term": "Components of a vector",
+      "definition": "x = hyp·cosθ and y = hyp·sinθ when θ is measured from the x-axis (adjacent = cos, opposite = sin).",
+      "example": "20 m/s at 30°: x = 17.3, y = 10 m/s."
+    },
+    {
+      "deck": "Vectors",
+      "term": "Combining vectors",
+      "definition": "Tip-to-tail: the resultant runs from the first tail to the last tip. Right angles: Pythagorean theorem for magnitude and tangent for direction.",
+      "example": "4 m/s E and 8 m/s N: √80 = 8.94 m/s at 63.4° N of E."
+    },
+    {
+      "deck": "Kinematics",
+      "term": "The four big equations",
+      "definition": "vf = vo + at;  Δx = vo t + ½at²;  vf² = vo² + 2aΔx;  Δx = ½(vo + vf)t. Pick the one that includes your unknown and leaves out the missing variable.",
+      "example": "Missing time: use vf² = vo² + 2aΔx."
+    },
+    {
+      "deck": "Kinematics",
+      "term": "Free fall",
+      "definition": "Constant acceleration with only gravity acting: a = −9.8 m/s² (varies by planet). “Dropped” means vo = 0; “thrown” means vo ≠ 0.",
+      "example": "Dropped 2 s: d = ½gt² = 19.6 m."
+    },
+    {
+      "deck": "Kinematics",
+      "term": "Projectile motion",
+      "definition": "ax = 0 and ay = −9.8 m/s². The x and y motions are independent and share only time. At the peak vy = 0.",
+      "example": "A ball launched at 20 m/s, 30°: vx = 17.3 m/s, vy = 10 m/s."
+    },
+    {
+      "deck": "Graphs",
+      "term": "Slope of a v-t graph",
+      "definition": "Acceleration (Δv/Δt, units m/s²).",
+      "example": "From 18 m/s to 0 over 5 s: −3.6 m/s²."
+    },
+    {
+      "deck": "Graphs",
+      "term": "Area under a v-t graph",
+      "definition": "Displacement (area above the axis minus area below). Distance adds all the areas.",
+      "example": "Triangle 0 to 10 m/s in 4 s: 20 m."
+    },
+    {
+      "deck": "Newton's Laws",
+      "term": "Newton’s First Law (inertia)",
+      "definition": "An object at rest stays at rest, and an object in motion stays in motion at constant velocity, unless acted on by a net external force.",
+      "example": "Passengers lurch forward when a bus brakes."
+    },
+    {
+      "deck": "Newton's Laws",
+      "term": "Newton’s Second Law",
+      "definition": "The acceleration of an object is directly proportional to the net force and inversely proportional to its mass: ΣF = ma.",
+      "example": "12 N on 3 kg gives 4 m/s²."
+    },
+    {
+      "deck": "Newton's Laws",
+      "term": "Newton’s Third Law",
+      "definition": "For every force that object A exerts on B, B exerts an equal-magnitude, opposite-direction force on A. The pair acts on different objects.",
+      "example": "You push a wall and the wall pushes you."
+    },
+    {
+      "deck": "Newton's Laws",
+      "term": "Balanced vs. unbalanced forces",
+      "definition": "Balanced (ΣF = 0): at rest or constant velocity. Unbalanced: acceleration. An FBD tells you the direction of acceleration, not of motion.",
+      "example": "Constant velocity, so push = friction."
+    },
+    {
+      "deck": "Newton's Laws",
+      "term": "Incline acceleration",
+      "definition": "Frictionless: a = g sinθ. With friction: a = g(sinθ − μ cosθ). Mass cancels. x along the incline and y perpendicular.",
+      "example": "30° with μ = 0.2: a = 3.2 m/s²."
+    },
+    {
+      "deck": "Circular Motion",
+      "term": "Centripetal vs. centrifugal",
+      "definition": "Centripetal = the real net inward force. Centrifugal is not a force, only the feeling of inertia (Newton’s 1st law).",
+      "example": "Passengers in a turning car feel pushed outward."
+    },
+    {
+      "deck": "Circular Motion",
+      "term": "Top of a vertical circle",
+      "definition": "Minimum speed when tension = 0: v = √(gr). At the top N + mg = mv²/r. At the bottom T − mg = mv²/r.",
+      "example": "r = 2.5 m: vmin = 4.95 m/s."
+    },
+    {
+      "deck": "Gravitation",
+      "term": "Universal Gravitation",
+      "definition": "F = G m1 m2 / d². G = 6.67 × 10⁻¹¹ N·m²/kg². F ∝ m1 m2 and F ∝ 1/d² (d is center to center).",
+      "example": "Double d: F becomes 1/4."
+    },
+    {
+      "deck": "Gravitation",
+      "term": "Gravitational field of a planet",
+      "definition": "g = GM/r². Do not confuse G (constant) with g (depends on the planet). For an orbit, Fgravity = Fcentripetal.",
+      "example": "Same M, double r: g is 1/4."
+    },
+    {
+      "deck": "Gravitation",
+      "term": "Kepler’s First Law",
+      "definition": "Planets orbit the Sun in ellipses with the Sun at one focus.",
+      "example": "Earth’s slightly elliptical orbit."
+    },
+    {
+      "deck": "Gravitation",
+      "term": "Kepler’s Second Law",
+      "definition": "A line from the Sun to a planet sweeps out equal areas in equal times, so planets move faster when closer to the Sun.",
+      "example": "Fastest at perihelion."
+    },
+    {
+      "deck": "Gravitation",
+      "term": "Kepler’s Third Law",
+      "definition": "T² ∝ R³. In AU and years R³ = T². The Newton version (with G and M) needs meters and seconds.",
+      "example": "4 AU: T = 8 years."
+    },
+    {
+      "deck": "Energy",
+      "term": "Energy problem steps",
+      "definition": "1) Write the energy equivalence. 2) Check if true. 3) If not, write an inequality. 4) Add the work term to rebalance. 5) Insert KE, PE, W equations. 6) Solve.",
+      "example": "Friction removes energy, so add a work-by-friction term."
+    },
+    {
+      "deck": "Energy",
+      "term": "Work-energy idea",
+      "definition": "Net work changes kinetic energy: W = ΔKE. A force perpendicular to the motion does zero work.",
+      "example": "Friction removing 36 J stops a 36 J block."
+    }
+  ],
+  "passages": [],
+  "tips": [
+    "Cue words: “dropped” → vo = 0, “thrown” → vo ≠ 0, “comes to rest” → vf = 0, “starts at rest” → vo = 0, “coasting/rolling” → no applied force, “frictionless” → ignore friction.",
+    "SOH-CAH-TOA, then: if the angle is measured from the x-axis, x = v·cosθ and y = v·sinθ. On an incline, the weight component ALONG the slope is mg·sinθ and the one perpendicular is mg·cosθ.",
+    "v-t graph: Slope = acceleration (m/s ÷ s). Area = displacement (m/s × s). Away from the axis = speeding up, toward the axis = slowing down. Crossing the axis = turning around.",
+    "Same sign for velocity and acceleration = speeding up. Opposite signs = slowing down.",
+    "Projectiles: x and y are independent. ax = 0, ay = −9.8, and at the top vy = 0 (but acceleration is still 9.8 down). 45° is max range, and complementary angles (30° and 60°) have the same range.",
+    "Force problems: picture, FBD, check directions, ΣFy → normal force, normal → friction, friction → ΣFx, solve symbolically, then plug in numbers. Direction of motion is positive. Never draw the weight components on an FBD.",
+    "Centripetal force is NOT a new force. It is the NET force toward the center (inward is positive). Never draw it on an FBD, and never say “centrifugal force.”",
+    "Square or square-root check: v² in ac = v²/r and KE = ½mv², d² in gravitation, d = ½at² (t²). Forgetting to square is the most common mistake; so is dropping the ½.",
+    "Kepler: 1 = Ellipses, 2 = Equal areas, 3 = T² ∝ R³ (R³ = T² only with AU and years). Gravitation uses the distance from the CENTER (radius + altitude).",
+    "Energy and power: W = F·d only for parallel force and distance (use cosθ). P = W/t, and P = Fv at constant speed. Friction removes energy, so add a work term to rebalance."
+  ]
+}

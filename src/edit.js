@@ -863,6 +863,15 @@ export function renderEdit(classId) {
         <label class="field">Class name
           <input data-bind="name" value="${esc(entry.name || "")}" />
         </label>
+        <div class="split-fields">
+          <label class="field">Tab label
+            <input data-bind="short" value="${esc(entry.short || "")}" />
+          </label>
+          <label class="field">Accent
+            <input data-bind="accent" type="color" value="${esc(/^#[0-9a-fA-F]{6}$/.test(entry.accent || "") ? entry.accent : "#0f6f6a")}" />
+          </label>
+        </div>
+        <p class="hint">The tab uses the short label. The accent colors that class’s buttons and active tab.</p>
         <label class="field">About
           <textarea data-bind="about" rows="3">${esc(data.about || "")}</textarea>
         </label>

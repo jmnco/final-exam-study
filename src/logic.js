@@ -245,12 +245,36 @@ function assignQuestionField(question, field, extra, raw) {
   }
 }
 
+export function isAccent(value) {
+  return typeof value === "string" && /^#[0-9a-fA-F]{6}$/.test(value);
+}
+
+export function classIndexRow(entry) {
+  const row = {
+    id: entry.id,
+    file: entry.file,
+    name: entry.name,
+  };
+  if (typeof entry.short === "string" && entry.short.trim()) row.short = entry.short.trim();
+  if (isAccent(entry.accent)) row.accent = entry.accent.toLowerCase();
+  return row;
+}
+
 export function applyClassBind(data, entry, bind, raw) {
   const parts = String(bind || "").split(".");
   if (parts[0] === "name") {
     const name = String(raw);
     data.class = name;
     if (entry) entry.name = name;
+    return true;
+  }
+  if (parts[0] === "short") {
+    if (entry) entry.short = String(raw);
+    return true;
+  }
+  if (parts[0] === "accent") {
+    const color = String(raw).trim();
+    if (entry && isAccent(color)) entry.accent = color.toLowerCase();
     return true;
   }
   if (parts[0] === "about") {

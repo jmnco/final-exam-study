@@ -7,7 +7,7 @@ import "./styles.css";
 import { afterQuizRender, handleAction as quizAction, isActivePlay, onField as quizField, onKey as quizKey, practiceTopic, renderPassageStart, renderPlayer, renderQuiz, playingPassage } from "./quiz.js";
 import { handleAction as cardAction, onKey as cardKey, renderCards } from "./cards.js";
 import { consumeToastHold, dismissToast, editor, handleAction as editAction, importFile, onUi, renderEdit, takeFocus } from "./edit.js";
-import { esc, isPlaceholder, sectionFlags } from "./logic.js";
+import { esc, isAccent, isPlaceholder, sectionFlags } from "./logic.js";
 import { renderOverview, renderPassages, renderTips } from "./pages.js";
 import { setRenderer, requestRender } from "./bus.js";
 import { store } from "./store.js";
@@ -79,6 +79,43 @@ function icon(theme) {
   return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14.5A6.5 6.5 0 0 1 9 5.1 7 7 0 1 0 15.5 14.5z"></path></svg>';
 }
 
+function hexToRgb(hex) {
+  const h = hex.slice(1);
+  return [0, 2, 4].map((index) => Number.parseInt(h.slice(index, index + 2), 16));
+}
+
+function mixHex(base, other, weight) {
+  const a = hexToRgb(base);
+  const b = hexToRgb(other);
+  const mixed = a.map((channel, index) => Math.round(channel * weight + b[index] * (1 - weight)));
+  return `#${mixed.map((channel) => channel.toString(16).padStart(2, "0")).join("")}`;
+}
+
+function applyClassAccent(entry) {
+  const root = document.documentElement;
+  const accent = isAccent(entry?.accent) ? entry.accent.toLowerCase() : "";
+  if (!accent) {
+    root.style.removeProperty("--accent");
+    root.style.removeProperty("--accent-ink");
+    root.style.removeProperty("--accent-soft");
+    return;
+  }
+  const dark = root.dataset.theme === "dark";
+  if (dark) {
+    root.style.setProperty("--accent", mixHex(accent, "#ffffff", 0.55));
+    root.style.setProperty("--accent-ink", "#14110e");
+    root.style.setProperty("--accent-soft", mixHex(accent, "#1c1f19", 0.4));
+  } else {
+    root.style.setProperty("--accent", accent);
+    root.style.setProperty("--accent-ink", "#fffdf8");
+    root.style.setProperty("--accent-soft", mixHex(accent, "#fffdf8", 0.16));
+  }
+}
+
+function tabLabel(entry) {
+  return String(entry.short || "").trim() || entry.name;
+}
+
 function topbar(route) {
   const theme = document.documentElement.dataset.theme === "dark" ? "dark" : "light";
   const entries = store.working.index.classes;
@@ -103,7 +140,9 @@ function topbar(route) {
               .map((entry) => {
                 const href = route.name === "edit" ? `#/edit/${encodeURIComponent(entry.id)}` : `#/class/${encodeURIComponent(entry.id)}`;
                 const current = entry.id === route.classId;
-                return `<a class="class-tab" href="${href}" title="${esc(entry.name)}" ${current ? 'aria-current="page"' : ""}>${esc(entry.name)}</a>`;
+                const accent = isAccent(entry.accent) ? entry.accent.toLowerCase() : "";
+                const dot = accent ? `<span class="tab-dot" ${current ? "" : `style="background:${accent}"`}></span>` : "";
+                return `<a class="class-tab" href="${href}" title="${esc(entry.name)}" ${current ? 'aria-current="page"' : ""}>${dot}${esc(tabLabel(entry))}</a>`;
               })
               .join("")}</nav></div>`
           : ""
@@ -218,6 +257,7 @@ function render(options = {}) {
   if (seenHash && seenHash !== canonical && !hold) editor.toast = null;
   seenHash = canonical;
   routeNow = route;
+  applyClassAccent(route.classId ? store.classEntry(route.classId) : null);
   document.title = titleFor(route);
   const data = route.classId ? store.classData(route.classId) : null;
   const playing = isActivePlay(route);
