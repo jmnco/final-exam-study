@@ -1,12 +1,13 @@
 import { announce } from "./announce.js";
+import { deferWrite } from "./defer.js";
 import { requestRender } from "./bus.js";
 import { store } from "./store.js";
 import {
   answerIndex,
   buildPool,
   choiceText,
-  clampSeconds,
   esc,
+  quizTimerSetting,
   formatPoints,
   isValidQuestion,
   makeItems,
@@ -25,17 +26,22 @@ const TIMER_KEY = "final-exam-study:timer";
 let session = null;
 let lastFocusKey = "";
 
+let timerMemory = null;
+
 function readTimer() {
+  if (timerMemory != null) return timerMemory;
   try {
-    const saved = Number(localStorage.getItem(TIMER_KEY));
-    return clampSeconds(Number.isFinite(saved) && saved ? saved : 20);
+    const saved = localStorage.getItem(TIMER_KEY);
+    timerMemory = saved == null ? "off" : quizTimerSetting(saved);
   } catch {
-    return 20;
+    timerMemory = "off";
   }
+  return timerMemory;
 }
 
 function writeTimer(seconds) {
-  localStorage.setItem(TIMER_KEY, String(seconds));
+  timerMemory = seconds;
+  deferWrite(TIMER_KEY, () => localStorage.setItem(TIMER_KEY, String(seconds)));
 }
 
 export function getSeconds() {
@@ -56,14 +62,29 @@ function readPrefs(classId, topics) {
 }
 
 function writePrefs(classId, prefs) {
-  localStorage.setItem(PREFS_KEY(classId), JSON.stringify({ topicIds: prefs.topicIds, count: prefs.count }));
+  deferWrite(PREFS_KEY(classId), () =>
+    localStorage.setItem(PREFS_KEY(classId), JSON.stringify({ topicIds: prefs.topicIds, count: prefs.count })),
+  );
 }
 
 const prefsByClass = new Map();
 
 function prefsFor(classId, data) {
   const topics = usableTopics(data);
-  if (!prefsByClass.has(classId)) prefsByClass.set(classId, readPrefs(classId, topics));
+  if (!prefsByClass.has(classId)) {
+    const prefs = readPrefs(classId, topics);
+    let stored = null;
+    try {
+      stored = localStorage.getItem(PREFS_KEY(classId));
+    } catch {
+      stored = null;
+    }
+    if (!stored) {
+      const priority = topics.filter((topic) => topic.priority).map((topic) => topic.id);
+      if (priority.length) prefs.topicIds = priority;
+    }
+    prefsByClass.set(classId, prefs);
+  }
   const prefs = prefsByClass.get(classId);
   const ids = new Set(topics.map((topic) => topic.id));
   prefs.topicIds = prefs.topicIds.filter((id) => ids.has(id));
@@ -109,7 +130,7 @@ function armTimer() {
 }
 
 function onTick() {
-  if (!session || session.phase !== "play" || session.paused) return;
+  if (!session || session.untimed || session.phase !== "play" || session.paused) return;
   const delta = performance.now() - session.startedAt;
   session.remainingMs = Math.max(0, session.resumeFrom - delta);
   paintTimer();
@@ -132,6 +153,8 @@ function beginQuestion() {
   session.timedOut = false;
   session.lastPoints = 0;
   session.announced5 = false;
+  clearInterval(session.timerId);
+  if (session.untimed) return;
   session.remainingMs = session.budgetMs;
   session.resumeFrom = session.budgetMs;
   session.startedAt = performance.now();
@@ -139,7 +162,7 @@ function beginQuestion() {
 }
 
 function pauseTimer() {
-  if (!session || session.phase !== "play" || session.paused) return;
+  if (!session || session.untimed || session.phase !== "play" || session.paused) return;
   const delta = performance.now() - session.startedAt;
   session.remainingMs = Math.max(0, session.resumeFrom - delta);
   session.paused = true;
@@ -147,7 +170,7 @@ function pauseTimer() {
 }
 
 function resumeTimer() {
-  if (!session || session.phase !== "play" || !session.paused) return;
+  if (!session || session.untimed || session.phase !== "play" || !session.paused) return;
   session.paused = false;
   session.resumeFrom = session.remainingMs;
   session.startedAt = performance.now();
@@ -200,7 +223,8 @@ function startItems(items, meta) {
     passage: meta.passage || null,
     title: meta.title,
     seconds: meta.seconds,
-    budgetMs: meta.seconds * 1000,
+    untimed: meta.seconds === "off",
+    budgetMs: meta.seconds === "off" ? 0 : meta.seconds * 1000,
     items,
     index: 0,
     phase: "play",
@@ -236,7 +260,7 @@ export function handleAction(action, el) {
     return true;
   }
   if (action === "set-seconds") {
-    const seconds = clampSeconds(el.dataset.seconds);
+    const seconds = quizTimerSetting(el.dataset.seconds);
     writeTimer(seconds);
     requestRender({ keepScroll: true });
     return true;
@@ -329,7 +353,7 @@ function answer(choice) {
   if (!session || session.phase !== "play" || session.paused) return;
   const item = currentItem();
   const correct = choice === item.dealt.answerAt;
-  const points = correct ? speedPoints(session.remainingMs, session.budgetMs) : 0;
+  const points = !session.untimed && correct ? speedPoints(session.remainingMs, session.budgetMs) : 0;
   lockAnswer(choice, points, false);
 }
 
@@ -361,7 +385,7 @@ function lockAnswer(picked, points, timedOut) {
   requestRender({ keepScroll: true });
   const explanation = item.original.explanation || "";
   if (timedOut) announce(`Time's up. ${explanation}`);
-  else if (correct) announce(`Correct. ${points} points. ${explanation}`);
+  else if (correct) announce(session.untimed ? `Correct. ${explanation}` : `Correct. ${points} points. ${explanation}`);
   else announce(`Not quite. ${explanation}`);
 }
 
@@ -458,32 +482,55 @@ function shape(index) {
   return '<svg class="shape" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="5" width="22" height="22" rx="2"/></svg>';
 }
 
+function topicPicker(classId, topics, prefs) {
+  const priority = topics.filter((topic) => topic.priority);
+  const lead = (priority.length ? priority : topics).slice(0, 4);
+  const more = topics.filter((topic) => !lead.includes(topic));
+  return `${topicGroup(classId, lead, prefs)}${
+    more.length
+      ? `<details class="fold"><summary>More topics</summary>${topicGroup(classId, more, prefs)}</details>`
+      : ""
+  }`;
+}
+
+function topicGroup(classId, topics, prefs) {
+  if (!topics.length) return "";
+  return `<ul class="line-list">${topics
+    .map((topic) => {
+      const on = prefs.topicIds.includes(topic.id);
+      const ready = topic.questions.filter(isValidQuestion).length;
+      return `<li><button type="button" class="line-btn ${on ? "is-on" : ""}" data-action="toggle-topic" data-class="${esc(classId)}" data-topic="${esc(topic.id)}" aria-pressed="${on}"><span>${esc(topic.name)}</span><span class="chip-count">${ready}${topic.priority ? ` · ${store.classData(classId)?.mode === "math" ? "Exam-heavy" : "Study guide"}` : ""}</span></button></li>`;
+    })
+    .join("")}</ul>`;
+}
+
 function studyBadge(classId) {
   const math = store.classData(classId)?.mode === "math";
-  return `<span class="badge">${math ? "Exam-heavy" : "On the study guide"}</span>`;
+  return `<span class="hint">${math ? "Exam-heavy" : "Study guide"}</span>`;
 }
 
 export function renderSecondsPicker() {
   const seconds = readTimer();
-  const presets = [10, 20, 30, 45, 60];
+  const options = [
+    ["off", "Off"],
+    [30, "30s"],
+    [20, "20s"],
+    [10, "10s"],
+  ];
   return `
     <fieldset class="picker">
-      <legend>Seconds per question</legend>
+      <legend>Time per question</legend>
       <div class="preset-row">
-        ${presets
+        ${options
           .map(
-            (value) => `
+            ([value, label]) => `
           <button type="button" class="chip ${seconds === value ? "is-on" : ""}" data-action="set-seconds" data-seconds="${value}" aria-pressed="${seconds === value}">
-            ${value}s
+            ${label}
           </button>`,
           )
           .join("")}
-        <label class="seconds-label">
-          <span class="sr-only">Custom seconds</span>
-          <input data-ui="seconds" type="number" min="5" max="180" inputmode="numeric" value="${seconds}" />
-        </label>
       </div>
-      <p class="hint">Correct answers score 500–1,000 points. Faster answers score more. At zero, the question is missed.</p>
+      <p class="hint">${seconds === "off" ? "Off waits until you answer. The score is how many you get right." : "A timed question ends when the clock runs out. Faster correct answers score more."}</p>
     </fieldset>
   `;
 }
@@ -498,31 +545,10 @@ export function renderSetup(classId, data) {
   return `
     <section class="setup">
       <header class="class-hero">
-        <p class="eyebrow">Quiz</p>
-        <h1>Pick a set and play</h1>
-        <p class="lede">Questions and answer order are shuffled. Topics marked for the final wear a study-guide badge.</p>
+        <h1>Quiz</h1>
+        <p class="lede">Questions and answer order are shuffled.</p>
       </header>
-      <fieldset class="picker">
-        <legend>Topics</legend>
-        <div class="preset-row">
-          <button type="button" class="chip ${prefs.topicIds.length === topics.length ? "is-on" : ""}" data-action="set-topics" data-class="${esc(classId)}" data-mode="all" data-ids="${esc(allIds)}" aria-pressed="${prefs.topicIds.length === topics.length}">All</button>
-          <button type="button" class="chip" data-action="set-topics" data-class="${esc(classId)}" data-mode="none" data-ids="">Clear</button>
-        </div>
-        <div class="topic-picks">
-          ${topics
-            .map((topic) => {
-              const on = prefs.topicIds.includes(topic.id);
-              const ready = topic.questions.filter(isValidQuestion).length;
-              return `
-              <button type="button" class="chip topic-chip ${on ? "is-on" : ""}" data-action="toggle-topic" data-class="${esc(classId)}" data-topic="${esc(topic.id)}" aria-pressed="${on}">
-                <span>${esc(topic.name)}</span>
-                <span class="chip-count">${ready}</span>
-                ${topic.priority ? studyBadge(classId) : ""}
-              </button>`;
-            })
-            .join("")}
-        </div>
-      </fieldset>
+      ${renderSecondsPicker()}
       <fieldset class="picker">
         <legend>How many questions?</legend>
         <div class="preset-row">
@@ -535,7 +561,14 @@ export function renderSetup(classId, data) {
           <button type="button" class="chip ${prefs.count === "all" ? "is-on" : ""}" data-action="set-count" data-class="${esc(classId)}" data-count="all" aria-pressed="${prefs.count === "all"}">All</button>
         </div>
       </fieldset>
-      ${renderSecondsPicker()}
+      <fieldset class="picker">
+        <legend>Topics</legend>
+        <div class="preset-row">
+          <button type="button" class="chip ${prefs.topicIds.length === topics.length ? "is-on" : ""}" data-action="set-topics" data-class="${esc(classId)}" data-mode="all" data-ids="${esc(allIds)}" aria-pressed="${prefs.topicIds.length === topics.length}">All</button>
+          <button type="button" class="chip" data-action="set-topics" data-class="${esc(classId)}" data-mode="none" data-ids="">Clear</button>
+        </div>
+        ${topicPicker(classId, topics, prefs)}
+      </fieldset>
       <p class="pool-note">${pool.length ? `${count} of ${pool.length} questions in this set.` : "Pick at least one topic with questions."}</p>
       <button type="button" class="btn primary" data-action="start-quiz" data-class="${esc(classId)}" ${count ? "" : "disabled"}>Start quiz</button>
     </section>
@@ -552,17 +585,23 @@ function hud(item) {
         <p class="topic-line">${esc(item.original.topicName || "Question")} ${item.original.priority ? studyBadge(session.classId) : ""}</p>
       </div>
       <div class="hud-score">
-        <p class="points">${formatPoints(session.score)} <span>pts</span></p>
-        <p class="streak ${hot ? "pop" : ""}">Streak ${session.streak}</p>
-        ${session.celebrate ? `<p class="cele">${esc(session.celebrate)}</p><span class="burst" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>` : ""}
+        ${
+          session.untimed
+            ? `<p class="points">${session.results.filter((result) => result.correct).length}<span> correct</span></p>`
+            : `<p class="points">${formatPoints(session.score)} <span>pts</span></p><p class="streak ${hot ? "pop" : ""}">Streak ${session.streak}</p>`
+        }
       </div>
-      <div class="timer ${Math.ceil(session.remainingMs / 1000) <= 5 ? "is-low" : ""}" aria-hidden="true">
+      ${
+        session.untimed
+          ? ""
+          : `<div class="timer ${Math.ceil(session.remainingMs / 1000) <= 5 ? "is-low" : ""}" aria-hidden="true">
         <svg class="ring" viewBox="0 0 36 36">
           <circle class="ring-bg" cx="18" cy="18" r="15.5"></circle>
           <circle class="ring-fg js-ring" cx="18" cy="18" r="15.5" stroke-dasharray="97.39" stroke-dashoffset="0"></circle>
         </svg>
         <span class="js-timer">${Math.max(0, Math.ceil(session.remainingMs / 1000))}</span>
-      </div>
+      </div>`
+      }
     </div>
   `;
 }
@@ -632,12 +671,12 @@ function endScreen() {
   return `
     <section class="end">
       <p class="eyebrow">Results</p>
-      <h2 class="end-title js-end-title" tabindex="-1">${headline}</h2>
-      <p class="end-score">${formatPoints(session.score)} <span>points</span></p>
+      <h2 class="end-title js-end-title" tabindex="-1">${session.untimed ? `${correct} of ${total}` : headline}</h2>
+      ${session.untimed ? "" : `<p class="end-score">${formatPoints(session.score)} <span>points</span></p>`}
       <ul class="end-stats">
         <li>${correct}/${total} correct</li>
         <li>${pct}% accuracy</li>
-        <li>Best streak ${session.bestStreak}</li>
+        ${session.untimed ? "" : `<li>Best streak ${session.bestStreak}</li>`}
       </ul>
       <div class="end-actions">
         ${missed.length ? `<button type="button" class="btn primary" data-action="retry-missed">Retry missed</button>` : ""}

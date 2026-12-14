@@ -34,12 +34,12 @@ export function renderFormulas(data) {
           <button type="button" class="btn" onclick="window.print()">Print</button>
         </div>
       </div>
-      <div class="formula-grid">
+      <div class="formula-stack">
         ${groups
           .map(
-            (group) => `
-          <section class="formula-card">
-            <h3>${esc(group.group)}</h3>
+            (group, groupIndex) => `
+          <details class="fold formula-card" ${groupIndex === 0 ? "open" : ""}>
+            <summary>${esc(group.group)}</summary>
             <ul>
               ${(group.items || [])
                 .map((item, index) => {
@@ -54,7 +54,7 @@ export function renderFormulas(data) {
                 })
                 .join("")}
             </ul>
-          </section>`,
+          </details>`,
           )
           .join("")}
       </div>

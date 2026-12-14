@@ -134,6 +134,42 @@ export function speedPoints(remainingMs, limitMs) {
   return Math.round(500 + 500 * (remaining / limitMs));
 }
 
+const UNTIMED_WORK_KEY = "final-exam-study:untimed-work";
+
+export function workUntimed() {
+  try {
+    return localStorage.getItem(UNTIMED_WORK_KEY) !== "timed";
+  } catch {
+    return true;
+  }
+}
+
+export function setWorkUntimed(on) {
+  localStorage.setItem(UNTIMED_WORK_KEY, on ? "untimed" : "timed");
+}
+
+export function quizTimerSetting(value) {
+  if (value === "off" || value === 0 || value === "0") return "off";
+  const n = Number(value);
+  if (n === 10 || n === 20 || n === 30) return n;
+  return "off";
+}
+
+export function focusTopic(topics, topicProgress) {
+  const usable = (topics || []).filter(
+    (topic) => topic && topic.id && String(topic.name || "").trim() && (topic.questions || []).some(isValidQuestion),
+  );
+  let weakest = null;
+  for (const topic of usable) {
+    const stats = topicProgress?.[topic.id];
+    if (!stats?.seen) continue;
+    const accuracy = stats.correct / stats.seen;
+    if (!weakest || accuracy < weakest.accuracy) weakest = { topic, accuracy };
+  }
+  if (weakest && weakest.accuracy < 1) return weakest.topic;
+  return usable.find((topic) => topic.priority) || usable[0] || null;
+}
+
 export function clampSeconds(value) {
   const n = Number(value);
   if (!Number.isFinite(n)) return 20;

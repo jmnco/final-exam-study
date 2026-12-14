@@ -1,5 +1,6 @@
 import { requestRender } from "./bus.js";
-import { esc } from "./logic.js";
+import { deferWrite } from "./defer.js";
+import { esc, workUntimed } from "./logic.js";
 
 const marksKey = (classId, sheetId) => `final-exam-study:sheet:${classId}:${sheetId}`;
 const scratchKey = (classId, sheetId, n) => `final-exam-study:scratch:${classId}:${sheetId}:${n}`;
@@ -7,18 +8,37 @@ const scratchKey = (classId, sheetId, n) => `final-exam-study:scratch:${classId}
 let focusN = null;
 let redo = false;
 const reveal = new Map();
+const markCache = new Map();
+const scratchCache = new Map();
+const pageBySheet = new Map();
 let mock = null;
+const PAGE = 3;
 
 function readMarks(classId, sheetId) {
+  const id = marksKey(classId, sheetId);
+  if (markCache.has(id)) return markCache.get(id);
+  let marks = {};
   try {
-    return JSON.parse(localStorage.getItem(marksKey(classId, sheetId)) || "{}");
+    marks = JSON.parse(localStorage.getItem(id) || "{}");
   } catch {
-    return {};
+    marks = {};
   }
+  markCache.set(id, marks);
+  return marks;
 }
 
 function writeMarks(classId, sheetId, marks) {
-  localStorage.setItem(marksKey(classId, sheetId), JSON.stringify(marks));
+  const id = marksKey(classId, sheetId);
+  markCache.set(id, marks);
+  deferWrite(id, () => localStorage.setItem(id, JSON.stringify(marks)));
+}
+
+function readScratch(classId, sheetId, n) {
+  const id = scratchKey(classId, sheetId, n);
+  if (scratchCache.has(id)) return scratchCache.get(id);
+  const value = localStorage.getItem(id) || "";
+  scratchCache.set(id, value);
+  return value;
 }
 
 export function sheetSummary(classId, sheets) {
@@ -52,7 +72,7 @@ function tally(marks, problems) {
 }
 
 function paintMock() {
-  if (!mock || mock.finished || mock.paused) return;
+  if (!mock || mock.untimed || mock.finished || mock.paused) return;
   const node = document.querySelector(".js-sheet-timer");
   if (!node) return;
   const left = Math.max(0, mock.remaining - (performance.now() - mock.started));
@@ -72,7 +92,7 @@ function finishMock() {
 }
 
 export function afterRender() {
-  if (!mock || mock.finished) return;
+  if (!mock || mock.finished || mock.untimed) return;
   if (!document.querySelector(".js-sheet-timer")) {
     clearInterval(mock.timer);
     return;
@@ -82,6 +102,11 @@ export function afterRender() {
 }
 
 export function handleAction(action, el) {
+  if (action === "sheet-page") {
+    pageBySheet.set(el.dataset.sheet, Number(el.dataset.page) || 0);
+    requestRender({ keepScroll: true });
+    return true;
+  }
   if (action === "redo-missed") {
     redo = true;
     requestRender({ resetScroll: true });
@@ -95,9 +120,17 @@ export function handleAction(action, el) {
   if (action === "reset-sheet") {
     const classId = el.dataset.class;
     const sheetId = el.dataset.sheet;
-    localStorage.removeItem(marksKey(classId, sheetId));
+    const id = marksKey(classId, sheetId);
+    markCache.delete(id);
+    localStorage.removeItem(id);
     for (const key of Object.keys(localStorage)) {
-      if (key.startsWith(`final-exam-study:scratch:${classId}:${sheetId}:`)) localStorage.removeItem(key);
+      if (key.startsWith(`final-exam-study:scratch:${classId}:${sheetId}:`)) {
+        scratchCache.delete(key);
+        localStorage.removeItem(key);
+      }
+    }
+    for (const key of scratchCache.keys()) {
+      if (key.startsWith(`final-exam-study:scratch:${classId}:${sheetId}:`)) scratchCache.delete(key);
     }
     for (const key of [...reveal.keys()]) if (key.startsWith(`${sheetId}:`)) reveal.delete(key);
     if (mock?.sheetId === sheetId) {
@@ -137,7 +170,9 @@ export function handleAction(action, el) {
 
 export function onUi(el) {
   if (!el.dataset.ui?.startsWith("scratch-")) return false;
-  localStorage.setItem(scratchKey(el.dataset.class, el.dataset.sheet, el.dataset.ui.slice("scratch-".length)), el.value);
+  const id = scratchKey(el.dataset.class, el.dataset.sheet, el.dataset.ui.slice("scratch-".length));
+  scratchCache.set(id, el.value);
+  deferWrite(id, () => localStorage.setItem(id, el.value));
   return true;
 }
 
@@ -163,39 +198,64 @@ function ensureMock(sheet) {
     }
     return;
   }
+  const untimed = workUntimed();
   if (!mock || mock.sheetId !== sheet.id) {
     mock = {
       sheetId: sheet.id,
+      untimed,
       remaining: 50 * 60 * 1000,
       started: performance.now(),
       paused: false,
       finished: false,
-      timer: setInterval(paintMock, 250),
+      timer: untimed ? null : setInterval(paintMock, 250),
     };
+    return;
+  }
+  if (mock.untimed !== untimed) {
+    clearInterval(mock.timer);
+    mock.untimed = untimed;
+    mock.started = performance.now();
+    mock.timer = untimed || mock.finished ? null : setInterval(paintMock, 250);
   }
 }
 
+function sheetRow(classId, sheet) {
+  const marks = readMarks(classId, sheet.id);
+  const counts = tally(marks, sheet.problems || []);
+  const marked = counts.solid + counts.shaky + counts.missed;
+  return `
+    <li>
+      <a class="line-btn" href="#/class/${encodeURIComponent(classId)}/sheet/${encodeURIComponent(sheet.id)}">
+        <span>${esc(sheet.title)}</span>
+        <span class="chip-count">${sheet.problems.length} problems${marked ? ` · ${marked} marked` : ""}</span>
+      </a>
+    </li>`;
+}
+
 export function renderSheetList(classId, data) {
-  const sheets = data.practiceSheets || [];
+  const groups = [];
+  for (const sheet of data.practiceSheets || []) {
+    const topic = sheet.topic || "Practice";
+    let group = groups.find((item) => item.topic === topic);
+    if (!group) {
+      group = { topic, sheets: [] };
+      groups.push(group);
+    }
+    group.sheets.push(sheet);
+  }
   return `
     <section>
       <h2>Practice sheets</h2>
-      <p class="hint">Work a problem before you open the hint. Mark it when you check the solution.</p>
-      <div class="sheet-grid">
-        ${sheets
-          .map((sheet) => {
-            const marks = readMarks(classId, sheet.id);
-            const counts = tally(marks, sheet.problems || []);
-            return `
-            <a class="sheet-card" href="#/class/${encodeURIComponent(classId)}/sheet/${encodeURIComponent(sheet.id)}">
-              <p class="eyebrow">${esc(sheet.topic)}</p>
-              <h3>${esc(sheet.title)}</h3>
-              <p>${sheet.problems.length} problems</p>
-              <p class="tally"><span>✓ ${counts.solid}</span><span>~ ${counts.shaky}</span><span>✗ ${counts.missed}</span></p>
-            </a>`;
-          })
-          .join("")}
-      </div>
+      <p class="hint">Work a problem, then mark it solid, shaky, or missed.</p>
+      ${groups
+        .map(
+          (group, index) => `
+        <details class="fold" ${index === 0 ? "open" : ""}>
+          <summary>${esc(group.topic)}</summary>
+          <ul class="line-list">${group.sheets.map((sheet) => sheetRow(classId, sheet)).join("")}</ul>
+        </details>`,
+        )
+        .join("")}
     </section>
   `;
 }
@@ -205,7 +265,7 @@ function problemView(classId, sheet, problem, locked) {
   const state = reveal.get(key) || { hint: false, answer: false, step: 0, all: false };
   const marks = readMarks(classId, sheet.id);
   const mark = marks[problem.n] || "";
-  const scratch = localStorage.getItem(scratchKey(classId, sheet.id, problem.n)) || "";
+  const scratch = readScratch(classId, sheet.id, problem.n);
   const steps = problem.solution || [];
   const visibleSteps = state.all ? steps.length : Math.min(state.step, steps.length);
   return `
@@ -244,7 +304,7 @@ function problemView(classId, sheet, problem, locked) {
       <div class="mark-row" role="group" aria-label="Self mark for problem ${problem.n}">
         ${["solid", "shaky", "missed"]
           .map((value) => {
-            const glyph = value === "solid" ? "✓ Solid" : value === "shaky" ? "~ Shaky" : "✗ Missed";
+            const glyph = value === "solid" ? "Solid" : value === "shaky" ? "Shaky" : "Missed";
             return `<button type="button" class="btn ${mark === value ? "primary" : ""}" data-action="mark-problem" data-class="${esc(classId)}" data-sheet="${esc(sheet.id)}" data-n="${problem.n}" data-mark="${value}" aria-pressed="${mark === value}">${glyph}</button>`;
           })
           .join("")}
@@ -257,12 +317,15 @@ export function renderSheet(classId, data, sheetId) {
   const sheet = (data.practiceSheets || []).find((item) => item.id === sheetId);
   if (!sheet) return `<p>That sheet isn’t in this course.</p>`;
   ensureMock(sheet);
-  const locked = sheet.id === "mock-final" && !mock?.finished;
+  const locked = sheet.id === "mock-final" && !mock?.untimed && !mock?.finished;
   const marks = readMarks(classId, sheet.id);
   let problems = sheet.problems || [];
   if (redo) problems = problems.filter((problem) => marks[problem.n] === "missed");
   const counts = tally(marks, sheet.problems || []);
   if (focusN == null && problems[0]) focusN = problems[0].n;
+  const pages = Math.max(1, Math.ceil(problems.length / PAGE));
+  const page = Math.min(pageBySheet.get(sheet.id) || 0, pages - 1);
+  pageBySheet.set(sheet.id, page);
   return `
     <section class="worksheet">
       <p class="eyebrow">${esc(sheet.topic)}</p>
@@ -271,27 +334,38 @@ export function renderSheet(classId, data, sheetId) {
       ${
         sheet.id === "mock-final"
           ? `<div class="timer-row">
-              <p>Time left <strong class="js-sheet-timer">${mock?.finished ? "Done" : "50:00"}</strong></p>
-              ${mock?.finished ? "" : `<button type="button" class="btn primary" data-action="finish-sheet">Finish</button>`}
+              <label class="check"><input type="checkbox" data-action="set-work-untimed" ${mock?.untimed ? "checked" : ""} /> Untimed</label>
+              ${
+                mock?.untimed
+                  ? ""
+                  : `<p>Time left <strong class="js-sheet-timer">${mock?.finished ? "Done" : "50:00"}</strong></p>
+                     ${mock?.finished ? "" : `<button type="button" class="btn primary" data-action="finish-sheet">Finish</button>`}`
+              }
             </div>`
           : ""
       }
       <div class="row-actions">
-        <button type="button" class="btn" data-action="redo-missed">Redo my ✗ problems</button>
+        <button type="button" class="btn" data-action="redo-missed">Redo missed</button>
         <button type="button" class="btn" data-action="show-all-problems">All problems</button>
         <button type="button" class="btn" data-action="reset-sheet" data-class="${esc(classId)}" data-sheet="${esc(sheet.id)}">Reset sheet</button>
       </div>
       ${
         problems.length
-          ? problems.map((problem) => problemView(classId, sheet, problem, locked)).join("")
+          ? problems.slice(page * PAGE, page * PAGE + PAGE).map((problem) => problemView(classId, sheet, problem, locked)).join("")
           : `<p class="hint">No missed problems on this sheet.</p>`
       }
       ${
-        sheet.id === "mock-final" && mock?.finished
-          ? `<section class="panel">
-              <h3>Score summary</h3>
-              <p>✓ ${counts.solid} solid · ~ ${counts.shaky} shaky · ✗ ${counts.missed} missed · ${sheet.problems.length - counts.solid - counts.shaky - counts.missed} unmarked</p>
-            </section>`
+        pages > 1
+          ? `<div class="row-actions">
+              <button type="button" class="btn" data-action="sheet-page" data-sheet="${esc(sheet.id)}" data-page="${Math.max(0, page - 1)}" ${page === 0 ? "disabled" : ""}>Previous</button>
+              <p class="hint">Problems ${page * PAGE + 1}–${Math.min(problems.length, page * PAGE + PAGE)} of ${problems.length}</p>
+              <button type="button" class="btn" data-action="sheet-page" data-sheet="${esc(sheet.id)}" data-page="${Math.min(pages - 1, page + 1)}" ${page >= pages - 1 ? "disabled" : ""}>Next</button>
+            </div>`
+          : ""
+      }
+      ${
+        counts.solid || counts.shaky || counts.missed
+          ? `<p class="hint">Solid ${counts.solid} · Shaky ${counts.shaky} · Missed ${counts.missed}</p>`
           : ""
       }
       <p class="hint">Keys: H hint, A answer, S solution, N next step.</p>

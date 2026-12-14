@@ -42,7 +42,7 @@
   --badge-bg: #e7f3d8;
   --badge-ink: #245214;
   --glow: rgba(15, 111, 106, 0.14);
-  --shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow: none;
   --serif: "Source Serif 4", "Iowan Old Style", Palatino, Georgia, "Study Math", serif;
   --sans: "Source Sans 3", "Study Math", "Segoe UI Symbol", "Segoe UI", sans-serif;
   --tile-0: #b31230;
@@ -74,7 +74,7 @@ html[data-theme="dark"] {
   --badge-bg: #24361c;
   --badge-ink: #d5f5c4;
   --glow: rgba(127, 217, 210, 0.12);
-  --shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
+  --shadow: none;
 }
 
 * { box-sizing: border-box; }
@@ -181,7 +181,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 
 .icon-btn {
   width: 44px;
-  border-radius: 999px;
+  border-radius: 4px;
   border: 1px solid var(--line);
   background: var(--surface);
   display: grid;
@@ -218,7 +218,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
   flex: 0 0 auto;
   max-width: 18rem;
   padding: 0 14px;
-  border-radius: 999px;
+  border-radius: 4px;
   text-decoration: none;
   color: var(--muted);
   font-weight: 700;
@@ -261,7 +261,8 @@ button, input, textarea, select { font: inherit; color: inherit; }
 }
 
 .banner, .callout, .token-note {
-  border-radius: 16px;
+  border-radius: 4px;
+  border: 1px solid var(--line);
   padding: 12px 14px;
   margin: 8px 0 16px;
 }
@@ -307,8 +308,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .stat, .panel, .mini-card, .passage-card, .review-card, .end, .passage-sheet, .passage-start {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 18px;
-  box-shadow: var(--shadow);
+  border-radius: 4px;
 }
 .stat { padding: 14px 16px; }
 .stat strong { display: block; font-family: var(--serif); font-size: 1.8rem; }
@@ -387,7 +387,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
   position: relative;
   min-height: 132px;
   border: 0;
-  border-radius: 16px;
+  border-radius: 4px;
   padding: 36px 18px 28px;
   display: flex;
   align-items: center;
@@ -397,13 +397,9 @@ button, input, textarea, select { font: inherit; color: inherit; }
   font-size: 1.08rem;
   line-height: 1.35;
   cursor: pointer;
-  box-shadow: 0 8px 0 rgba(0, 0, 0, 0.16);
-  animation: rise 0.28s ease;
+  border: 1px solid transparent;
 }
-.tile:nth-child(2) { animation-delay: 0.04s; }
-.tile:nth-child(3) { animation-delay: 0.08s; }
-.tile:nth-child(4) { animation-delay: 0.12s; }
-.tile:hover:not(:disabled) { transform: translateY(-2px); }
+.tile:hover:not(:disabled) { transform: translateY(-1px); }
 .tile:disabled { cursor: default; }
 .tile-0 { background: color-mix(in srgb, var(--accent) 50%, #7a3030); color: #fffdf8; }
 .tile-1 { background: color-mix(in srgb, var(--accent) 38%, #1e4b86); color: #fffdf8; }
@@ -414,7 +410,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .tile-text, .prompt, .card-def, .card-term { overflow-wrap: break-word; }
 .tile.is-dim { opacity: 0.45; }
 .tile.is-wrong { box-shadow: inset 0 0 0 3px #1a1404; }
-.tile.is-correct { box-shadow: inset 0 0 0 4px #fff, 0 8px 0 rgba(0, 0, 0, 0.12); }
+.tile.is-correct { box-shadow: inset 0 0 0 3px #fff; }
 .mark {
   position: absolute;
   right: 10px;
@@ -488,7 +484,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
   width: 100%;
   height: 100%;
   transform-style: preserve-3d;
-  transition: transform 0.45s ease;
+  transition: transform 150ms ease;
 }
 .card-inner.is-flipped { transform: rotateY(180deg); }
 .card-face {
@@ -690,9 +686,16 @@ code { font-size: 0.92em; }
 }
 .course-layout {
   display: grid;
-  grid-template-columns: 240px minmax(0, 760px) 260px;
+  grid-template-columns: 220px minmax(0, 680px);
   gap: 32px;
   align-items: start;
+  justify-content: start;
+}
+.course-main { min-height: 70vh; max-width: 680px; }
+.page.is-enter { animation: enter 150ms ease; }
+@keyframes enter {
+  from { opacity: 0.65; transform: translateY(4px); }
+  to { opacity: 1; transform: none; }
 }
 .sidebar { position: sticky; top: 88px; }
 .module-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
@@ -736,7 +739,49 @@ code { font-size: 0.92em; }
   box-shadow: var(--shadow);
 }
 .syllabus-card p { color: var(--muted); margin: 6px 0 0; }
-.sheet-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
+.sheet-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 16px; }
+.line-list { list-style: none; margin: 8px 0 16px; padding: 0; border: 1px solid var(--line); background: var(--surface); }
+.line-list li + li { border-top: 1px solid var(--line); }
+.line-btn {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: baseline;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 0;
+  border-left: 3px solid transparent;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  text-decoration: none;
+  font: inherit;
+  cursor: pointer;
+}
+.line-btn.is-on { border-left-color: var(--accent); font-weight: 700; }
+.line-btn:disabled { cursor: default; }
+.chip-count { color: var(--muted); font-size: 0.92rem; white-space: nowrap; }
+.fold, .notes {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  margin: 12px 0;
+  padding: 0 14px 4px;
+}
+.fold summary, .notes summary { cursor: pointer; font-weight: 700; padding: 12px 0; }
+.path { margin: 8px 0 16px; padding-left: 1.2rem; }
+.path li { margin: 6px 0; }
+.session-bar, .step-indicator {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+}
+.step-indicator { list-style: none; margin: 0; padding: 0; color: var(--muted); }
+.step-indicator li[aria-current="step"] { color: var(--ink); font-weight: 700; border-bottom: 2px solid var(--accent); }
+.session-start, .study-session { max-width: 68ch; }
+.session-passage { max-height: 28vh; overflow: auto; border: 1px solid var(--line); padding: 12px; white-space: pre-wrap; }
+.problem, .formula-card { content-visibility: auto; contain-intrinsic-size: auto 140px; }
 .sheet-card, .formula-card, .problem, .play, .setup, .end {
   background: var(--surface);
   border: 1px solid var(--line);
@@ -799,7 +844,7 @@ code { font-size: 0.92em; }
 .blurt textarea { font-weight: 400; }
 
 @media (max-width: 1100px) {
-  .course-layout { grid-template-columns: 220px minmax(0, 1fr); }
+  .course-layout { grid-template-columns: 200px minmax(0, 1fr); }
   .rail { grid-column: 1 / -1; position: static; max-height: none; }
 }
 @media (max-width: 800px) {

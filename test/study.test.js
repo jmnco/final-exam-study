@@ -20,6 +20,8 @@ import {
   sectionFlags,
   slugify,
   speedPoints,
+  focusTopic,
+  quizTimerSetting,
   splitSource,
   takeCount,
   uniqueId,
@@ -228,6 +230,25 @@ test("publish files keep question text and can delete removed classes", () => {
   const tree = treeEntries(files, removed);
   assert.equal(tree.at(-1).sha, null);
   assert.equal(tree[0].content.includes("AP Literature"), true);
+});
+
+test("quiz timer defaults to off and only keeps the four settings", () => {
+  assert.equal(quizTimerSetting(undefined), "off");
+  assert.equal(quizTimerSetting("off"), "off");
+  assert.equal(quizTimerSetting(45), "off");
+  assert.equal(quizTimerSetting(30), 30);
+  assert.equal(quizTimerSetting("20"), 20);
+  assert.equal(quizTimerSetting(10), 10);
+});
+
+test("study focus uses the weakest quizzed topic, then a priority topic", () => {
+  const topics = [
+    { id: "a", name: "Terms", priority: true, questions: apLit.topics[0].questions },
+    { id: "b", name: "Devices", priority: false, questions: apLit.topics[0].questions },
+  ];
+  assert.equal(focusTopic(topics, {}).id, "a");
+  assert.equal(focusTopic(topics, { a: { seen: 4, correct: 4 }, b: { seen: 4, correct: 1 } }).id, "b");
+  assert.equal(focusTopic(topics, { a: { seen: 2, correct: 2 }, b: { seen: 2, correct: 2 } }).id, "a");
 });
 
 test("import detection and ids", () => {
