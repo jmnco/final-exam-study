@@ -83,7 +83,7 @@ function titleFor(route) {
     passage: "Passage",
     tips: "Tips",
     sheets: "Practice sheets",
-    formulas: "Formulas",
+    formulas: store.classData(route.classId)?.mode === "math" ? "Formulas" : "Quick reference",
     calculator: "Calculator",
     session: "Study session",
     edit: "Edit",

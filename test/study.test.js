@@ -75,10 +75,32 @@ test("ensureCollections does not dirty the published AP Lit file", () => {
 });
 
 test("empty classes are placeholders and hide every section", () => {
-  const empty = JSON.parse(readFileSync(new URL("../data/classes/class-5.json", import.meta.url), "utf8"));
-  assert.equal(empty.class, "Class 5");
+  const empty = { class: "Open slot", about: "", topics: [], flashcards: [], passages: [], tips: [] };
   assert.equal(isPlaceholder(empty), true);
   assert.deepEqual(sectionFlags(empty), { quiz: false, cards: false, passages: false, tips: false });
+});
+
+test("ap psychology fills class 5", () => {
+  const index = JSON.parse(readFileSync(new URL("../data/index.json", import.meta.url), "utf8"));
+  const entry = index.classes.find((item) => item.id === "class-5");
+  assert.equal(entry.name, "AP Psychology");
+  assert.equal(entry.short, "Psych");
+  assert.equal(entry.file, "class-5.json");
+  assert.equal(entry.accent, "#6b3f6e");
+  const psych = JSON.parse(readFileSync(new URL("../data/classes/class-5.json", import.meta.url), "utf8"));
+  assert.equal(psych.class, "AP Psychology");
+  assert.equal(psych.mode, undefined);
+  assert.equal(psych.topics.reduce((sum, topic) => sum + topic.questions.length, 0), 170);
+  assert.equal(psych.flashcards.length, 93);
+  assert.equal(new Set(psych.flashcards.map((card) => card.deck)).size, 8);
+  assert.equal(psych.practiceSheets.length, 9);
+  assert.equal(psych.formulas.length, 7);
+  assert.equal(psych.tips.length, 11);
+  assert.deepEqual(psych.passages, []);
+  assert.equal(isPlaceholder(psych), false);
+  assert.equal(sectionFlags(psych).quiz, true);
+  assert.equal(sectionFlags(psych).cards, true);
+  assert.equal(sectionFlags(psych).passages, false);
 });
 
 test("forensics and physics fill two tabs and hide empty passages", () => {

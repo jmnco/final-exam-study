@@ -17,7 +17,7 @@ export function courseModules(data) {
   } else {
     if (flags.quiz) add("quiz", "Quiz");
     if (data.practiceSheets?.length) add("sheets", "Practice Sheets");
-    if (data.formulas?.length) add("formulas", "Formulas");
+    if (data.formulas?.length) add("formulas", "Quick reference");
     if (flags.cards) add("cards", "Flashcards");
     if (flags.passages) add("passages", "Passages");
     if (flags.tips) add("tips", "Tips");
@@ -160,7 +160,7 @@ function pathSteps(data) {
   if (flags.quiz) steps.push(data.mode === "math" ? "Quiz the exam-heavy topic you miss most, with the timer off." : "Quiz the study-guide topic you miss most, with the timer off.");
   if (data.practiceSheets?.length) steps.push("Work one practice sheet and mark each problem.");
   else if (flags.passages) steps.push("Read one passage and answer with the text still on screen.");
-  if (data.formulas?.length) steps.push("Check the formula sheet before you stop.");
+  if (data.formulas?.length) steps.push(data.mode === "math" ? "Check the formula sheet before you stop." : "Review the quick reference before you stop.");
   return steps;
 }
 
@@ -171,7 +171,7 @@ export function renderCourseOverview(classId, data) {
     quiz: tally.questions ? `${tally.questions} questions` : "",
     cards: tally.cards ? `${tally.cards} cards` : "",
     sheets: tally.sheets ? `${tally.sheets} sheets` : "",
-    formulas: tally.formulas ? `${tally.formulas} formulas` : "",
+    formulas: tally.formulas ? (data.mode === "math" ? `${tally.formulas} formulas` : `${data.formulas.length} groups`) : "",
     calculator: "Five-question mocks",
     passages: "Passage on screen",
     tips: tally.tips ? `${tally.tips} notes` : "",
