@@ -1,0 +1,1911 @@
+{
+  "class": "AP Literature & Composition",
+  "about": "Built from the Fall Final Exam Study Guide plus class notes. The exam is 40 multiple-choice questions over 4 passages (2 poems, 2 prose).",
+  "topics": [
+    {
+      "id": "terms",
+      "name": "Literary terms",
+      "priority": true,
+      "questions": [
+        {
+          "q": "Which best defines an allegory?",
+          "choices": [
+            "A story in which characters, events, and settings symbolize deeper moral or political ideas",
+            "A brief reference to a famous person, place, or event",
+            "A comparison that uses “like” or “as”",
+            "A group of lines in a poem set off by space"
+          ],
+          "answer": 0,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): an allegory is a work where characters and events stand for abstract ideas."
+        },
+        {
+          "q": "An allusion is",
+          "choices": [
+            "a story whose characters symbolize abstract ideas",
+            "a brief, indirect reference to a person, place, event, or work outside the text",
+            "a moment when the audience knows more than the characters",
+            "the central message a work conveys"
+          ],
+          "answer": 1,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): an allusion points the reader to something outside the text."
+        },
+        {
+          "q": "Dramatic irony occurs when",
+          "choices": [
+            "a character says the opposite of what they mean",
+            "a poem has four-line groups",
+            "the audience knows something that a character does not",
+            "a narrator speaks in the first person"
+          ],
+          "answer": 2,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): dramatic irony is a gap between what the audience and a character know."
+        },
+        {
+          "q": "Which best describes a metaphor?",
+          "choices": [
+            "A comparison that uses “like” or “as”",
+            "A repeated image used to emphasize an idea",
+            "An outside narrator who knows all characters",
+            "A comparison of two seemingly unrelated things that implies the comparison, without “like” or “as”"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: a metaphor is a comparison of seemingly unrelated things, implicit, often with a “to be” verb."
+        },
+        {
+          "q": "Point of view refers to",
+          "choices": [
+            "the perspective from which a story is told, meaning who narrates and how much they know",
+            "the speaker’s attitude toward the subject",
+            "the group of lines that make up a poem",
+            "the writer’s own life experiences"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: narration notes (4B): identify and explain the function of point of view."
+        },
+        {
+          "q": "Sensory imagery is language that",
+          "choices": [
+            "repeats a word or phrase for emphasis",
+            "appeals to the senses such as sight, sound, touch, taste, and smell",
+            "compares two things using “like” or “as”",
+            "reveals the narrator’s age"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: imagery appeals to the senses; types include visual, auditory, tactile, gustatory, olfactory, kinesthetic."
+        },
+        {
+          "q": "A simile is a comparison that uses",
+          "choices": [
+            "a “to be” verb only",
+            "a repeated consonant sound",
+            "“like” or “as”",
+            "a reference to another work"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: a simile uses “like” or “as” and is explicit."
+        },
+        {
+          "q": "A stanza in a poem is most similar to which element of prose?",
+          "choices": [
+            "A chapter title",
+            "A quotation",
+            "A footnote",
+            "A paragraph"
+          ],
+          "answer": 3,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): a stanza is a group of lines set off by space, like a paragraph."
+        },
+        {
+          "q": "Theme is best defined as",
+          "choices": [
+            "the central idea or message about life that a work conveys",
+            "the order in which events happen",
+            "the time and place of the action",
+            "a character’s physical description"
+          ],
+          "answer": 0,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): theme is the underlying message, stated as a full idea."
+        },
+        {
+          "q": "Tone is",
+          "choices": [
+            "the sequence of events in a plot",
+            "the author’s or speaker’s attitude toward the subject",
+            "a comparison of two unlike things",
+            "the number of lines in a stanza"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: the connotation of word choice reveals the speaker’s/narrator’s attitude, or the tone."
+        },
+        {
+          "q": "Which sentence is an example of dramatic irony?",
+          "choices": [
+            "The fire was as hot as the sun.",
+            "She called her cat “a little tiger.”",
+            "Readers know the king is secretly the beggar’s brother, but the beggar does not.",
+            "Mark thought the speech was boring."
+          ],
+          "answer": 2,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): the reader knows something the character doesn’t."
+        },
+        {
+          "q": "Which sentence contains an allusion?",
+          "choices": [
+            "“He was as quiet as a mouse.”",
+            "“The wind howled through the empty halls.”",
+            "“She was careful and quiet.”",
+            "“He was a regular Romeo when it came to flirting.”"
+          ],
+          "answer": 3,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): “Romeo” refers to a famous literary character outside the text."
+        },
+        {
+          "q": "A tale in which characters named Greed, Mercy, and Justice travel together to teach a moral is most likely",
+          "choices": [
+            "an allegory",
+            "an allusion",
+            "a stanza",
+            "a simile"
+          ],
+          "answer": 0,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): characters standing for abstract ideas make an allegory."
+        },
+        {
+          "q": "A four-line group set off by white space in a poem is a",
+          "choices": [
+            "theme",
+            "stanza",
+            "motif",
+            "simile"
+          ],
+          "answer": 1,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): a stanza is a unit of lines in a poem."
+        },
+        {
+          "q": "Which phrase is sensory imagery?",
+          "choices": [
+            "“freedom matters to everyone”",
+            "“the committee voted on Tuesday”",
+            "“the sharp tang of lemon on her tongue”",
+            "“he felt that life was unfair”"
+          ],
+          "answer": 2,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): taste (gustatory) imagery appeals directly to a sense."
+        },
+        {
+          "q": "Which statement expresses a theme rather than a plot summary?",
+          "choices": [
+            "A man loses his job and moves to a new city.",
+            "A girl finds a map in her grandmother’s attic.",
+            "Two brothers argue over a farm.",
+            "Pride can blind people to their own faults."
+          ],
+          "answer": 3,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): a theme is a message about life, not what happens."
+        },
+        {
+          "q": "“The boy hurried away like a frightened puppy” contains a",
+          "choices": [
+            "simile",
+            "metaphor",
+            "allusion",
+            "stanza"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: notes use this exact simile: boy = main subject, frightened puppy = comparison subject."
+        },
+        {
+          "q": "“It is the east, and Juliet is the sun” is a",
+          "choices": [
+            "simile",
+            "metaphor",
+            "allegory",
+            "dramatic irony"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: notes: Juliet is compared to the sun without like/as."
+        },
+        {
+          "q": "Which sentence is a metaphor?",
+          "choices": [
+            "“The classroom was as loud as a zoo.”",
+            "“The classroom emptied at noon.”",
+            "“The classroom was a zoo.”",
+            "“The classroom had thirty desks.”"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: a metaphor implies the comparison with a “to be” verb, not like/as."
+        },
+        {
+          "q": "A speaker’s attitude toward the subject, shown through word choice, is the poem’s",
+          "choices": [
+            "stanza",
+            "theme",
+            "setting",
+            "tone"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: connotation of chosen words reveals attitude or tone."
+        },
+        {
+          "q": "“Her laugh was like sunshine” is a simile because it",
+          "choices": [
+            "compares two things using “like”",
+            "implies a comparison with “is”",
+            "refers to another work",
+            "repeats a consonant sound"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: similes use like/as."
+        },
+        {
+          "q": "An allegory differs from a simple story because in an allegory",
+          "choices": [
+            "the narrator is always first-person",
+            "the characters and events symbolize larger ideas",
+            "the lines are grouped in stanzas",
+            "the setting never changes"
+          ],
+          "answer": 1,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): allegory works on a symbolic second level."
+        }
+      ]
+    },
+    {
+      "id": "vocab",
+      "name": "Vocabulary and tone words",
+      "priority": true,
+      "questions": [
+        {
+          "q": "A character who shows no interest or concern about the outcome is",
+          "choices": [
+            "vibrant",
+            "imperious",
+            "apathetic",
+            "poignant"
+          ],
+          "answer": 2,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): apathetic means showing no interest, enthusiasm, or concern."
+        },
+        {
+          "q": "Which word best describes boldly daring, risk-taking behavior?",
+          "choices": [
+            "sullen",
+            "didactic",
+            "apathetic",
+            "audacious"
+          ],
+          "answer": 3,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): audacious means boldly daring and willing to take risks; sometimes shamelessly bold."
+        },
+        {
+          "q": "“Clandestine” most nearly means",
+          "choices": [
+            "kept secret or done secretively",
+            "openly celebrated",
+            "deeply sorrowful",
+            "meant to instruct"
+          ],
+          "answer": 0,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): clandestine means kept secret or done secretively, often because it is not allowed."
+        },
+        {
+          "q": "Which word describes a tone of total hopelessness?",
+          "choices": [
+            "flippant",
+            "despairing",
+            "vibrant",
+            "imperious"
+          ],
+          "answer": 1,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): despairing means having lost all hope."
+        },
+        {
+          "q": "A poem meant to teach a moral lesson has a ___ purpose.",
+          "choices": [
+            "petulant",
+            "insidious",
+            "didactic",
+            "surreptitious"
+          ],
+          "answer": 2,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): didactic means intended to teach or instruct. Your notes also list “didactic (instructional)” as a diction label."
+        },
+        {
+          "q": "A speaker whose tone is dismissive and lighthearted about a serious matter is",
+          "choices": [
+            "somber",
+            "despairing",
+            "poignant",
+            "flippant"
+          ],
+          "answer": 3,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): flippant means not showing proper seriousness; casually dismissive or lighthearted about serious matters."
+        },
+        {
+          "q": "A ruler who gives orders in an arrogant, domineering way is",
+          "choices": [
+            "imperious",
+            "apathetic",
+            "sullen",
+            "vicarious"
+          ],
+          "answer": 0,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): imperious means arrogant and domineering; commanding."
+        },
+        {
+          "q": "“Insidious” describes something that",
+          "choices": [
+            "is bright and full of life",
+            "spreads gradually and subtly, causing harm",
+            "is meant to teach a lesson",
+            "cannot be questioned or attacked"
+          ],
+          "answer": 1,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): insidious means proceeding gradually and subtly but with harmful effects; treacherous."
+        },
+        {
+          "q": "A narrator who talks down to the reader as if the reader cannot understand is",
+          "choices": [
+            "vibrant",
+            "despairing",
+            "patronizing",
+            "unassailable"
+          ],
+          "answer": 2,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): patronizing means treating someone as less intelligent or capable; condescending."
+        },
+        {
+          "q": "A child who sulks and snaps over small annoyances is",
+          "choices": [
+            "somber",
+            "poignant",
+            "clandestine",
+            "petulant"
+          ],
+          "answer": 3,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): petulant means childishly sulky or bad-tempered over small annoyances."
+        },
+        {
+          "q": "A scene that evokes deep sadness or sympathy is",
+          "choices": [
+            "poignant",
+            "flippant",
+            "imperious",
+            "audacious"
+          ],
+          "answer": 0,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): poignant means evoking a keen feeling of sadness or sympathy; deeply moving."
+        },
+        {
+          "q": "Which word names deep regret or guilt over a wrong one has done?",
+          "choices": [
+            "audacity",
+            "remorse",
+            "apathy",
+            "vibrancy"
+          ],
+          "answer": 1,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): remorse means deep regret or guilt over a wrong one has done."
+        },
+        {
+          "q": "A dark, gloomy, serious mood is",
+          "choices": [
+            "vibrant",
+            "flippant",
+            "somber",
+            "audacious"
+          ],
+          "answer": 2,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): somber means dark, gloomy, and serious in mood."
+        },
+        {
+          "q": "A silent, resentful, bad-tempered mood is",
+          "choices": [
+            "vibrant",
+            "didactic",
+            "unassailable",
+            "sullen"
+          ],
+          "answer": 3,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): sullen means bad-tempered, silent, and resentful."
+        },
+        {
+          "q": "Which word means done stealthily so as not to be noticed?",
+          "choices": [
+            "surreptitious",
+            "imperious",
+            "patronizing",
+            "poignant"
+          ],
+          "answer": 0,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): surreptitious means done secretly or stealthily so as not to be noticed."
+        },
+        {
+          "q": "An argument that cannot be attacked or disproved is",
+          "choices": [
+            "insidious",
+            "unassailable",
+            "petulant",
+            "sullen"
+          ],
+          "answer": 1,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): unassailable means unable to be attacked, questioned, or defeated."
+        },
+        {
+          "q": "Full of energy and bright life describes something",
+          "choices": [
+            "somber",
+            "apathetic",
+            "vibrant",
+            "despairing"
+          ],
+          "answer": 2,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): vibrant means full of energy and life; bright and lively."
+        },
+        {
+          "q": "Experiencing a thrill through someone else’s experience is",
+          "choices": [
+            "clandestine",
+            "imperious",
+            "poignant",
+            "vicarious"
+          ],
+          "answer": 3,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): vicarious means experienced through another person’s actions or feelings rather than firsthand."
+        },
+        {
+          "q": "Which sentence uses “vicarious” correctly?",
+          "choices": [
+            "She enjoyed a vicarious thrill watching her brother ride the roller coaster.",
+            "He gave a vicarious order to the entire army.",
+            "The vicarious tablecloth was bright red.",
+            "They hid vicarious in the cellar."
+          ],
+          "answer": 0,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): vicarious means experienced through someone else."
+        },
+        {
+          "q": "“Oh sure, the apocalypse. Add it to my list of Monday annoyances,” is spoken in a ___ tone.",
+          "choices": [
+            "somber",
+            "flippant",
+            "despairing",
+            "poignant"
+          ],
+          "answer": 1,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): treating a huge, serious thing lightly is flippant."
+        },
+        {
+          "q": "“You wouldn’t understand, dear; let me explain it slowly,” she said. Her tone is",
+          "choices": [
+            "audacious",
+            "remorseful",
+            "patronizing",
+            "vibrant"
+          ],
+          "answer": 2,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): talking down to someone is patronizing."
+        },
+        {
+          "q": "“There’s no use. Nothing will ever get better,” the speaker sighed. The tone is",
+          "choices": [
+            "flippant",
+            "imperious",
+            "vibrant",
+            "despairing"
+          ],
+          "answer": 3,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): loss of all hope is despairing."
+        },
+        {
+          "q": "Which pair of words are closest in meaning?",
+          "choices": [
+            "clandestine and surreptitious",
+            "somber and vibrant",
+            "didactic and petulant",
+            "apathetic and audacious"
+          ],
+          "answer": 0,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): both mean secret or stealthy."
+        },
+        {
+          "q": "Which pair of words are opposites?",
+          "choices": [
+            "sullen and petulant",
+            "vibrant and somber",
+            "clandestine and surreptitious",
+            "patronizing and imperious"
+          ],
+          "answer": 1,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): vibrant is lively and bright; somber is dark and gloomy."
+        },
+        {
+          "q": "A character tearfully apologizes and cannot forgive himself for what he did. He feels",
+          "choices": [
+            "apathy",
+            "audacity",
+            "remorse",
+            "vibrancy"
+          ],
+          "answer": 2,
+          "explanation": "Standard definition (the study guide gives none; literarydevices.net-style): remorse is deep guilt over a wrong."
+        }
+      ]
+    },
+    {
+      "id": "char",
+      "name": "Characterization and S.T.E.A.L.",
+      "priority": false,
+      "questions": [
+        {
+          "q": "Which is an example of DIRECT characterization?",
+          "choices": [
+            "Daniel slammed the door, then apologized to it.",
+            "Other characters crossed the street when Daniel approached.",
+            "Daniel’s muddy boots left tracks across the white carpet.",
+            "“Daniel was unpredictable.”"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: direct characterization is when the author simply tells you."
+        },
+        {
+          "q": "Why is direct characterization considered the weakest way to reveal a character?",
+          "choices": [
+            "The author simply tells the reader, leaving little to interpret",
+            "It never describes personality",
+            "It only appears in poetry",
+            "It requires the narrator to be the writer"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: direct = little interpretation, the weakest way."
+        },
+        {
+          "q": "What does S.T.E.A.L. stand for?",
+          "choices": [
+            "Setting, Tone, Evidence, Allusion, Language",
+            "Speech, Thoughts, Effect on others, Actions, Looks",
+            "Structure, Theme, Emotion, Attitude, Literary devices",
+            "Speaker, Text, Events, Atmosphere, Lines"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: S.T.E.A.L. is the indirect characterization checklist."
+        },
+        {
+          "q": "Which S.T.E.A.L. element asks how other characters respond to someone?",
+          "choices": [
+            "Speech",
+            "Thoughts",
+            "Effect on others",
+            "Looks"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: Effect on others: how others respond, and what they do to or for the character."
+        },
+        {
+          "q": "In S.T.E.A.L., “Looks” asks you to consider",
+          "choices": [
+            "how fast the plot moves",
+            "the rhyme scheme",
+            "whether the setting changes",
+            "appearance details and the impression they create"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: Looks: appearance details; does it change by who describes it; impression created."
+        },
+        {
+          "q": "A character says he doesn’t care, but his actions show he does. Which S.T.E.A.L. elements are being compared?",
+          "choices": [
+            "Actions versus speech or thoughts",
+            "Looks versus setting",
+            "Effect on others versus tone",
+            "Looks versus theme"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: Actions: does behavior match thoughts/speech?"
+        },
+        {
+          "q": "Which is NOT a factor your notes list as shaping a character’s perspective?",
+          "choices": [
+            "Background",
+            "Rhyme scheme",
+            "Relationships",
+            "Biases"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: factors: Background, Environment, Personality traits, Relationships, Biases."
+        },
+        {
+          "q": "Character agency is",
+          "choices": [
+            "a character’s physical description",
+            "the narrator’s opinion of a character",
+            "a character’s ability to act and make choices",
+            "the order characters appear"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: agency = the power to make choices."
+        },
+        {
+          "q": "Which four kinds of qualities can you describe in a character?",
+          "choices": [
+            "Historical, cultural, tonal, structural",
+            "Visual, auditory, tactile, olfactory",
+            "Static, dynamic, major, minor",
+            "Mental, moral, physical, and social"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: Skill 1A lists these four."
+        },
+        {
+          "q": "Character motivation can be learned from",
+          "choices": [
+            "a character’s actions or inactions, among other details",
+            "only what the narrator says directly",
+            "only the title",
+            "the author’s biography"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: motivation is learned from actions or inactions; choosing NOT to act counts."
+        },
+        {
+          "q": "“Characters reflect something about real people and real experiences, providing insight into ___.”",
+          "choices": [
+            "the author’s biography",
+            "the human condition",
+            "historical dates",
+            "the plot’s outcome"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: Abdon and McFarlan quote."
+        }
+      ]
+    },
+    {
+      "id": "complexity",
+      "name": "Complexity, change and epiphany",
+      "priority": false,
+      "questions": [
+        {
+          "q": "Which situation best signals character complexity?",
+          "choices": [
+            "A character appears in only one scene",
+            "A character is named in the first sentence",
+            "A character says one thing but acts against it",
+            "A character’s name is repeated"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: clashes between speech and action reveal complexity."
+        },
+        {
+          "q": "After you notice a contradiction, what must you do?",
+          "choices": [
+            "Summarize the plot",
+            "Ignore it as an error",
+            "Rewrite the passage",
+            "Explain why it matters, such as internal conflict, competing desires, or moral ambiguity"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: EXPLAIN WHY contradictions matter."
+        },
+        {
+          "q": "To analyze complexity, your notes say to",
+          "choices": [
+            "decide what you think first, then comb the text for why",
+            "quote random lines before deciding anything",
+            "memorize the plot first",
+            "look only at the ending"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: identify WHAT you think first, then find WHY."
+        },
+        {
+          "q": "Dynamic characters",
+          "choices": [
+            "never change",
+            "change and develop over the narrative, often driving the story’s arc",
+            "are always minor",
+            "appear only in flashbacks"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: dynamic characters change and often control the arc."
+        },
+        {
+          "q": "A static character is typically",
+          "choices": [
+            "the protagonist who transforms completely",
+            "always the narrator",
+            "minor and unchanging, providing contrast to major characters",
+            "always the villain"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: static characters do not change; usually minor; provide contrast."
+        },
+        {
+          "q": "An epiphany is",
+          "choices": [
+            "a detailed description of setting",
+            "a group of lines in a poem",
+            "a hint about future events",
+            "the moment of crisis: a shift that lets a character see circumstances in a new light"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: epiphany: the moment of crisis, often related to the central conflict."
+        },
+        {
+          "q": "Which is an EXTERNAL change in a character?",
+          "choices": [
+            "A shift in social status",
+            "A change in beliefs",
+            "A change in values",
+            "A new emotional understanding"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: external changes: health, social status, physical appearance."
+        },
+        {
+          "q": "Well-written plots are described as",
+          "choices": [
+            "setting-driven",
+            "character-driven",
+            "narrator-driven",
+            "dialogue-driven"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: changes and decisions accumulate toward a crisis and resolution."
+        },
+        {
+          "q": "Which question is listed in your notes for analyzing change?",
+          "choices": [
+            "How many pages is the chapter?",
+            "Which stanza rhymes?",
+            "Is the change progress or decline?",
+            "Who illustrated the book?"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: questions to ask about changing or unchanged characters."
+        },
+        {
+          "q": "Complexity can appear in",
+          "choices": [
+            "only characters",
+            "only poetry",
+            "only the ending",
+            "any situation: conflict, structure, characterization, relationships, attitude, or setting"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: any situation can be complex; it shows two sides or layers."
+        }
+      ]
+    },
+    {
+      "id": "setting",
+      "name": "Setting",
+      "priority": false,
+      "questions": [
+        {
+          "q": "Which is NOT part of setting?",
+          "choices": [
+            "The narrator’s reliability",
+            "Season",
+            "Weather",
+            "Geography"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: setting: location, time, season, weather, geography, culture."
+        },
+        {
+          "q": "Why does Gregor Samsa’s transformation in “a proper human room” matter to setting?",
+          "choices": [
+            "It proves the story is a flashback",
+            "The odd event in the comfort of his own home turns expectations upside down",
+            "It shows he lives in a magical cave",
+            "It reveals the narrator is Gregor"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: Kafka example."
+        },
+        {
+          "q": "Social situation in setting refers to",
+          "choices": [
+            "the time of day",
+            "the weather",
+            "how individuals or groups relate (work/school, gender, race, economic status)",
+            "the rhyme scheme"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: social situation definition."
+        },
+        {
+          "q": "Cultural situation in setting refers to",
+          "choices": [
+            "the order of plot events",
+            "the narrator’s distance",
+            "the number of settings",
+            "shared values, beliefs, customs, and activities"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: cultural situation definition."
+        },
+        {
+          "q": "Examining the historical situation means looking at",
+          "choices": [
+            "the time the story takes place and the values of the society in which it was written",
+            "only the weather",
+            "the rhyme scheme",
+            "only the main character’s looks"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: historical situation definition."
+        },
+        {
+          "q": "Why is setting important?",
+          "choices": [
+            "It only fills space",
+            "It gives insight into the values of a time and place and of a character associated with it",
+            "It replaces characterization",
+            "It determines the narrator’s point of view"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: settings like church, restaurant, thunderstorm carry values."
+        },
+        {
+          "q": "Weather or seasons in a setting may be",
+          "choices": [
+            "meaningless",
+            "always literal",
+            "symbolic, a plot device, or ironic",
+            "always the theme"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: is the season symbolic or ironic? is weather symbolic or a plot device?"
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "name": "Structure",
+      "priority": false,
+      "questions": [
+        {
+          "q": "In prose, structure is mainly",
+          "choices": [
+            "stanzas and line breaks",
+            "the narrator’s attitude",
+            "word choice",
+            "plot: the sequence of events in a narrative"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: in prose, structure = plot."
+        },
+        {
+          "q": "The effect of a flashback is to",
+          "choices": [
+            "fill in background and provide a memory that explains motivation",
+            "hint at future events",
+            "begin in the middle of action",
+            "imitate a character’s racing thoughts"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: flashback effect."
+        },
+        {
+          "q": "Foreshadowing",
+          "choices": [
+            "recounts an earlier event",
+            "hints at future events, building suspense and curiosity",
+            "begins with a dramatic event",
+            "reproduces a character’s thought process"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: foreshadowing effect."
+        },
+        {
+          "q": "Prolepsis (a “flash forward”) is",
+          "choices": [
+            "a hint that may never be fulfilled",
+            "a memory from earlier",
+            "an interjected scene that moves the narrative forward in time; the events are bound to happen",
+            "a group of poem lines"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: differs from foreshadowing: events will happen."
+        },
+        {
+          "q": "In medias res means",
+          "choices": [
+            "beginning with a character’s birth",
+            "ending with a twist",
+            "telling events out of order randomly",
+            "beginning in the midst of things, with earlier events told in flashbacks"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: Latin “in the midst of things.”"
+        },
+        {
+          "q": "Stream of consciousness is",
+          "choices": [
+            "an interior monologue that replicates thought, often nonlinear, jumbled, or repetitive",
+            "a chronological plot diagram",
+            "an objective report of what is seen",
+            "a scene told in the second person"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: it imitates how a character thinks."
+        },
+        {
+          "q": "Vonnegut’s “The Shape of Stories” says stories follow shapes based on",
+          "choices": [
+            "the number of chapters",
+            "the emotional highs and lows of the main character over time",
+            "the rhyme scheme",
+            "the author’s life"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: Vonnegut’s shapes."
+        },
+        {
+          "q": "In your notes, an “encounter” is",
+          "choices": [
+            "a single event",
+            "a story line within a chapter",
+            "a meeting between characters",
+            "a flash forward"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: episodes = single events, encounters = meetings, scenes = story lines in a chapter."
+        },
+        {
+          "q": "Dramatic (chronological) structure is",
+          "choices": [
+            "told in reverse",
+            "a single interior monologue",
+            "a series of unrelated scenes",
+            "told beginning to end with cause-and-effect relationships"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: Type 1 structure; plot diagram."
+        },
+        {
+          "q": "If the pursuing officer believes the framed man and helps him, the writer is",
+          "choices": [
+            "pushing against conventional expectations, creating interest and complexity",
+            "following the pattern exactly",
+            "removing all conflict",
+            "switching the narrator"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: Abdon and McFarlan example."
+        },
+        {
+          "q": "Skill 3C asks you to",
+          "choices": [
+            "identify a metaphor",
+            "explain the function of structure in a text, poetry or prose",
+            "define a vocabulary word",
+            "quote correctly"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: 3C: explain the function of structure."
+        }
+      ]
+    },
+    {
+      "id": "narration",
+      "name": "Narration and point of view",
+      "priority": false,
+      "questions": [
+        {
+          "q": "Which statement is true about the writer and narrator?",
+          "choices": [
+            "They are always the same person",
+            "The narrator is always the main character",
+            "They are NOT the same person",
+            "The writer is always omniscient"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: “The writer is NOT the same person as the narrator!”"
+        },
+        {
+          "q": "A first-person narrator is limited by",
+          "choices": [
+            "knowing all characters’ thoughts",
+            "being detached",
+            "using “you” throughout",
+            "personal bias, reliability, and their own experience"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: first-person limitations."
+        },
+        {
+          "q": "Second-person narration uses",
+          "choices": [
+            "“you,” and is rare because it cannot be maintained long",
+            "“I” and “me” only",
+            "an outside narrator who sees everything",
+            "only dialogue"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: second-person effects/limitations."
+        },
+        {
+          "q": "A third-person omniscient narrator",
+          "choices": [
+            "knows only one character",
+            "is outside the story and knows everything about all characters",
+            "can only report what is seen",
+            "uses “I”"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: omniscient definition."
+        },
+        {
+          "q": "A third-person limited narrator",
+          "choices": [
+            "knows all characters",
+            "reports only what can be seen or heard",
+            "is outside the story and knows everything about one character",
+            "is a character in the story"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: limited definition."
+        },
+        {
+          "q": "A third-person objective narrator",
+          "choices": [
+            "reveals every thought",
+            "speaks as “I”",
+            "addresses the reader as “you”",
+            "can only report what can be seen or heard, like lines in a play"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: objective definition."
+        },
+        {
+          "q": "Narrative distance is",
+          "choices": [
+            "the distance between the narrator and other elements such as characters, setting, and events",
+            "the length of a poem",
+            "the number of settings",
+            "the writer’s distance from the reader"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: narrative distance definition."
+        },
+        {
+          "q": "Which type of narrative distance describes the narrator’s emotional investment?",
+          "choices": [
+            "Physical",
+            "Emotional",
+            "Chronological",
+            "Relational"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: types: physical, chronological, relational, emotional, psychological."
+        },
+        {
+          "q": "Which Warburton sentence is the most remote and objective?",
+          "choices": [
+            "“Henry hated snowstorms.”",
+            "“God how he hated these damn snowstorms.”",
+            "“It was winter of the year 1853. A large man stepped out of a doorway.”",
+            "“Henry had never much cared for snowstorms.”"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: Level 1 is remote and objective; Level 4 melds narrator and character."
+        },
+        {
+          "q": "Chronological narrative distance refers to",
+          "choices": [
+            "how near the narrator stands",
+            "how the narrator feels",
+            "the narrator’s grip on reality",
+            "telling a story that has already happened"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: chronological distance."
+        },
+        {
+          "q": "A narrator who reveals what every character in the house is thinking is",
+          "choices": [
+            "third-person omniscient",
+            "first-person",
+            "third-person limited",
+            "third-person objective"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: omniscient knows all characters."
+        }
+      ]
+    },
+    {
+      "id": "diction",
+      "name": "Diction, imagery and motif",
+      "priority": false,
+      "questions": [
+        {
+          "q": "What is the correct way to talk about diction?",
+          "choices": [
+            "Say “The writer uses diction.”",
+            "Describe it, such as formal, informal, concrete, or colloquial",
+            "Say diction is the word count",
+            "Avoid mentioning it"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: never say “A writer uses diction.”"
+        },
+        {
+          "q": "Cacophonous diction is",
+          "choices": [
+            "pleasant sounding",
+            "scholarly",
+            "harsh sounding",
+            "a polite substitute"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: cacophonous = harsh sounding."
+        },
+        {
+          "q": "Euphemistic diction is",
+          "choices": [
+            "harsh sounding",
+            "scholarly",
+            "coarse",
+            "a polite substitute for something harsh"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: euphemistic = polite substitute."
+        },
+        {
+          "q": "Pretentious diction is",
+          "choices": [
+            "pompous",
+            "scholarly",
+            "plain and clear",
+            "coarse"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: pretentious = pompous; pedantic = scholarly."
+        },
+        {
+          "q": "In “The setting sun spread its colors across the sky,” the referent is",
+          "choices": [
+            "“setting sun”",
+            "“its”",
+            "“sky”",
+            "“colors”"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: antecedent = setting sun; referent = its."
+        },
+        {
+          "q": "Ambiguity with a referent arises when",
+          "choices": [
+            "the sentence is short",
+            "the word is a verb",
+            "it could refer to more than one antecedent or the antecedent is missing",
+            "the poem has a stanza break"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: antecedents and referents."
+        },
+        {
+          "q": "Alliteration is",
+          "choices": [
+            "a comparison with “like” or “as”",
+            "a recurring image",
+            "a reference to another work",
+            "repeated consonant sounds at the beginning of words close together"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: alliteration definition."
+        },
+        {
+          "q": "In the Hamlet example, the repeated “s” in “serpent… sting” does what?",
+          "choices": [
+            "Mimics a snake’s slithering and hissing",
+            "Shows the ghost is happy",
+            "Creates a stanza break",
+            "Signals a change of narrator"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: sound mimics meaning."
+        },
+        {
+          "q": "Gustatory imagery appeals to",
+          "choices": [
+            "smell",
+            "taste",
+            "touch",
+            "hearing"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: gustatory = taste."
+        },
+        {
+          "q": "Kinesthetic imagery appeals to",
+          "choices": [
+            "sight",
+            "smell",
+            "movement and bodily effort",
+            "intellect"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: kinesthetic = movement and bodily effort."
+        },
+        {
+          "q": "Which is something you should NEVER write about imagery?",
+          "choices": [
+            "That it contributes to mood",
+            "That it reveals character",
+            "That it appeals to specific senses",
+            "That it “paints a mental picture”"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: never write that imagery “paints a mental picture”; analyze mood, character, setting, and which senses."
+        },
+        {
+          "q": "A motif is",
+          "choices": [
+            "a unified pattern of recurring objects or images used to emphasize an idea",
+            "a group of poem lines",
+            "a comparison using like or as",
+            "an outside narrator"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: a motif is essentially a repeated image."
+        },
+        {
+          "q": "Which is true about repetition?",
+          "choices": [
+            "It must be adjacent",
+            "The repeated word need not be close together, and a synonym can count",
+            "It only occurs in poems",
+            "Synonyms never count"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: repetition notes."
+        }
+      ]
+    },
+    {
+      "id": "figurative",
+      "name": "Similes and metaphors",
+      "priority": false,
+      "questions": [
+        {
+          "q": "In “The boy hurried away like a frightened puppy,” the main subject is",
+          "choices": [
+            "the frightened puppy",
+            "hurried",
+            "the boy",
+            "away"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: main subject = thing compared; comparison subject = thing it’s compared to."
+        },
+        {
+          "q": "Similes are ___ while metaphors are ___.",
+          "choices": [
+            "implicit; explicit",
+            "long; short",
+            "modern; ancient",
+            "explicit; implicit"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: simile explicit; metaphor implicit."
+        },
+        {
+          "q": "“Juliet shines” is a metaphor that is",
+          "choices": [
+            "implied, because only one subject is named",
+            "explicit, because both are named",
+            "a simile",
+            "an allusion"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: two types: both named vs one named."
+        },
+        {
+          "q": "A metaphor that runs through a larger portion of the text is",
+          "choices": [
+            "a motif",
+            "an extended metaphor",
+            "a stanza",
+            "a simile"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: extended metaphor definition."
+        },
+        {
+          "q": "What does the metaphor “Juliet is the sun” suggest, given it is night at her window?",
+          "choices": [
+            "She is dangerous",
+            "She is distant from Romeo’s world",
+            "She represents light",
+            "She is a ghost"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: Juliet represents light."
+        },
+        {
+          "q": "Why does analyzing a simile require historical context?",
+          "choices": [
+            "Similes never change",
+            "Context is not allowed",
+            "Similes only appear in modern texts",
+            "A simile in a Shakespearean sonnet may mean something different now"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: historical context matters."
+        },
+        {
+          "q": "“Love is a rose” could emphasize thorns, petals, or color. This shows",
+          "choices": [
+            "the comparison subject may have several relevant characteristics",
+            "metaphors have no meaning",
+            "roses are the main subject",
+            "it is a simile"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: decide which characteristic is relevant."
+        }
+      ]
+    },
+    {
+      "id": "claims",
+      "name": "Claims and evidence",
+      "priority": false,
+      "questions": [
+        {
+          "q": "A strong claim",
+          "choices": [
+            "restates the prompt",
+            "specifies HOW a message is communicated and answers “so what?”",
+            "summarizes the plot",
+            "is a cliché"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: claims should be specific about HOW and answer SO WHAT."
+        },
+        {
+          "q": "Which is a weak claim?",
+          "choices": [
+            "An original idea from accumulated evidence",
+            "A big idea that needs defense",
+            "One that is factual or merely a summary",
+            "A claim stating what purpose an element serves"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: weak claims: vague, factual/summary, clichés, indefensible, repeat the prompt."
+        },
+        {
+          "q": "Which claim is strongest?",
+          "choices": [
+            "“The desire for independence makes people vulnerable to manipulation and danger.”",
+            "“The story is about a garden party.”",
+            "“Everyone should be careful.”",
+            "“Through the contrast between a familiar domestic setting and an unexpected threat, the narrative emphasizes the fragility of perceived safety.”"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: the second example specifies HOW and the message."
+        },
+        {
+          "q": "The order for building a claim is",
+          "choices": [
+            "evidence, then ideas, then claim",
+            "claim, then evidence",
+            "quote, then summary",
+            "title, then theme"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: evidence -> ideas -> claim."
+        },
+        {
+          "q": "Which sentence uses the literary present correctly?",
+          "choices": [
+            "“Pip believed his expectations mean…”",
+            "“Pip believes his expectations mean he is destined to be Estella’s husband.”",
+            "“Pip had believed he was destined…”",
+            "“Pip will have believed…”"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: use present tense when discussing literature."
+        },
+        {
+          "q": "When is past tense acceptable?",
+          "choices": [
+            "Never",
+            "For all dialogue",
+            "For the author, historical context, or plot details before the story begins",
+            "Only in poems"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: literary present exceptions."
+        },
+        {
+          "q": "Which is a weak way to introduce a quote?",
+          "choices": [
+            "Giving brief context and the speaker",
+            "Embedding the quote in your own sentence",
+            "Introducing in about one sentence",
+            "“Dickens states that:”"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: avoid using “that” to set up a quote."
+        },
+        {
+          "q": "A correct citation looks like",
+          "choices": [
+            "(Fitzgerald 7)",
+            "(Fitzgerald, p. 7)",
+            "(p.7 Fitzgerald)",
+            "(Fitzgerald; page 7)"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: author last name and page, no comma, no “p.”"
+        },
+        {
+          "q": "Which is a stronger way to lead out of a quote?",
+          "choices": [
+            "“This shows that…”",
+            "Use a verb such as “underscores” or “illustrates”",
+            "“In this quote…”",
+            "“This quote shows…”"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: avoid vague “this”; use stronger verbs."
+        },
+        {
+          "q": "Use the colon method when",
+          "choices": [
+            "the quote is a fragment",
+            "you want to avoid citing",
+            "the quote is a full sentence or would need too many brackets",
+            "the quote is not relevant"
+          ],
+          "answer": 2,
+          "explanation": "From your notes: colon vs embed methods."
+        },
+        {
+          "q": "Ellipses ( . . . ) and brackets [ ] are used to",
+          "choices": [
+            "mark dialogue",
+            "mark poetry stanzas",
+            "signal sarcasm",
+            "show omitted text and words you added or changed"
+          ],
+          "answer": 3,
+          "explanation": "From your notes: ellipses omit; brackets add/change."
+        },
+        {
+          "q": "When quoting dialogue inside a quote, use",
+          "choices": [
+            "double quotation marks around the whole quote and single marks around the dialogue",
+            "no quotation marks",
+            "single marks everywhere",
+            "only italics"
+          ],
+          "answer": 0,
+          "explanation": "From your notes: quoting dialogue rule."
+        },
+        {
+          "q": "Good evidence",
+          "choices": [
+            "is any quote from the page",
+            "links back to the claim and illustrates, clarifies, amplifies, or qualifies a point",
+            "avoids literary elements",
+            "is dropped in without context"
+          ],
+          "answer": 1,
+          "explanation": "From your notes: right evidence."
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "deck": "Literary terms",
+      "term": "Allegory",
+      "definition": "A story, poem, or picture in which characters, events, and settings symbolically stand for deeper ideas, often moral or political ones.",
+      "example": "A tale in which characters named Greed, Mercy, and Justice travel together to teach a moral."
+    },
+    {
+      "deck": "Literary terms",
+      "term": "Allusion",
+      "definition": "A brief, indirect reference to a person, place, event, or work outside the text, which assumes the reader will recognize it.",
+      "example": "“He was a real Scrooge about tipping.”"
+    },
+    {
+      "deck": "Literary terms",
+      "term": "Dramatic irony",
+      "definition": "When the audience or reader knows something that a character does not.",
+      "example": "Readers know the cup is poisoned, but the character drinks anyway."
+    },
+    {
+      "deck": "Literary terms",
+      "term": "Metaphor",
+      "definition": "A comparison of two seemingly unrelated things made without “like” or “as”; it implies the comparison, often with a “to be” verb.",
+      "example": "“That book was a roller-coaster ride.”"
+    },
+    {
+      "deck": "Literary terms",
+      "term": "Point of view",
+      "definition": "The perspective from which a story or poem is told: who is narrating and how much that narrator knows (first, second, third-person omniscient, limited, or objective).",
+      "example": "“I walked to the door, my hands shaking” is first-person point of view."
+    },
+    {
+      "deck": "Literary terms",
+      "term": "Sensory imagery",
+      "definition": "Language that appeals to the senses (sight, hearing, touch, taste, smell, and sometimes movement).",
+      "example": "“the sharp tang of lemon on her tongue”"
+    },
+    {
+      "deck": "Literary terms",
+      "term": "Simile",
+      "definition": "A comparison of two different things using “like” or “as”; it is explicit.",
+      "example": "“The boy hurried away like a frightened puppy.”"
+    },
+    {
+      "deck": "Literary terms",
+      "term": "Stanza",
+      "definition": "A group of lines in a poem set off from other lines by a space; roughly a paragraph of a poem.",
+      "example": "A four-line stanza is called a quatrain."
+    },
+    {
+      "deck": "Literary terms",
+      "term": "Theme",
+      "definition": "The central idea or message about life or human nature that a work conveys; a statement about the subject, not just a topic or plot summary.",
+      "example": "Pride can blind people to their own faults."
+    },
+    {
+      "deck": "Literary terms",
+      "term": "Tone",
+      "definition": "The author’s or speaker’s attitude toward the subject, revealed through word choice (connotation), details, and style.",
+      "example": "A flippant tone treats a serious matter lightly."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Audacious",
+      "definition": "Boldly daring and willing to take risks; sometimes shamelessly bold.",
+      "example": "The audacious climber attempted the cliff without ropes."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Apathetic",
+      "definition": "Showing no interest, enthusiasm, or concern.",
+      "example": "He was apathetic about the election and didn’t bother to vote."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Clandestine",
+      "definition": "Kept secret or done secretively, often because it is not allowed.",
+      "example": "They held clandestine meetings after midnight."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Despairing",
+      "definition": "Having lost all hope.",
+      "example": "The despairing sailors watched the last ship sail past."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Didactic",
+      "definition": "Intended to teach or instruct, often with a moral lesson.",
+      "example": "The fable ends with a didactic moral."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Flippant",
+      "definition": "Not showing proper seriousness; casually dismissive or lighthearted about serious matters.",
+      "example": "She gave a flippant answer to a serious question."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Imperious",
+      "definition": "Arrogant and domineering; commanding.",
+      "example": "The imperious queen waved the servants away."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Insidious",
+      "definition": "Proceeding gradually and subtly but with harmful effects; treacherous.",
+      "example": "The insidious rumor slowly poisoned his reputation."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Patronizing",
+      "definition": "Treating someone as less intelligent or capable; condescending.",
+      "example": "“Don’t worry, sweetie, this is too hard for you,” he said in a patronizing tone."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Petulant",
+      "definition": "Childishly sulky or bad-tempered over small annoyances.",
+      "example": "The petulant boy crossed his arms and pouted."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Poignant",
+      "definition": "Evoking a keen feeling of sadness or sympathy; deeply moving.",
+      "example": "The poignant letter made everyone cry."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Remorse",
+      "definition": "Deep regret or guilt over a wrong one has done.",
+      "example": "He felt remorse for lying to his friend."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Somber",
+      "definition": "Dark, gloomy, and serious in mood.",
+      "example": "A somber crowd gathered at the memorial."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Sullen",
+      "definition": "Bad-tempered, silent, and resentful.",
+      "example": "The sullen teen answered every question with a shrug."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Surreptitious",
+      "definition": "Done secretly or stealthily so as not to be noticed.",
+      "example": "She cast a surreptitious glance at his answers."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Unassailable",
+      "definition": "Unable to be attacked, questioned, or defeated.",
+      "example": "Her alibi was unassailable."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Vibrant",
+      "definition": "Full of energy and life; bright and lively.",
+      "example": "The vibrant market buzzed with color."
+    },
+    {
+      "deck": "Vocabulary",
+      "term": "Vicarious",
+      "definition": "Experienced through another person’s actions or feelings rather than firsthand.",
+      "example": "She felt vicarious joy watching her sister win."
+    }
+  ],
+  "passages": [
+    {
+      "title": "Porch Light",
+      "type": "poem",
+      "note": "Practice written for you; not from your class notes.",
+      "text": "The porch light hums its yellow song,\na moth-drawn halo in the dark,\nwhile I, who swore I’d stay away,\nstand counting every shingle’s mark.\n\nThe screen door sighs like Grandpa did\nwhen asked if he was tired, or ill.\n“Just old,” he’d say, and wave us in\nto coffee strong and chairs sat still.\n\nNow cold rain starts to fall again\non boots I should have wiped before.\nI knock. The light hums on. I wait,\nhalf hoping no one comes to the door.",
+      "questions": [
+        {
+          "q": "Which best describes the speaker’s tone?",
+          "choices": [
+            "Flippant and carefree",
+            "Imperious and angry",
+            "Wistful and uneasy",
+            "Apathetic and bored"
+          ],
+          "answer": 2,
+          "explanation": "The speaker longs for the past yet hesitates; “swore I’d stay away” and “half hoping no one comes” show unease."
+        },
+        {
+          "q": "“The screen door sighs like Grandpa did” is best described as a",
+          "choices": [
+            "allusion",
+            "allegory",
+            "dramatic irony",
+            "simile"
+          ],
+          "answer": 3,
+          "explanation": "It compares the door to Grandpa using “like,” and gives the door a human sigh."
+        },
+        {
+          "q": "The phrase “yellow song” in line 1 combines which senses?",
+          "choices": [
+            "Visual and auditory",
+            "Tactile and gustatory",
+            "Olfactory and kinesthetic",
+            "Gustatory and abstract"
+          ],
+          "answer": 0,
+          "explanation": "Yellow is sight; song/hums is hearing."
+        },
+        {
+          "q": "Which best describes the speaker’s situation in the final stanza?",
+          "choices": [
+            "He enters confidently",
+            "He hesitates at the door, mixing longing with reluctance",
+            "He argues with Grandpa",
+            "He has forgotten the house"
+          ],
+          "answer": 1,
+          "explanation": "He knocks, waits, and half hopes no one answers."
+        }
+      ]
+    },
+    {
+      "title": "The Keeper",
+      "type": "poem",
+      "note": "Practice written for you; not from your class notes.",
+      "text": "The lighthouse keeper polishes the lens,\na glass moon he has tended thirty years.\n“Ships need me,” he tells the gulls, the stairs, the dark,\nthough no ship has passed since the harbor closed.\n\nEach night he climbs, a pilgrim to his own faith,\nand sweeps a beam across the empty sea.\nThe water answers only with its hush\nand, far off, the silver shrug of waves.",
+      "questions": [
+        {
+          "q": "“a glass moon” is an example of a",
+          "choices": [
+            "simile",
+            "stanza",
+            "metaphor",
+            "allusion"
+          ],
+          "answer": 2,
+          "explanation": "It compares the lens to the moon without like or as."
+        },
+        {
+          "q": "The last line of the first stanza most directly",
+          "choices": [
+            "introduces a flashback",
+            "shifts to a new speaker",
+            "states the poem’s rhyme scheme",
+            "reveals a contrast between the keeper’s sense of purpose and reality"
+          ],
+          "answer": 3,
+          "explanation": "He says ships need him, but none has passed since the harbor closed."
+        },
+        {
+          "q": "Which best describes the poem’s tone?",
+          "choices": [
+            "Poignant, with quiet sympathy for the keeper",
+            "Flippant and mocking",
+            "Sullen and resentful",
+            "Audacious and defiant"
+          ],
+          "answer": 0,
+          "explanation": "The details are gently sad and sympathetic."
+        },
+        {
+          "q": "The point of view is best described as",
+          "choices": [
+            "first person",
+            "third person, an outside speaker observing the keeper",
+            "second person",
+            "stream of consciousness"
+          ],
+          "answer": 1,
+          "explanation": "The speaker says “he,” not “I.”"
+        }
+      ]
+    },
+    {
+      "title": "The Wedding Cake",
+      "type": "prose",
+      "note": "Practice written for you; not from your class notes.",
+      "text": "Aunt Marla announced at dinner that she had decided to forgive me for the incident with the wedding cake, which was generous, since I hadn’t asked. I smiled the way you smile at a dentist and passed the potatoes. “It was an accident,” I said, though I could still feel the frosting between my fingers, cold and sweet, and the small, shameful thrill of the moment before it fell. Nobody laughed. Across the table, my brother stared at his plate as if the green beans might bail him out. I reached for my water glass and found my hand was shaking, which was odd, because I’d decided hours ago that none of this mattered.",
+      "questions": [
+        {
+          "q": "The point of view is",
+          "choices": [
+            "second person",
+            "third-person omniscient",
+            "first person",
+            "third-person objective"
+          ],
+          "answer": 2,
+          "explanation": "“I,” “me,” and “my.”"
+        },
+        {
+          "q": "The narrator’s shaking hand, set against “none of this mattered,” suggests",
+          "choices": [
+            "a change of setting",
+            "a flashback",
+            "an allusion to another work",
+            "a contradiction between claimed indifference and real feeling"
+          ],
+          "answer": 3,
+          "explanation": "What the narrator says clashes with what the body does, which shows complexity."
+        },
+        {
+          "q": "The tone of the opening sentence is best described as",
+          "choices": [
+            "flippant",
+            "despairing",
+            "somber",
+            "imperious"
+          ],
+          "answer": 0,
+          "explanation": "“Which was generous, since I hadn’t asked” is wry and light about a tense situation."
+        },
+        {
+          "q": "“the frosting between my fingers, cold and sweet” appeals to",
+          "choices": [
+            "visual and auditory",
+            "tactile and gustatory imagery",
+            "olfactory and kinesthetic",
+            "auditory and abstract"
+          ],
+          "answer": 1,
+          "explanation": "Cold = touch; sweet = taste."
+        }
+      ]
+    },
+    {
+      "title": "The New Foreman",
+      "type": "prose",
+      "note": "Practice written for you; not from your class notes.",
+      "text": "The morning the new foreman arrived, the mill fell quiet in a way Odessa had never heard. He walked the length of the floor with his hands clasped behind him, glancing at the looms the way a man glances at a debt. “These machines are filthy,” he said, to no one and to everyone, and the women lowered their eyes. Odessa kept her shuttle moving. Thirty years she had worked this floor, and she knew the looms the way she knew her own pulse. She thought of the letter folded in her apron pocket, and of the sharp, oily smell of the machines, which she would soon be sorry to lose. Outside, the first snow had begun to fall.",
+      "questions": [
+        {
+          "q": "The narration is best described as",
+          "choices": [
+            "first person",
+            "third-person omniscient",
+            "third-person limited, focused on Odessa",
+            "third-person objective"
+          ],
+          "answer": 2,
+          "explanation": "We learn only Odessa’s thoughts (the letter, her sorrow)."
+        },
+        {
+          "q": "The simile “the way a man glances at a debt” suggests the foreman sees the looms as",
+          "choices": [
+            "a source of joy",
+            "a family heirloom",
+            "a mystery to solve",
+            "a burden or obligation he disapproves of"
+          ],
+          "answer": 3,
+          "explanation": "A debt is something owed and resented."
+        },
+        {
+          "q": "“Odessa kept her shuttle moving” while the others lowered their eyes is",
+          "choices": [
+            "indirect characterization through action",
+            "direct characterization",
+            "characterization through looks",
+            "an allusion"
+          ],
+          "answer": 0,
+          "explanation": "Her action shows steadiness or quiet defiance without telling."
+        },
+        {
+          "q": "The final sentence about the first snow most likely",
+          "choices": [
+            "introduces a flashback",
+            "adds a cold mood and hints at an approaching change",
+            "states the theme directly",
+            "describes Odessa’s appearance"
+          ],
+          "answer": 1,
+          "explanation": "Weather and season can be symbolic; with the letter, it hints at an ending."
+        },
+        {
+          "q": "The foreman’s manner is best described as",
+          "choices": [
+            "apathetic",
+            "vibrant",
+            "imperious",
+            "despairing"
+          ],
+          "answer": 2,
+          "explanation": "He gives orders and condemns the machines in an arrogant, domineering way."
+        }
+      ]
+    }
+  ],
+  "tips": [
+    "The writer is NOT the same person as the narrator or speaker.",
+    "Never say “A writer uses diction.” Describe it: formal or informal, concrete or abstract, colloquial, didactic, euphemistic, and so on.",
+    "Never write that imagery “paints a mental picture” or “lets the reader see something.” Name the senses and explain how the image shapes mood, character, or setting.",
+    "The connotation of a writer’s word choice reveals the speaker’s or narrator’s attitude, which is the tone.",
+    "Direct characterization (the author just tells you) is the weakest way to reveal a character; look for indirect clues with S.T.E.A.L.",
+    "A simile uses like or as and is explicit; a metaphor implies the comparison and is more subtle.",
+    "For a pronoun or vague word (the referent), find the antecedent that gives it meaning; it is ambiguous if it could point to more than one.",
+    "Always use the literary present when discussing literature; use past tense only for the author, historical context, or events before the story begins.",
+    "A claim must say HOW a message is communicated and answer “so what?” A summary is not a claim.",
+    "Lead out of evidence with strong verbs (underscores, illustrates, conveys), not “This shows that.”",
+    "The exam has 40 multiple-choice questions over 4 passages (2 poems, 2 prose), 1 point each.",
+    "For the 10 literary terms and 18 vocabulary words, your study guide points you to literarydevices.net; definitions here are standard ones, not from your notes."
+  ]
+}

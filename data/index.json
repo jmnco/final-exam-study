@@ -1,0 +1,29 @@
+{
+  "classes": [
+    {
+      "id": "ap-lit",
+      "file": "ap-lit.json",
+      "name": "AP Literature & Composition"
+    },
+    {
+      "id": "class-2",
+      "file": "class-2.json",
+      "name": "Class 2"
+    },
+    {
+      "id": "class-3",
+      "file": "class-3.json",
+      "name": "Class 3"
+    },
+    {
+      "id": "class-4",
+      "file": "class-4.json",
+      "name": "Class 4"
+    },
+    {
+      "id": "class-5",
+      "file": "class-5.json",
+      "name": "Class 5"
+    }
+  ]
+}
