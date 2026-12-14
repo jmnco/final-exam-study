@@ -1,2 +1,53 @@
-# final-exam-study
-Interactive study site for final exams: a tab per class with Kahoot-style quizzes and flashcards.
+# Final Exam Study
+
+Live site: [https://jmnco.github.io/final-exam-study/](https://jmnco.github.io/final-exam-study/)
+
+One tab per class. Each class can have a Kahoot-style quiz, flashcards, practice passages, and test tips. AP Literature & Composition is filled in. Class 2 through Class 5 are open slots.
+
+Scores, card marks, and edits stay in the browser until you publish them.
+
+## Add a class
+
+Any of these work. The class file uses the same shape as `data/classes/ap-lit.json`: `class`, `about`, `topics`, `flashcards`, `passages`, and `tips`.
+
+**On the site**
+
+1. Open the class tab, or choose Edit and add a class.
+2. Rename the tab in the class name field.
+3. Add topics, questions, flashcards, passages, and tips. Incomplete questions stay saved but stay out of the quiz until they have text, four choices, a correct choice, and an explanation.
+4. Or drop a JSON file onto the open slot or the Edit page.
+5. Publish to GitHub when the live site should match. See [EDITING.md](EDITING.md).
+
+**In the repo**
+
+1. Add `data/classes/your-class.json`.
+2. Add a row to `data/index.json`:
+
+```json
+{ "id": "biology", "file": "biology.json", "name": "Biology" }
+```
+
+3. Commit both files to `main`. GitHub Pages rebuilds from that push.
+
+A topic with `"priority": true` shows an **On the study guide** badge. Leave out a section, or use an empty array, and that part of the tab hides.
+
+## Run it locally
+
+```bash
+npm install
+npm test
+npm run dev
+```
+
+Open http://localhost:5173/final-exam-study/
+
+```bash
+npm run build
+npm run preview
+```
+
+The production build uses the base path `/final-exam-study/`, which matches the project site above.
+
+## GitHub Pages
+
+The workflow in `.github/workflows/pages.yml` deploys `main` with GitHub Actions. In the repository settings, Pages → Build and deployment → Source must be **GitHub Actions**. After the first successful run, the site is at the link above.

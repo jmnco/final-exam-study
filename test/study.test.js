@@ -1,0 +1,189 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import test from "node:test";
+import { contentFiles, deletionPaths, treeEntries } from "../src/github.js";
+import {
+  answerIndex,
+  applyClassBind,
+  applyFinishedQuiz,
+  buildPool,
+  cardErrors,
+  dealQuestion,
+  detectImport,
+  ensureCollections,
+  isPlaceholder,
+  isValidQuestion,
+  makeItems,
+  passageQuestionCount,
+  questionErrors,
+  sectionFlags,
+  slugify,
+  speedPoints,
+  takeCount,
+  uniqueId,
+} from "../src/logic.js";
+
+const raw = readFileSync(new URL("../data/classes/ap-lit.json", import.meta.url), "utf8");
+const apLit = JSON.parse(raw);
+
+function mulberry32(seed) {
+  return function rng() {
+    seed |= 0;
+    seed = (seed + 0x6d2b79f5) | 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+test("AP Lit file matches the study set and is not rewritten", () => {
+  assert.equal(apLit.class, "AP Literature & Composition");
+  assert.equal(apLit.topics.length, 10);
+  assert.equal(apLit.topics.reduce((sum, topic) => sum + topic.questions.length, 0), 130);
+  assert.equal(apLit.flashcards.length, 28);
+  assert.equal(apLit.passages.length, 4);
+  assert.equal(apLit.passages.reduce((sum, passage) => sum + passage.questions.length, 0), 17);
+  assert.equal(apLit.tips.length, 12);
+  assert.deepEqual(
+    apLit.topics.filter((topic) => topic.priority).map((topic) => topic.id),
+    ["terms", "vocab"],
+  );
+  assert.equal(apLit.topics[0].questions[0].choices[2], "A comparison that uses “like” or “as”");
+  assert.equal(apLit.topics[0].questions[0].answer, 0);
+  for (const topic of apLit.topics) {
+    for (const question of topic.questions) assert.deepEqual(questionErrors(question), []);
+  }
+  assert.ok(apLit.passages[0].text.includes("\n"));
+  assert.match(apLit.passages[0].text, /porch light/i);
+  for (const passage of apLit.passages) {
+    for (const question of passage.questions) assert.deepEqual(questionErrors(question), []);
+  }
+  for (const card of apLit.flashcards) assert.deepEqual(cardErrors(card), []);
+  const flags = sectionFlags(apLit);
+  assert.deepEqual(flags, { quiz: true, cards: true, passages: true, tips: true });
+  assert.equal(isPlaceholder(apLit), false);
+});
+
+test("ensureCollections does not dirty the published AP Lit file", () => {
+  const copy = structuredClone(apLit);
+  ensureCollections(copy);
+  assert.deepEqual(copy, apLit);
+});
+
+test("empty classes are placeholders and hide every section", () => {
+  const empty = JSON.parse(readFileSync(new URL("../data/classes/class-2.json", import.meta.url), "utf8"));
+  assert.equal(empty.class, "Class 2");
+  assert.equal(isPlaceholder(empty), true);
+  assert.deepEqual(sectionFlags(empty), { quiz: false, cards: false, passages: false, tips: false });
+});
+
+test("answer order is shuffled without losing the correct choice", () => {
+  const positions = new Set();
+  const question = apLit.topics[0].questions[0];
+  for (let seed = 1; seed <= 30; seed += 1) {
+    const dealt = dealQuestion(question, mulberry32(seed));
+    assert.equal(dealt.choices[dealt.answerAt].text, question.choices[question.answer]);
+    assert.equal(dealt.choices.length, 4);
+    positions.add(dealt.answerAt);
+    assert.deepEqual(question.choices, apLit.topics[0].questions[0].choices);
+  }
+  assert.ok(positions.size > 1);
+});
+
+test("quiz pool keeps original choice order", () => {
+  const pool = buildPool(apLit, ["terms", "vocab"]);
+  assert.equal(pool.length, 47);
+  const snapshot = pool[0].choices.slice();
+  const items = makeItems(pool, mulberry32(4));
+  assert.deepEqual(pool[0].choices, snapshot);
+  assert.equal(items.length, pool.length);
+  for (const item of items) {
+    assert.equal(item.dealt.choices[item.dealt.answerAt].text, item.original.choices[item.original.answer]);
+  }
+});
+
+test("speed points reward faster answers", () => {
+  assert.equal(speedPoints(20000, 20000), 1000);
+  assert.equal(speedPoints(10000, 20000), 750);
+  assert.equal(speedPoints(0, 20000), 500);
+  assert.equal(takeCount(12, "all"), 12);
+  assert.equal(takeCount(12, 20), 12);
+  assert.equal(takeCount(12, 5), 5);
+});
+
+test("best topic score updates only when the result is better", () => {
+  const first = applyFinishedQuiz({}, [
+    { original: { topicId: "terms" }, correct: true, points: 800 },
+    { original: { topicId: "terms" }, correct: false, points: 0 },
+  ]);
+  assert.equal(first.terms.seen, 2);
+  assert.equal(first.terms.correct, 1);
+  assert.equal(first.terms.bestCorrect, 1);
+  assert.equal(first.terms.bestTotal, 2);
+  const worse = applyFinishedQuiz(first, [
+    { original: { topicId: "terms" }, correct: false, points: 0 },
+  ]);
+  assert.equal(worse.terms.bestTotal, 2);
+  assert.equal(worse.terms.seen, 3);
+  const better = applyFinishedQuiz(worse, [
+    { original: { topicId: "terms" }, correct: true, points: 1000 },
+  ]);
+  assert.equal(better.terms.bestCorrect, 1);
+  assert.equal(better.terms.bestTotal, 1);
+  assert.equal(better.terms.bestPoints, 1000);
+  const original = structuredClone(first);
+  applyFinishedQuiz(first, []);
+  assert.deepEqual(first, original);
+});
+
+test("editing a choice does not rewrite the other questions", () => {
+  const data = structuredClone(apLit);
+  const entry = { id: "ap-lit", file: "ap-lit.json", name: data.class };
+  const before = data.topics[0].questions[1].q;
+  assert.equal(applyClassBind(data, entry, "topic.0.question.0.choice.2", "A comparison that uses “like” or “as”"), true);
+  assert.equal(data.topics[0].questions[0].choices[2], "A comparison that uses “like” or “as”");
+  assert.equal(data.topics[0].questions[1].q, before);
+  applyClassBind(data, entry, "name", "Lit");
+  assert.equal(data.class, "Lit");
+  assert.equal(entry.name, "Lit");
+  applyClassBind(data, entry, "topic.0.priority", false);
+  assert.equal(data.topics[0].priority, false);
+  applyClassBind(data, entry, "topic.0.question.0.answer", 2);
+  assert.equal(data.topics[0].questions[0].answer, 2);
+  assert.equal(answerIndex(data.topics[0].questions[0]), 2);
+  assert.equal(isValidQuestion(data.topics[0].questions[0]), true);
+});
+
+test("publish files keep question text and can delete removed classes", () => {
+  const working = {
+    index: {
+      classes: [
+        { id: "ap-lit", file: "ap-lit.json", name: apLit.class },
+        { id: "class-2", file: "class-2.json", name: "Class 2" },
+      ],
+    },
+    classes: {
+      "ap-lit": apLit,
+      "class-2": { class: "Class 2", about: "", topics: [], flashcards: [], passages: [], tips: [] },
+    },
+  };
+  const files = contentFiles(working);
+  assert.deepEqual(files.map((file) => file.path), ["data/index.json", "data/classes/ap-lit.json", "data/classes/class-2.json"]);
+  const again = JSON.parse(files[1].text);
+  assert.equal(again.topics[0].questions[0].choices[2], apLit.topics[0].questions[0].choices[2]);
+  assert.equal(again.topics[0].questions[0].explanation, apLit.topics[0].questions[0].explanation);
+  const removed = deletionPaths(["ap-lit.json", "class-2.json", "old-class.json"], files);
+  assert.deepEqual(removed, ["data/classes/old-class.json"]);
+  const tree = treeEntries(files, removed);
+  assert.equal(tree.at(-1).sha, null);
+  assert.equal(tree[0].content.includes("AP Literature"), true);
+});
+
+test("import detection and ids", () => {
+  assert.equal(detectImport(apLit).type, "class");
+  assert.equal(detectImport({ classes: [{ id: "bio", data: { class: "Bio" } }] }).type, "bundle");
+  assert.equal(detectImport({ nope: true }).type, "unknown");
+  assert.equal(slugify("Café Notes"), "cafe-notes");
+  assert.equal(uniqueId(["class-2", "class-3"], "class-2"), "class-2-2");
+  assert.equal(passageQuestionCount(apLit.passages[0]), 4);
+});
