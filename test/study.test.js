@@ -20,6 +20,8 @@ import {
   sectionFlags,
   slugify,
   speedPoints,
+  focusTopic,
+  quizTimerSetting,
   splitSource,
   takeCount,
   uniqueId,
@@ -73,10 +75,32 @@ test("ensureCollections does not dirty the published AP Lit file", () => {
 });
 
 test("empty classes are placeholders and hide every section", () => {
-  const empty = JSON.parse(readFileSync(new URL("../data/classes/class-5.json", import.meta.url), "utf8"));
-  assert.equal(empty.class, "Class 5");
+  const empty = { class: "Open slot", about: "", topics: [], flashcards: [], passages: [], tips: [] };
   assert.equal(isPlaceholder(empty), true);
   assert.deepEqual(sectionFlags(empty), { quiz: false, cards: false, passages: false, tips: false });
+});
+
+test("ap psychology fills class 5", () => {
+  const index = JSON.parse(readFileSync(new URL("../data/index.json", import.meta.url), "utf8"));
+  const entry = index.classes.find((item) => item.id === "class-5");
+  assert.equal(entry.name, "AP Psychology");
+  assert.equal(entry.short, "Psych");
+  assert.equal(entry.file, "class-5.json");
+  assert.equal(entry.accent, "#6b3f6e");
+  const psych = JSON.parse(readFileSync(new URL("../data/classes/class-5.json", import.meta.url), "utf8"));
+  assert.equal(psych.class, "AP Psychology");
+  assert.equal(psych.mode, undefined);
+  assert.equal(psych.topics.reduce((sum, topic) => sum + topic.questions.length, 0), 170);
+  assert.equal(psych.flashcards.length, 93);
+  assert.equal(new Set(psych.flashcards.map((card) => card.deck)).size, 8);
+  assert.equal(psych.practiceSheets.length, 9);
+  assert.equal(psych.formulas.length, 7);
+  assert.equal(psych.tips.length, 11);
+  assert.deepEqual(psych.passages, []);
+  assert.equal(isPlaceholder(psych), false);
+  assert.equal(sectionFlags(psych).quiz, true);
+  assert.equal(sectionFlags(psych).cards, true);
+  assert.equal(sectionFlags(psych).passages, false);
 });
 
 test("forensics and physics fill two tabs and hide empty passages", () => {
@@ -228,6 +252,25 @@ test("publish files keep question text and can delete removed classes", () => {
   const tree = treeEntries(files, removed);
   assert.equal(tree.at(-1).sha, null);
   assert.equal(tree[0].content.includes("AP Literature"), true);
+});
+
+test("quiz timer defaults to off and only keeps the four settings", () => {
+  assert.equal(quizTimerSetting(undefined), "off");
+  assert.equal(quizTimerSetting("off"), "off");
+  assert.equal(quizTimerSetting(45), "off");
+  assert.equal(quizTimerSetting(30), 30);
+  assert.equal(quizTimerSetting("20"), 20);
+  assert.equal(quizTimerSetting(10), 10);
+});
+
+test("study focus uses the weakest quizzed topic, then a priority topic", () => {
+  const topics = [
+    { id: "a", name: "Terms", priority: true, questions: apLit.topics[0].questions },
+    { id: "b", name: "Devices", priority: false, questions: apLit.topics[0].questions },
+  ];
+  assert.equal(focusTopic(topics, {}).id, "a");
+  assert.equal(focusTopic(topics, { a: { seen: 4, correct: 4 }, b: { seen: 4, correct: 1 } }).id, "b");
+  assert.equal(focusTopic(topics, { a: { seen: 2, correct: 2 }, b: { seen: 2, correct: 2 } }).id, "a");
 });
 
 test("import detection and ids", () => {

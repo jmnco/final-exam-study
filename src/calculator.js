@@ -1,5 +1,5 @@
 import { requestRender } from "./bus.js";
-import { esc, gradeNumeric } from "./logic.js";
+import { esc, gradeNumeric, setWorkUntimed, workUntimed } from "./logic.js";
 import { store } from "./store.js";
 
 const bestKey = (classId, setId) => `final-exam-study:calc:${classId}:${setId}`;
@@ -27,7 +27,7 @@ function clock(ms) {
 }
 
 function paint() {
-  if (!run || run.phase === "end" || run.paused) return;
+  if (!run || run.untimed || run.phase === "end" || run.paused) return;
   const node = document.querySelector(".js-calc-timer");
   if (!node) return;
   const left = Math.max(0, run.remaining - (performance.now() - run.started));
@@ -70,7 +70,7 @@ function finish(timedOut) {
 }
 
 export function afterRender() {
-  if (!run || run.phase === "end") return;
+  if (!run || run.untimed || run.phase !== "play") return;
   if (!document.querySelector(".js-calc-timer")) {
     clearInterval(run.timer);
     return;
@@ -96,13 +96,28 @@ function start(classId, set, questions) {
     remaining: Math.max(1, questions.length) * 3 * 60 * 1000,
     started: performance.now(),
     paused: false,
+    untimed: workUntimed(),
     timer: null,
   };
-  run.timer = setInterval(paint, 250);
+  if (!run.untimed) run.timer = setInterval(paint, 250);
   requestRender({ resetScroll: true });
 }
 
 export function handleAction(action, el) {
+  if (action === "set-work-untimed") {
+    setWorkUntimed(el.checked);
+    if (run) {
+      run.untimed = el.checked;
+      clearInterval(run.timer);
+      run.timer = null;
+      if (!run.untimed && run.phase === "play" && !run.paused) {
+        run.started = performance.now();
+        run.timer = setInterval(paint, 250);
+      }
+    }
+    requestRender({ keepScroll: true });
+    return true;
+  }
   if (action === "start-mock") {
     const data = store.classData(el.dataset.class);
     const set = data?.calculator?.sets?.find((item) => item.id === el.dataset.set);
@@ -112,6 +127,11 @@ export function handleAction(action, el) {
   }
   if (!run) return false;
   if (action === "calc-pause") {
+    if (run.untimed) {
+      run.paused = !run.paused;
+      requestRender({ keepScroll: true });
+      return true;
+    }
     if (run.paused) {
       run.paused = false;
       run.started = performance.now();
@@ -196,25 +216,25 @@ export function renderCalculatorHome(classId, data) {
     <section>
       <h2>Calculator section</h2>
       <p>${esc(calc.intro || "")}</p>
-      <details class="routine" open>
+      <details class="routine">
         <summary>Routine</summary>
         <ol>${(calc.method || []).map((step) => `<li>${esc(step)}</li>`).join("")}</ol>
       </details>
-      <div class="sheet-grid">
+      <label class="check"><input type="checkbox" data-action="set-work-untimed" ${workUntimed() ? "checked" : ""} /> Untimed</label>
+      <ul class="line-list">
         ${(calc.sets || [])
           .map((set, index) => {
             const best = readBest(classId, set.id);
             return `
-            <article class="sheet-card">
-              <p class="eyebrow">Mock ${index + 1}</p>
-              <h3>${esc(set.name)}</h3>
-              <p>${set.questions.length} questions · 15:00</p>
-              <p>${best ? `Best ${best.correct}/${best.total}` : "No score yet"}</p>
-              <button type="button" class="btn primary" data-action="start-mock" data-class="${esc(classId)}" data-set="${esc(set.id)}">Start</button>
-            </article>`;
+            <li>
+              <button type="button" class="line-btn" data-action="start-mock" data-class="${esc(classId)}" data-set="${esc(set.id)}">
+                <span>${esc(set.name)}</span>
+                <span class="chip-count">${set.questions.length} questions${best ? ` · Best ${best.correct}/${best.total}` : ""}</span>
+              </button>
+            </li>`;
           })
           .join("")}
-      </div>
+      </ul>
     </section>
   `;
 }
@@ -274,8 +294,9 @@ export function renderMock(data) {
         <ol>${(calc?.method || []).map((step) => `<li>${esc(step)}</li>`).join("")}</ol>
       </details>
       <div class="timer-row">
-        <p>Time left <strong class="js-calc-timer">${clock(run.remaining)}</strong></p>
+        ${run.untimed ? `<p>Untimed</p>` : `<p>Time left <strong class="js-calc-timer">${clock(run.remaining)}</strong></p>`}
         <button type="button" class="btn" data-action="calc-pause">${run.paused ? "Resume" : "Pause"}</button>
+        <label class="check"><input type="checkbox" data-action="set-work-untimed" ${run.untimed ? "checked" : ""} /> Untimed</label>
         <label class="check"><input type="checkbox" data-action="calc-check-each" ${run.checkEach ? "checked" : ""} /> Check as I go</label>
       </div>
       <p class="dots" aria-label="Question progress">

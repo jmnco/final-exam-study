@@ -31,8 +31,9 @@
     {
       "id": "class-5",
       "file": "class-5.json",
-      "name": "Class 5",
-      "short": "Class 5"
+      "name": "AP Psychology",
+      "short": "Psych",
+      "accent": "#6b3f6e"
     }
   ]
 }

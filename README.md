@@ -2,7 +2,7 @@
 
 Live site: [https://jmnco.github.io/final-exam-study/](https://jmnco.github.io/final-exam-study/)
 
-One tab per class. AP Literature, Forensics, AP Physics 1, and AP Calculus AB are filled in. Class 5 is an open slot. Calculus opens on practice sheets and adds a calculator section; Physics adds practice sheets and a formula sheet. Empty sections stay hidden.
+One tab per class. AP Literature, Forensics, AP Physics 1, AP Calculus AB, and AP Psychology are filled in. Each course opens on a short overview. Quizzes default to no timer (Off, or 30, 20, or 10 seconds). A study session on the overview runs cards, a short quiz, practice, and a review of misses. Calculus adds a calculator section. Physics and Psychology add practice sheets; Psychology’s formula groups are a quick reference. Empty sections stay hidden.
 
 Scores, card marks, and edits stay in the browser until you publish them.
 
@@ -29,7 +29,7 @@ Any of these work. The class file uses the same shape as `data/classes/ap-lit.js
 
 3. Commit both files to `main`. GitHub Pages rebuilds from that push.
 
-A topic with `"priority": true` shows an **On the study guide** badge. Leave out a section, or use an empty array, and that part of the tab hides.
+A topic with `"priority": true` is labeled exam-heavy on Calculus and study-guide on the other courses. Leave out a section, or use an empty array, and that part of the tab hides.
 
 ## Run it locally
 

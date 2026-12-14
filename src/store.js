@@ -1,4 +1,5 @@
 import { requestRender } from "./bus.js";
+import { cancelWrite, deferWrite } from "./defer.js";
 import {
   applyClassBind,
   classIndexRow,
@@ -17,11 +18,16 @@ function asset(path) {
   return base + path.replace(/^\//, "");
 }
 
+const jsonCache = new Map();
+
 async function fetchJson(path, bust) {
+  if (!bust && jsonCache.has(path)) return jsonCache.get(path);
   const url = asset(path) + (bust ? `?t=${Date.now()}` : "");
-  const response = await fetch(url, { cache: bust ? "no-store" : "no-cache" });
+  const response = await fetch(url, { cache: bust ? "no-store" : "default" });
   if (!response.ok) throw new Error(`Could not load ${path} (${response.status})`);
-  return response.json();
+  const data = await response.json();
+  jsonCache.set(path, data);
+  return data;
 }
 
 function readLocal() {
@@ -91,13 +97,19 @@ export const store = {
   loadError: null,
 
   isDirty() {
-    return Boolean(this.published && this.working && !sameContent(this.published, this.working));
+    return Boolean(this._dirty);
   },
 
   persist() {
     if (!this.working) return;
-    if (this.published && sameContent(this.published, this.working)) clearLocal();
-    else writeLocal(this.working);
+    this._dirty = true;
+    deferWrite("content", () => {
+      if (!this.working) return;
+      if (this.published && sameContent(this.published, this.working)) {
+        this._dirty = false;
+        clearLocal();
+      } else writeLocal(this.working);
+    });
   },
 
   classEntry(id) {
@@ -120,7 +132,8 @@ export const store = {
     if (!this.published) throw new Error("The class index is empty.");
     const local = sanitize(readLocal());
     this.working = local || cloneWorking(this.published);
-    if (local && sameContent(this.published, local)) clearLocal();
+    this._dirty = Boolean(local && !sameContent(this.published, local));
+    if (local && !this._dirty) clearLocal();
     this.ready = true;
   },
 
@@ -312,6 +325,8 @@ export const store = {
   async resetAll() {
     const published = await this.reloadPublished();
     this.working = cloneWorking(published);
+    this._dirty = false;
+    cancelWrite("content");
     clearLocal();
     requestRender({ resetScroll: true });
   },

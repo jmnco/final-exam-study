@@ -122,28 +122,18 @@ def validate(path, expect_class, min_q, min_fc, min_tips, strict=True):
 
 if __name__ == "__main__":
     root = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+    data = os.path.join(root, "data", "classes")
     jobs = [
-        (os.path.join(root, "data/classes/ap-lit.json"), "AP Literature & Composition", 100, 20, 8, False),
-        (os.path.join(root, "data/classes/forensics.json"), "Forensics", 120, 38, 10),
-        (os.path.join(root, "data/classes/ap-physics-1.json"), "AP Physics 1", 140, 43, 10),
-        (os.path.join(root, "data/classes/class-4.json"), "AP Calculus AB", 100, 30, 8),
+        (os.path.join(data, "ap-lit.json"), "AP Literature & Composition", 100, 20, 8, False),
+        (os.path.join(data, "forensics.json"), "Forensics", 120, 38, 10),
+        (os.path.join(data, "ap-physics-1.json"), "AP Physics 1", 140, 43, 10),
+        (os.path.join(data, "class-4.json"), "AP Calculus AB", 100, 30, 8),
+        (os.path.join(data, "class-5.json"), "AP Psychology", 140, 80, 10),
     ]
-    if len(sys.argv) > 1:
-        jobs = []
-        for path in sys.argv[1:]:
-            loaded = json.load(open(path, encoding="utf-8"))
-            if not loaded.get("topics"):
-                print(f"{path}: empty slot, skipped")
-                continue
-            jobs.append((path, loaded.get("class"), 1, 0, 0, loaded.get("passages") == []))
     bad = False
-    for job in jobs:
-        errors, warns = validate(*job)
-        for warning in warns:
-            print("  WARN", warning)
-        for error in errors:
-            print("  ERROR", error)
-            bad = True
-        if not errors:
-            print("  OK")
+    for j in jobs:
+        e, w = validate(*j)
+        for x in w: print("  WARN", x)
+        for x in e: print("  ERROR", x); bad = True
+        if not e: print("  OK")
     sys.exit(1 if bad else 0)

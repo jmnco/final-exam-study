@@ -1,3 +1,4 @@
+import { deferWrite } from "./defer.js";
 import { applyFinishedQuiz, cardKey } from "./logic.js";
 
 const KEY = (classId) => `final-exam-study:progress:${classId}`;
@@ -6,22 +7,30 @@ export function emptyProgress() {
   return { topics: {}, cards: {} };
 }
 
+const memory = new Map();
+
 export function loadProgress(classId) {
+  if (memory.has(classId)) return memory.get(classId);
+  let progress = emptyProgress();
   try {
     const raw = localStorage.getItem(KEY(classId));
-    if (!raw) return emptyProgress();
-    const parsed = JSON.parse(raw);
-    return {
-      topics: parsed.topics && typeof parsed.topics === "object" ? parsed.topics : {},
-      cards: parsed.cards && typeof parsed.cards === "object" ? parsed.cards : {},
-    };
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      progress = {
+        topics: parsed.topics && typeof parsed.topics === "object" ? parsed.topics : {},
+        cards: parsed.cards && typeof parsed.cards === "object" ? parsed.cards : {},
+      };
+    }
   } catch {
-    return emptyProgress();
+    progress = emptyProgress();
   }
+  memory.set(classId, progress);
+  return progress;
 }
 
 export function saveProgress(classId, progress) {
-  localStorage.setItem(KEY(classId), JSON.stringify(progress));
+  memory.set(classId, progress);
+  deferWrite(KEY(classId), () => localStorage.setItem(KEY(classId), JSON.stringify(progress)));
 }
 
 export function recordFinishedQuiz(classId, results) {

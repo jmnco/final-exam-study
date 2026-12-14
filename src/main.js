@@ -1,4 +1,6 @@
 import "@fontsource/source-sans-3/400.css";
+import studyMath from "./fonts/study-math.woff2?url";
+import studyExtra from "./fonts/study-extra.woff2?url";
 import "@fontsource/source-serif-4/600.css";
 import "@fontsource/source-serif-4/700.css";
 import "@fontsource/source-sans-3/600.css";
@@ -9,7 +11,8 @@ import { handleAction as cardAction, onKey as cardKey, onUi as cardUi, renderCar
 import { consumeToastHold, dismissToast, editor, handleAction as editAction, importFile, onUi, renderEdit, takeFocus } from "./edit.js";
 import { esc, isAccent, isPlaceholder, sectionFlags } from "./logic.js";
 import { renderOverview, renderPassages, renderTips } from "./pages.js";
-import { courseModules, defaultModule, renderCourseHead, renderCrumbs, renderHome, renderSidebar, renderTipsRail } from "./course.js";
+import { courseModules, renderCourseOverview, renderCrumbs, renderHome, renderSidebar, renderStudyNotes } from "./course.js";
+import { afterRender as afterSession, handleAction as sessionAction, renderSession } from "./session.js";
 import { afterRender as afterSheets, handleAction as sheetAction, onKey as sheetKey, onUi as sheetUi, renderSheet, renderSheetList } from "./sheets.js";
 import { handleAction as formulaAction, renderFormulas } from "./formulas.js";
 import { afterRender as afterCalc, handleAction as calcAction, onUi as calcUi, renderCalculator } from "./calculator.js";
@@ -38,7 +41,7 @@ function parseRoute(hash) {
     if (parts[2] === "sheet") return { name: "sheet", classId, sheetId: parts[3] || "" };
     if (parts[2] === "calc") return { name: "calc", classId, setId: parts[3] || "" };
     const name = parts[2] || "overview";
-    if (["overview", "quiz", "cards", "passages", "tips", "sheets", "formulas", "calculator"].includes(name)) {
+    if (["overview", "quiz", "cards", "passages", "tips", "sheets", "formulas", "calculator", "session"].includes(name)) {
       return { name, classId };
     }
     return { name: "overview", classId };
@@ -67,10 +70,6 @@ function normalize(route) {
   }
   const classId = route.classId && ids.includes(route.classId) ? route.classId : null;
   if (!classId) return { name: "home" };
-  if (route.name === "overview") {
-    const module = defaultModule(store.classData(classId));
-    return { name: module, classId };
-  }
   return { ...route, classId };
 }
 
@@ -83,6 +82,10 @@ function titleFor(route) {
     passages: "Passages",
     passage: "Passage",
     tips: "Tips",
+    sheets: "Practice sheets",
+    formulas: store.classData(route.classId)?.mode === "math" ? "Formulas" : "Quick reference",
+    calculator: "Calculator",
+    session: "Study session",
     edit: "Edit",
   };
   if (route.name === "home") return "Final Exam Study · Fall 2026";
@@ -212,6 +215,8 @@ function moduleBody(route, data) {
   if (route.name === "sheet") return renderSheet(route.classId, data, route.sheetId);
   if (route.name === "formulas" && data.formulas?.length) return renderFormulas(data);
   if ((route.name === "calculator" || route.name === "calc") && data.calculator) return renderCalculator(route.classId, data);
+  if (route.name === "session") return renderSession(route.classId);
+  if (route.name === "overview") return renderCourseOverview(route.classId, data);
   return renderOverview(route.classId, data);
 }
 
@@ -228,11 +233,12 @@ function body(route) {
   if (!courseModules(data).length) return renderOverview(route.classId, data);
   return `
     ${renderCrumbs(entry, data, route)}
-    ${renderCourseHead(entry, data, route)}
     <div class="course-layout">
       ${renderSidebar(route.classId, data, route)}
-      <div class="course-main">${moduleBody(route, data)}</div>
-      ${renderTipsRail(data)}
+      <div class="course-main">
+        ${moduleBody(route, data)}
+        ${route.name === "session" ? "" : renderStudyNotes(data)}
+      </div>
     </div>
   `;
 }
@@ -292,24 +298,44 @@ function render(options = {}) {
   const canonical = routeToHash(route);
   if ((location.hash || "#/") !== canonical) history.replaceState(null, "", canonical);
   const hold = consumeToastHold();
-  if (seenHash && seenHash !== canonical && !hold) editor.toast = null;
+  const routeChanged = Boolean(seenHash && seenHash !== canonical);
+  if (routeChanged && !hold) editor.toast = null;
   seenHash = canonical;
   routeNow = route;
   applyClassAccent(route.classId ? store.classEntry(route.classId) : null);
   document.title = titleFor(route);
-  const data = route.classId ? store.classData(route.classId) : null;
   const playing = isActivePlay(route);
-  document.getElementById("app").innerHTML = `
-    <div class="app-shell">
-      ${topbar(route)}
-      <main class="wrap page" id="main">
-        ${banner(route)}
-        ${body(route)}
-      </main>
-      ${playing ? "" : `<footer class="wrap footer"><p>Scores, card marks, and edits stay in this browser until you publish.</p></footer>`}
-      ${toastHtml()}
-    </div>
-  `;
+  const app = document.getElementById("app");
+  let shell = app.querySelector(":scope > .app-shell");
+  if (!shell) {
+    app.innerHTML = `<div class="app-shell"></div>`;
+    shell = app.querySelector(".app-shell");
+  }
+  const top = shell.querySelector(":scope > .topbar");
+  if (top) top.remove();
+  shell.insertAdjacentHTML("afterbegin", topbar(route));
+  let main = shell.querySelector("#main");
+  if (!main) {
+    shell.insertAdjacentHTML("beforeend", `<main class="wrap page" id="main"></main>`);
+    main = shell.querySelector("#main");
+  }
+  main.innerHTML = `${banner(route)}${body(route)}`;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if ((routeChanged || options.enter) && !reduce) {
+    main.classList.remove("is-enter");
+    void main.offsetWidth;
+    main.classList.add("is-enter");
+  }
+  const foot = shell.querySelector(":scope > .footer");
+  if (playing) foot?.remove();
+  else if (!foot) {
+    shell.insertAdjacentHTML(
+      "beforeend",
+      `<footer class="wrap footer"><p>Scores, card marks, and edits stay in this browser until you publish.</p></footer>`,
+    );
+  }
+  shell.querySelector(":scope > .toast")?.remove();
+  if (editor.toast) shell.insertAdjacentHTML("beforeend", toastHtml());
   window.scrollTo(0, y);
   restoreScrolls(scrolls);
   const pending = takeFocus();
@@ -320,6 +346,7 @@ function render(options = {}) {
   afterQuizRender(route);
   afterSheets();
   afterCalc();
+  afterSession();
 }
 
 function toggleTheme() {
@@ -356,6 +383,7 @@ function onClick(event) {
     location.hash = `#/class/${encodeURIComponent(classId)}/quiz`;
     return;
   }
+  if (sessionAction(action, control)) return;
   if (quizAction(action, control)) return;
   if (cardAction(action, control)) return;
   if (sheetAction(action, control)) return;
@@ -431,6 +459,18 @@ function showFatal(error) {
     </main>
   `;
 }
+
+function preloadFont(href) {
+  const link = document.createElement("link");
+  link.rel = "preload";
+  link.as = "font";
+  link.type = "font/woff2";
+  link.crossOrigin = "anonymous";
+  link.href = href;
+  document.head.appendChild(link);
+}
+preloadFont(studyMath);
+preloadFont(studyExtra);
 
 setRenderer(render);
 document.addEventListener("click", onClick);

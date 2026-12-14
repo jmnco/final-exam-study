@@ -125,24 +125,23 @@ export function renderPassages(classId, data) {
     .join(" · ");
   return `
     <header class="class-hero">
-      <p class="eyebrow">Practice passages</p>
-      <h1>Read, then answer</h1>
-      <p class="lede">${summary ? esc(summary) : "Passages"} · the passage stays on screen while you answer.</p>
+      <h1>Passages</h1>
+      <p class="lede">${summary ? esc(summary) : "The passage stays on screen while you answer."}</p>
     </header>
-    <div class="passage-list">
+    <ul class="line-list">
       ${passages
         .map(({ passage, index }) => {
           const ready = passageQuestionCount(passage);
-          const type = String(passage.type || "passage");
           return `
-          <a class="passage-card" href="#/class/${esc(classId)}/passage/${index}">
-            <span class="badge">${esc(type.slice(0, 1).toUpperCase() + type.slice(1))}</span>
-            <h2>${esc(passage.title || "Untitled passage")}</h2>
-            <p>${ready} question${ready === 1 ? "" : "s"}</p>
-          </a>`;
+          <li>
+            <a class="line-btn" href="#/class/${esc(classId)}/passage/${index}">
+              <span>${esc(passage.title || "Untitled passage")}</span>
+              <span class="chip-count">${ready} question${ready === 1 ? "" : "s"}</span>
+            </a>
+          </li>`;
         })
         .join("")}
-    </div>
+    </ul>
   `;
 }
 
