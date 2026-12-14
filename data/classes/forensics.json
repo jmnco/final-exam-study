@@ -1,0 +1,1765 @@
+{
+  "class": "Forensics",
+  "about": "Built from the Forensics Final Exam Study Guide KEY. Every answer follows your key exactly; a few details the key leaves blank (like search methods and cuticle patterns) use standard facts and say so in the explanation.",
+  "topics": [
+    {
+      "id": "evidence",
+      "name": "Evidence",
+      "priority": true,
+      "questions": [
+        {
+          "q": "Forensic science is best defined as",
+          "choices": [
+            "the study of criminal behavior and motives",
+            "the legal process of trying a suspect in court",
+            "the practice of questioning witnesses at a crime scene",
+            "the application of scientific knowledge to the analysis of crime scene evidence"
+          ],
+          "answer": 3,
+          "explanation": "From your key: forensic science is the application of scientific knowledge to the analysis of crime scene evidence."
+        },
+        {
+          "q": "Which is NOT one of the jobs of a forensic scientist on your guide?",
+          "choices": [
+            "Provide expert testimony",
+            "Analyze evidence",
+            "Arrest and charge suspects",
+            "Train and oversee others"
+          ],
+          "answer": 2,
+          "explanation": "From your key: the three jobs are expert testimony, analyzing evidence, and training/overseeing others. Making arrests is police work."
+        },
+        {
+          "q": "Which list gives all three jobs of a forensic scientist?",
+          "choices": [
+            "Expert testimony, analyzing evidence, training/overseeing others",
+            "Expert testimony, interrogating suspects, writing laws",
+            "Analyzing evidence, making arrests, training witnesses",
+            "Training/overseeing others, sentencing, collecting fines"
+          ],
+          "answer": 0,
+          "explanation": "From your key: 1) provide expert testimony, 2) analyze evidence, 3) train/oversee others."
+        },
+        {
+          "q": "Direct evidence is",
+          "choices": [
+            "evidence that only implies a crime occurred",
+            "evidence that points to a single individual",
+            "evidence that points to a group of people",
+            "the actual viewing of a crime"
+          ],
+          "answer": 3,
+          "explanation": "From your key: direct evidence is the actual viewing of a crime. Eyewitness testimony is the example."
+        },
+        {
+          "q": "A bystander watched a man grab a purse and run, and later testifies in court. This testimony is",
+          "choices": [
+            "circumstantial evidence",
+            "individual evidence",
+            "trace evidence",
+            "direct evidence"
+          ],
+          "answer": 3,
+          "explanation": "From your key: an eyewitness who actually saw the crime gives direct evidence."
+        },
+        {
+          "q": "Circumstantial (indirect) evidence is evidence that",
+          "choices": [
+            "comes from someone who actually saw the crime",
+            "can only come from a confession",
+            "implies that a crime occurred",
+            "always points to exactly one person"
+          ],
+          "answer": 2,
+          "explanation": "From your key: circumstantial (indirect) evidence implies a crime occurred. Hair, DNA and fingerprints are the examples."
+        },
+        {
+          "q": "Detectives find a suspect's fingerprints on a broken window. This is an example of",
+          "choices": [
+            "direct evidence",
+            "circumstantial evidence",
+            "eyewitness testimony",
+            "a confession"
+          ],
+          "answer": 1,
+          "explanation": "From your key: hair, DNA and fingerprints are circumstantial (indirect) evidence. Nobody actually viewed the crime."
+        },
+        {
+          "q": "Individual evidence is evidence that",
+          "choices": [
+            "points to a whole group of possible people",
+            "was gathered by an eyewitness",
+            "points to a single individual",
+            "can never be used in court"
+          ],
+          "answer": 2,
+          "explanation": "From your key: individual evidence points to a SINGLE individual. DNA and fingerprints are the examples."
+        },
+        {
+          "q": "Which type of evidence is individual evidence?",
+          "choices": [
+            "Blood type",
+            "Hair",
+            "Fiber",
+            "DNA"
+          ],
+          "answer": 3,
+          "explanation": "From your key: DNA and fingerprints are individual evidence. Blood type, hair and fiber are class evidence."
+        },
+        {
+          "q": "Class evidence is evidence that",
+          "choices": [
+            "points to a group rather than one person",
+            "points to exactly one person",
+            "proves who committed the crime",
+            "is based on eyewitness memory"
+          ],
+          "answer": 0,
+          "explanation": "From your key: class evidence points to a group."
+        },
+        {
+          "q": "Which of these is class evidence?",
+          "choices": [
+            "A fingerprint",
+            "Blood type",
+            "A DNA profile",
+            "A signed confession"
+          ],
+          "answer": 1,
+          "explanation": "From your key: blood type, hair and fiber are class evidence. Fingerprints and DNA are individual evidence."
+        },
+        {
+          "q": "Locard’s Exchange Principle says that",
+          "choices": [
+            "a perpetrator always leaves fingerprints at the scene",
+            "all evidence must be collected within 24 hours",
+            "eyewitness memory fades as time passes",
+            "a perpetrator leaves a trace of themselves at the scene and takes a trace away with them"
+          ],
+          "answer": 3,
+          "explanation": "From your key: perpetrators will leave a trace of themselves at a crime scene and take a trace with them."
+        },
+        {
+          "q": "Locard’s Exchange Principle applies mainly to which kind of evidence?",
+          "choices": [
+            "Eyewitness testimony",
+            "Trace (transfer) evidence",
+            "Confessions",
+            "Photographs of the scene"
+          ],
+          "answer": 1,
+          "explanation": "From your key: Locard’s principle applies to trace/transfer evidence, such as fibers and hairs moved between people and places."
+        },
+        {
+          "q": "The Ronald Cotton case is significant because it showed",
+          "choices": [
+            "the fallibility of eyewitness testimony",
+            "that fingerprints are always reliable",
+            "that hair analysis is perfectly accurate",
+            "that circumstantial evidence is useless"
+          ],
+          "answer": 0,
+          "explanation": "From your key: the Ronald Cotton case showed that eyewitness testimony can be wrong."
+        },
+        {
+          "q": "According to the Innocence Project, what percent of wrongful convictions involved faulty eyewitness testimony?",
+          "choices": [
+            "30%",
+            "70%",
+            "50%",
+            "90%"
+          ],
+          "answer": 1,
+          "explanation": "From your key: the Innocence Project: 70% of wrongful convictions involved faulty eyewitness testimony. (The 90% on your guide is about hair analysis errors.)"
+        },
+        {
+          "q": "Which list matches the five factors that affect eyewitness testimony on your guide?",
+          "choices": [
+            "Time, age, stress, hearing ability, lighting",
+            "Memory, emotional involvement, weather, visual ability, gender",
+            "Time, emotional involvement, stress, visual ability, questioning tactics",
+            "Stress, distance, questioning tactics, intelligence, time"
+          ],
+          "answer": 2,
+          "explanation": "From your key: the five factors are 1) time 2) emotional involvement 3) stress 4) visual ability 5) questioning tactics."
+        },
+        {
+          "q": "Which is NOT one of the five factors that affect eyewitness testimony?",
+          "choices": [
+            "Stress during the event",
+            "Time since the event",
+            "How the witness is questioned",
+            "The witness’s height"
+          ],
+          "answer": 3,
+          "explanation": "From your key: the factors are time, emotional involvement, stress, visual ability and questioning tactics."
+        },
+        {
+          "q": "A detective asks, “How fast was the car going when it smashed into the truck?” Which factor affecting eyewitness testimony is this?",
+          "choices": [
+            "Visual ability",
+            "Emotional involvement",
+            "Questioning tactics",
+            "Time"
+          ],
+          "answer": 2,
+          "explanation": "From your key: the way a witness is asked can change what they remember. That is the questioning tactics factor."
+        }
+      ]
+    },
+    {
+      "id": "csi",
+      "name": "Crime Scene Investigation",
+      "priority": true,
+      "questions": [
+        {
+          "q": "A crime scene is",
+          "choices": [
+            "only the building where the crime was committed",
+            "anywhere evidence can be found",
+            "only the place where the victim was found",
+            "the area inside the police tape and nowhere else"
+          ],
+          "answer": 1,
+          "explanation": "From your key: a crime scene is anywhere evidence can be found."
+        },
+        {
+          "q": "Crime scene reconstruction is",
+          "choices": [
+            "forming a hypothesis of the sequence of events, from before the crime through its commission",
+            "collecting every item of evidence at the scene",
+            "interviewing every witness after the crime",
+            "testifying in court about the evidence"
+          ],
+          "answer": 0,
+          "explanation": "From your key: reconstruction is forming a hypothesis of the sequence of events from before the crime was committed through its commission."
+        },
+        {
+          "q": "Which time span does crime scene reconstruction cover?",
+          "choices": [
+            "Only the moments after the crime was discovered",
+            "Only the moment the first officer arrived",
+            "From the arrest through the trial",
+            "From before the crime was committed through its commission"
+          ],
+          "answer": 3,
+          "explanation": "From your key: reconstruction covers events from before the crime through its commission."
+        },
+        {
+          "q": "Proper evidence collection requires all of these EXCEPT",
+          "choices": [
+            "maintaining the chain of custody",
+            "correct packaging of the evidence",
+            "documenting where the evidence was found",
+            "interviewing the suspect at the scene"
+          ],
+          "answer": 3,
+          "explanation": "From your key: proper collection requires chain of custody, correct packaging, and documenting the location the evidence was found."
+        },
+        {
+          "q": "Which list gives the three requirements for proper evidence collection?",
+          "choices": [
+            "Chain of custody, correct packaging, documenting where the evidence was found",
+            "Chain of custody, witness interviews, photographing the suspect",
+            "Correct packaging, fingerprinting the officers, naming the victim",
+            "Documenting the location, arresting the suspect, labeling the lab"
+          ],
+          "answer": 0,
+          "explanation": "From your key: chain of custody, correct packaging, and documenting the location where the evidence was found."
+        },
+        {
+          "q": "A main reason to maintain the chain of custody is that otherwise",
+          "choices": [
+            "the evidence will turn into class evidence",
+            "the suspect will be released automatically",
+            "the evidence may not be admitted into court",
+            "the crime scene will have to be reconstructed"
+          ],
+          "answer": 2,
+          "explanation": "From your key: without a proper chain of custody the evidence may not be admitted into court (and so it doesn’t have to be re-examined)."
+        },
+        {
+          "q": "The chain of custody starts with",
+          "choices": [
+            "the first officer on the scene",
+            "the forensic scientist in the lab",
+            "the judge",
+            "the prosecuting attorney"
+          ],
+          "answer": 0,
+          "explanation": "From your key: the chain of custody starts with the first officer on the scene."
+        },
+        {
+          "q": "An officer hands a bag of evidence to a lab tech but never records the handoff. What is the biggest risk?",
+          "choices": [
+            "The evidence becomes direct evidence",
+            "The evidence may not be admitted in court",
+            "The evidence is automatically destroyed",
+            "The crime scene is reconstructed incorrectly"
+          ],
+          "answer": 1,
+          "explanation": "From your key: a broken chain of custody means the evidence may not be admitted into court."
+        },
+        {
+          "q": "Which is a standard crime scene search method?",
+          "choices": [
+            "Random-walk search",
+            "Spiral search",
+            "Zigzag-guess search",
+            "Coin-toss search"
+          ],
+          "answer": 1,
+          "explanation": "Standard fact (not filled in on your key): standard search methods are line/strip, grid, spiral, zone/quadrant, and wheel/ray."
+        },
+        {
+          "q": "Which is NOT a standard crime scene search method?",
+          "choices": [
+            "Random-walk search",
+            "Line (strip) search",
+            "Grid search",
+            "Zone (quadrant) search"
+          ],
+          "answer": 0,
+          "explanation": "Standard fact (not filled in on your key): line/strip, grid, spiral, zone/quadrant and wheel/ray are standard. There is no random-walk method."
+        },
+        {
+          "q": "Searchers walk side by side across a large outdoor field in parallel lanes. This is a",
+          "choices": [
+            "spiral search",
+            "wheel (ray) search",
+            "line (strip) search",
+            "zone search"
+          ],
+          "answer": 2,
+          "explanation": "Standard fact (not filled in on your key): a line/strip search has searchers moving in parallel lanes across the area."
+        },
+        {
+          "q": "In a grid search, the area is searched",
+          "choices": [
+            "from the center outward in a spiral only",
+            "by dividing it into rooms and searching one at a time only",
+            "only along the walls",
+            "in strips, then again in strips at right angles to the first pass"
+          ],
+          "answer": 3,
+          "explanation": "Standard fact (not filled in on your key): a grid search is a strip search done twice, at right angles to each other."
+        }
+      ]
+    },
+    {
+      "id": "hair",
+      "name": "Hair",
+      "priority": true,
+      "questions": [
+        {
+          "q": "List the layers of a hair from the outside in.",
+          "choices": [
+            "Cuticle, cortex, medulla",
+            "Medulla, cortex, cuticle",
+            "Cortex, cuticle, medulla",
+            "Cuticle, medulla, cortex"
+          ],
+          "answer": 0,
+          "explanation": "From your key: outside in: cuticle, cortex, medulla."
+        },
+        {
+          "q": "Which list gives the three cuticle patterns?",
+          "choices": [
+            "Imbricate, coronal, spinous",
+            "Continuous, fragmented, stacked",
+            "Anagen, catagen, telogen",
+            "Loop, arch, whorl"
+          ],
+          "answer": 0,
+          "explanation": "From your key: the cuticle patterns are imbricate, coronal and spinous."
+        },
+        {
+          "q": "Which cuticle pattern has flattened, overlapping scales and is typical of human hair?",
+          "choices": [
+            "Coronal",
+            "Spinous",
+            "Imbricate",
+            "Interrupted"
+          ],
+          "answer": 2,
+          "explanation": "Standard fact (not filled in on your key): imbricate = flattened overlapping scales, typical of humans."
+        },
+        {
+          "q": "Which cuticle pattern looks like stacked crowns or cups and is seen in small rodents and bats?",
+          "choices": [
+            "Imbricate",
+            "Spinous",
+            "Stacked",
+            "Coronal"
+          ],
+          "answer": 3,
+          "explanation": "Standard fact (not filled in on your key): coronal = crown-like stacked cups, in small rodents and bats."
+        },
+        {
+          "q": "Which cuticle pattern has petal-shaped, pointed scales, as in cats, minks and seals?",
+          "choices": [
+            "Imbricate",
+            "Spinous",
+            "Coronal",
+            "Fragmented"
+          ],
+          "answer": 1,
+          "explanation": "Standard fact (not filled in on your key): spinous = petal or triangular pointed scales."
+        },
+        {
+          "q": "Which is NOT one of the medulla patterns on your guide?",
+          "choices": [
+            "Scalloped",
+            "Absent",
+            "Continuous",
+            "Interrupted"
+          ],
+          "answer": 0,
+          "explanation": "From your key: the medulla patterns are absent, continuous, fragmented, interrupted and stacked."
+        },
+        {
+          "q": "The medullary index of human hair is",
+          "choices": [
+            "greater than 1/2",
+            "less than 1/3",
+            "exactly 1/2",
+            "greater than 2/3"
+          ],
+          "answer": 1,
+          "explanation": "From your key: humans have a medullary index less than 1/3. Animals are greater than 1/2."
+        },
+        {
+          "q": "A hair is 60 micrometers wide and its medulla is 15 micrometers wide. What is its medullary index, and what does that suggest?",
+          "choices": [
+            "0.25, which fits an animal",
+            "0.25, which fits a human",
+            "4, which fits a human",
+            "0.75, which fits a human"
+          ],
+          "answer": 1,
+          "explanation": "Medullary index = medulla width / hair width = 15 / 60 = 0.25. That is less than 1/3, which fits a human (K: humans < 1/3)."
+        },
+        {
+          "q": "Which phase of hair growth is the active growing phase?",
+          "choices": [
+            "Catagen",
+            "Telogen",
+            "Anagen",
+            "Medulla"
+          ],
+          "answer": 2,
+          "explanation": "From your key: anagen = actively growing."
+        },
+        {
+          "q": "Which phase of hair growth is the transition or resting phase, when the hair is not growing?",
+          "choices": [
+            "Anagen",
+            "Telogen",
+            "Cortex",
+            "Catagen"
+          ],
+          "answer": 3,
+          "explanation": "From your key: catagen = not growing/resting (transition)."
+        },
+        {
+          "q": "In which phase is the hair dying and falling out?",
+          "choices": [
+            "Anagen",
+            "Telogen",
+            "Catagen",
+            "Imbricate"
+          ],
+          "answer": 1,
+          "explanation": "From your key: telogen = dying/falling out."
+        },
+        {
+          "q": "The anagen phase lasts up to about",
+          "choices": [
+            "5 days",
+            "5 months",
+            "50 years",
+            "5 years"
+          ],
+          "answer": 3,
+          "explanation": "From your key: anagen = actively growing (up to 5 years)."
+        },
+        {
+          "q": "The telogen phase lasts about",
+          "choices": [
+            "2 to 6 days",
+            "2 to 6 years",
+            "1 to 2 weeks",
+            "2 to 6 months"
+          ],
+          "answer": 3,
+          "explanation": "From your key: telogen = dying/falling out (2-6 months)."
+        },
+        {
+          "q": "In what order do the hair growth phases occur?",
+          "choices": [
+            "Catagen, anagen, telogen",
+            "Telogen, catagen, anagen",
+            "Anagen, telogen, catagen",
+            "Anagen, catagen, telogen"
+          ],
+          "answer": 3,
+          "explanation": "Mnemonic: A-C-T (Anagen, Catagen, Telogen). From your key: anagen grows, catagen rests, telogen falls out."
+        },
+        {
+          "q": "About how fast does human hair grow on average?",
+          "choices": [
+            "1.3 cm per month",
+            "1.3 mm per month",
+            "13 cm per month",
+            "1.3 cm per year"
+          ],
+          "answer": 0,
+          "explanation": "From your key: average human hair growth is 1.3 cm per month."
+        },
+        {
+          "q": "Poison is found 2.6 cm from the root of a victim’s hair. About how long ago was the poison taken?",
+          "choices": [
+            "About 1 month ago",
+            "About 2 months ago",
+            "About 6 months ago",
+            "About 2 weeks ago"
+          ],
+          "answer": 1,
+          "explanation": "2.6 cm / 1.3 cm per month = 2 months. From your key: poison found 1.3 cm from the root means about a month ago."
+        },
+        {
+          "q": "The DOJ/FBI/Innocence Project review found errors in what percent of cases involving microscopic hair analysis?",
+          "choices": [
+            "10%",
+            "90%",
+            "50%",
+            "70%"
+          ],
+          "answer": 1,
+          "explanation": "From your key: 90% of cases involving microscopic hair analysis contained errors."
+        },
+        {
+          "q": "Where is the nuclear DNA in a hair found?",
+          "choices": [
+            "In the cuticle",
+            "In the follicle (root)",
+            "In the tip of the shaft",
+            "In the medulla only"
+          ],
+          "answer": 1,
+          "explanation": "From your key: nuclear DNA in hair is found in the hair follicle/root."
+        }
+      ]
+    },
+    {
+      "id": "fiber",
+      "name": "Fiber",
+      "priority": true,
+      "questions": [
+        {
+          "q": "Natural fibers come from",
+          "choices": [
+            "plants, animals, and minerals",
+            "only plants and animals",
+            "petroleum and chemicals only",
+            "only the lab"
+          ],
+          "answer": 0,
+          "explanation": "From your key: natural fibers come from plants, animals, and minerals."
+        },
+        {
+          "q": "Which list contains ONLY natural fibers?",
+          "choices": [
+            "Linen, cotton, wool, silk",
+            "Linen, cotton, rayon, silk",
+            "Cotton, wool, nylon, silk",
+            "Wool, polyester, linen, silk"
+          ],
+          "answer": 0,
+          "explanation": "From your key: natural: linen, cotton, asbestos, wool, silk, fiberglass. Rayon and nylon are synthetic."
+        },
+        {
+          "q": "Which of these is a synthetic fiber?",
+          "choices": [
+            "Cotton",
+            "Wool",
+            "Polyester",
+            "Silk"
+          ],
+          "answer": 2,
+          "explanation": "From your key: synthetic fibers: rayon, polyester, nylon, spandex, elastic."
+        },
+        {
+          "q": "Which list contains ONLY synthetic fibers?",
+          "choices": [
+            "Rayon, nylon, spandex, polyester",
+            "Rayon, nylon, cotton, polyester",
+            "Nylon, wool, spandex, polyester",
+            "Spandex, silk, rayon, nylon"
+          ],
+          "answer": 0,
+          "explanation": "From your key: synthetic: rayon, polyester, nylon, spandex, elastic."
+        },
+        {
+          "q": "Asbestos is classified on your guide as a",
+          "choices": [
+            "natural fiber (from minerals)",
+            "synthetic fiber",
+            "type of hair",
+            "type of plastic"
+          ],
+          "answer": 0,
+          "explanation": "From your key: asbestos is on the natural fiber list (mineral source)."
+        },
+        {
+          "q": "Wool and silk are natural fibers that come from",
+          "choices": [
+            "animals",
+            "plants",
+            "minerals",
+            "petroleum"
+          ],
+          "answer": 0,
+          "explanation": "Standard: wool comes from sheep and silk from silkworms. From your key: both are on the natural list."
+        },
+        {
+          "q": "Cotton and linen are natural fibers that come from",
+          "choices": [
+            "animals",
+            "minerals",
+            "plants",
+            "petroleum"
+          ],
+          "answer": 2,
+          "explanation": "Standard: cotton comes from the cotton plant and linen from flax. From your key: both are natural fibers."
+        },
+        {
+          "q": "A fiber that looks irregular or imperfect under magnification is most likely",
+          "choices": [
+            "synthetic",
+            "natural",
+            "a human hair",
+            "fiberglass-coated plastic"
+          ],
+          "answer": 1,
+          "explanation": "From your key: a fiber that looks imperfect/irregular under magnification is most likely natural."
+        },
+        {
+          "q": "In the flame test, natural fibers",
+          "choices": [
+            "melt and leave a plastic bead",
+            "burn and leave ash",
+            "refuse to burn at all",
+            "burn and leave a hard plastic bead"
+          ],
+          "answer": 1,
+          "explanation": "From your key: natural fibers burn and leave ash."
+        },
+        {
+          "q": "In the flame test, synthetic fibers",
+          "choices": [
+            "melt and leave a plastic bead",
+            "burn and leave ash",
+            "burn without leaving anything",
+            "turn bluish-black"
+          ],
+          "answer": 0,
+          "explanation": "From your key: synthetic fibers melt and leave a plastic bead."
+        },
+        {
+          "q": "A fiber from a crime scene is burned. It melts and leaves a hard plastic bead. It is most likely",
+          "choices": [
+            "natural, such as cotton",
+            "natural, such as wool",
+            "a human hair",
+            "synthetic, such as nylon"
+          ],
+          "answer": 3,
+          "explanation": "From your key: melts and leaves a bead = synthetic (for example nylon)."
+        },
+        {
+          "q": "A fiber is burned and leaves a pile of ash. It is most likely",
+          "choices": [
+            "synthetic, such as polyester",
+            "natural, such as cotton",
+            "synthetic, such as nylon",
+            "synthetic, such as spandex"
+          ],
+          "answer": 1,
+          "explanation": "From your key: burns and leaves ash = natural (for example cotton)."
+        },
+        {
+          "q": "Fibers and hairs are both examples of which type of evidence?",
+          "choices": [
+            "Individual evidence",
+            "Direct evidence",
+            "Class evidence",
+            "Eyewitness evidence"
+          ],
+          "answer": 2,
+          "explanation": "From your key: blood type, hair and fiber are class evidence (they point to a group)."
+        }
+      ]
+    },
+    {
+      "id": "fingerprints",
+      "name": "Fingerprints",
+      "priority": true,
+      "questions": [
+        {
+          "q": "What are the three basic fingerprint patterns?",
+          "choices": [
+            "Loop, bridge, whorl",
+            "Arch, hook, eye",
+            "Whorl, spur, island",
+            "Loop, arch, whorl"
+          ],
+          "answer": 3,
+          "explanation": "From your key: the patterns are loop, arch, and whorl."
+        },
+        {
+          "q": "Which is the most common fingerprint pattern?",
+          "choices": [
+            "Arch",
+            "Whorl",
+            "Loop",
+            "Bifurcation"
+          ],
+          "answer": 2,
+          "explanation": "From your key: the most common pattern is the LOOP."
+        },
+        {
+          "q": "Which fingerprint pattern has ridges that enter and exit on the same side, forming a curve?",
+          "choices": [
+            "Loop",
+            "Arch",
+            "Whorl",
+            "Eye"
+          ],
+          "answer": 0,
+          "explanation": "Standard fact (not filled in on your key): in a loop the ridges enter one side, curve around, and exit the same side."
+        },
+        {
+          "q": "Which fingerprint pattern has ridges that rise in the middle like a hill or tent, with no loops or circles?",
+          "choices": [
+            "Loop",
+            "Whorl",
+            "Bifurcation",
+            "Arch"
+          ],
+          "answer": 3,
+          "explanation": "Standard fact (not filled in on your key): an arch pattern rises in the middle like a hill."
+        },
+        {
+          "q": "Which fingerprint pattern looks like circles or spirals around a central point?",
+          "choices": [
+            "Whorl",
+            "Arch",
+            "Loop",
+            "Hook"
+          ],
+          "answer": 0,
+          "explanation": "Standard fact (not filled in on your key): whorls form circles or spirals."
+        },
+        {
+          "q": "Which list gives the ridge characteristics on your guide?",
+          "choices": [
+            "Loop, arch, whorl, eye",
+            "Bifurcation, loop, hook, whorl",
+            "Bifurcation, bridge, hook/spur, eye",
+            "Bridge, arch, spur, cuticle"
+          ],
+          "answer": 2,
+          "explanation": "From your key: ridge characteristics: bifurcation, bridge, hook/spur, eye."
+        },
+        {
+          "q": "A bifurcation in a fingerprint is where",
+          "choices": [
+            "a ridge suddenly ends",
+            "two ridges are joined by a short ridge",
+            "a ridge forms a small circle",
+            "a ridge splits into two ridges"
+          ],
+          "answer": 3,
+          "explanation": "Standard fact (not filled in on your key): bifurcation = a ridge forks into two."
+        },
+        {
+          "q": "A short ridge that connects two neighboring ridges is called a",
+          "choices": [
+            "bifurcation",
+            "bridge",
+            "eye",
+            "whorl"
+          ],
+          "answer": 1,
+          "explanation": "Standard fact (not filled in on your key): a bridge is a short ridge that connects two neighboring ridges."
+        },
+        {
+          "q": "A ridge characteristic that curves off like a short branch from the main ridge is called a",
+          "choices": [
+            "bridge",
+            "eye",
+            "arch",
+            "hook (spur)"
+          ],
+          "answer": 3,
+          "explanation": "Standard fact (not filled in on your key): a hook or spur is a short ridge that branches off and curves from the main ridge."
+        },
+        {
+          "q": "An eye (enclosure) in a fingerprint is where",
+          "choices": [
+            "a ridge ends abruptly",
+            "a ridge forks into two and keeps going",
+            "the whole print forms circles",
+            "a ridge splits and then rejoins, enclosing a small space"
+          ],
+          "answer": 3,
+          "explanation": "Standard fact (not filled in on your key): an eye/enclosure is a ridge that splits and rejoins, leaving a small enclosed space."
+        },
+        {
+          "q": "Which is NOT a ridge characteristic?",
+          "choices": [
+            "Bifurcation",
+            "Medulla",
+            "Bridge",
+            "Eye"
+          ],
+          "answer": 1,
+          "explanation": "The medulla is part of a hair (K: cuticle, cortex, medulla). Bifurcation, bridge, hook/spur and eye are ridge characteristics."
+        },
+        {
+          "q": "What is the best method to visualize a fingerprint on paper?",
+          "choices": [
+            "Powder",
+            "Ninhydrin",
+            "Flame test",
+            "Chromatography"
+          ],
+          "answer": 1,
+          "explanation": "From your key: best to visualize prints on paper: ninhydrin."
+        },
+        {
+          "q": "What is the best method to visualize a fingerprint on glass?",
+          "choices": [
+            "Ninhydrin",
+            "Chromatography",
+            "Powders",
+            "A counterfeit pen"
+          ],
+          "answer": 2,
+          "explanation": "From your key: on glass: powders."
+        },
+        {
+          "q": "A fingerprint is found on a ransom note. Which should the lab use?",
+          "choices": [
+            "Fingerprint powder",
+            "Flame test",
+            "Ninhydrin",
+            "Medullary index"
+          ],
+          "answer": 2,
+          "explanation": "From your key: paper → ninhydrin (glass → powders)."
+        },
+        {
+          "q": "A print is left on a drinking glass. Which method is best?",
+          "choices": [
+            "Ninhydrin",
+            "Chromatography",
+            "Watermark test",
+            "Powders"
+          ],
+          "answer": 3,
+          "explanation": "From your key: glass → powders (paper → ninhydrin)."
+        },
+        {
+          "q": "Fingerprints are an example of which type of evidence?",
+          "choices": [
+            "Class evidence",
+            "Direct evidence",
+            "Individual evidence",
+            "Eyewitness evidence"
+          ],
+          "answer": 2,
+          "explanation": "From your key: individual evidence points to a single individual, such as DNA and fingerprints. (They are also circumstantial.)"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "name": "Documents",
+      "priority": true,
+      "questions": [
+        {
+          "q": "A counterfeit-detecting pen makes what kind of mark on counterfeit money?",
+          "choices": [
+            "A bluish-black mark",
+            "A bright red mark",
+            "A clear mark",
+            "A yellow mark"
+          ],
+          "answer": 0,
+          "explanation": "From your key: the counterfeit-detecting pen makes a bluish-black mark on counterfeit money."
+        },
+        {
+          "q": "A cashier swipes a counterfeit-detecting pen on a $20 bill and it leaves a bluish-black streak. What does that mean?",
+          "choices": [
+            "The bill is genuine",
+            "The bill has a watermark",
+            "The bill is counterfeit",
+            "The bill is a traced forgery"
+          ],
+          "answer": 2,
+          "explanation": "From your key: a bluish-black mark means the bill is counterfeit."
+        },
+        {
+          "q": "Which agency investigates counterfeit money?",
+          "choices": [
+            "The DEA",
+            "The Postal Inspection Service only",
+            "The Secret Service",
+            "The EPA"
+          ],
+          "answer": 2,
+          "explanation": "From your key: the Secret Service investigates counterfeit money."
+        },
+        {
+          "q": "Who investigates a case of counterfeit currency?",
+          "choices": [
+            "Park rangers",
+            "U.S. Secret Service agents",
+            "Customs inspectors only",
+            "Handwriting examiners only"
+          ],
+          "answer": 1,
+          "explanation": "From your key: the Secret Service investigates counterfeit money."
+        },
+        {
+          "q": "A watermark is",
+          "choices": [
+            "a design printed on top of finished paper",
+            "a design incorporated into the paper during manufacturing",
+            "a stain left by ink chromatography",
+            "a mark left by a counterfeit pen"
+          ],
+          "answer": 1,
+          "explanation": "From your key: a watermark is a design incorporated into the paper during manufacturing."
+        },
+        {
+          "q": "When is a watermark added to paper?",
+          "choices": [
+            "After the bill is printed, with a pen",
+            "When the bill is circulated",
+            "During chromatography",
+            "During the manufacturing of the paper"
+          ],
+          "answer": 3,
+          "explanation": "From your key: watermarks are part of the paper itself, put in during manufacturing."
+        },
+        {
+          "q": "A traced forgery is made by",
+          "choices": [
+            "writing on top of a genuine signature",
+            "copying a signature from memory",
+            "using a printer to copy a bill",
+            "changing the amount on a check with a different ink"
+          ],
+          "answer": 0,
+          "explanation": "From your key: a traced forgery is made by writing on top of a genuine signature."
+        },
+        {
+          "q": "A forger lays a page over a real signature and writes over it so it shows through. This is a",
+          "choices": [
+            "counterfeit watermark",
+            "traced forgery",
+            "backhand exemplar",
+            "line habit"
+          ],
+          "answer": 1,
+          "explanation": "From your key: writing on top of a genuine signature = traced forgery."
+        },
+        {
+          "q": "Ink is analyzed by which technique?",
+          "choices": [
+            "Chromatography",
+            "The flame test",
+            "Ninhydrin",
+            "The medullary index"
+          ],
+          "answer": 0,
+          "explanation": "From your key: ink is analyzed by chromatography."
+        },
+        {
+          "q": "Chromatography is useful for comparing two inks because it",
+          "choices": [
+            "burns the ink off the paper",
+            "shows the signature’s slant",
+            "separates an ink into its component dyes",
+            "reveals fingerprints under the ink"
+          ],
+          "answer": 2,
+          "explanation": "Standard fact (not filled in on your key): chromatography separates a mixture, such as ink, into its component dyes so the patterns can be compared."
+        },
+        {
+          "q": "A lab wants to find out whether two letters were written with the same pen ink. Which test?",
+          "choices": [
+            "Flame test",
+            "Chromatography",
+            "Ninhydrin",
+            "Counterfeit pen"
+          ],
+          "answer": 1,
+          "explanation": "From your key: ink is analyzed by chromatography."
+        },
+        {
+          "q": "Which answer correctly matches the tool to the job?",
+          "choices": [
+            "Counterfeit pen: money; chromatography: ink",
+            "Counterfeit pen: ink; chromatography: money",
+            "Ninhydrin: ink; counterfeit pen: paper prints",
+            "Chromatography: fibers; flame test: ink"
+          ],
+          "answer": 0,
+          "explanation": "From your key: the counterfeit-detecting pen is for money, and ink is analyzed by chromatography."
+        }
+      ]
+    },
+    {
+      "id": "handwriting",
+      "name": "Handwriting",
+      "priority": true,
+      "questions": [
+        {
+          "q": "The three handwriting features of formatting are spacing between letters, spacing between words/lines, and",
+          "choices": [
+            "the slant of the letters",
+            "the margins left on a page",
+            "whether letters sit above or below the line",
+            "how shaky the pen strokes are"
+          ],
+          "answer": 1,
+          "explanation": "From your key: formatting = spacing between letters, between words/lines, and margins left on a page."
+        },
+        {
+          "q": "Which handwriting characteristic is about spacing between letters, words and lines, and page margins?",
+          "choices": [
+            "Formatting",
+            "Line quality",
+            "Letterform",
+            "Line habits"
+          ],
+          "answer": 0,
+          "explanation": "From your key: formatting covers spacing and margins."
+        },
+        {
+          "q": "Line quality in handwriting is based on",
+          "choices": [
+            "the shape and slant of each letter",
+            "whether text is above or below the line",
+            "the margins left on the page",
+            "the flow of the letters (erratic or shaky?)"
+          ],
+          "answer": 3,
+          "explanation": "From your key: line quality is based on the flow of letters (erratic or shaky?)."
+        },
+        {
+          "q": "A writer’s strokes look shaky and erratic. Which characteristic does this describe?",
+          "choices": [
+            "Formatting",
+            "Letterform",
+            "Line habits",
+            "Line quality"
+          ],
+          "answer": 3,
+          "explanation": "From your key: line quality is about the flow of letters, such as shaky or erratic."
+        },
+        {
+          "q": "Letterform refers to",
+          "choices": [
+            "the shape, curve, angle, slant, size and connection of letters",
+            "the margin on the left of a page",
+            "whether letters flow smoothly",
+            "whether text sits above or below the line"
+          ],
+          "answer": 0,
+          "explanation": "From your key: letterform = shape/curve/angle/slant/size/connection of letters."
+        },
+        {
+          "q": "An examiner compares how two writers curve the letter “g” and how they connect their letters. Which characteristic is this?",
+          "choices": [
+            "Formatting",
+            "Letterform",
+            "Line quality",
+            "Line habits"
+          ],
+          "answer": 1,
+          "explanation": "From your key: the shape, curve and connection of letters is letterform."
+        },
+        {
+          "q": "Line habits describe",
+          "choices": [
+            "how far apart the words are",
+            "the shape of each letter",
+            "whether the text sits above or below the line",
+            "how the pen was held"
+          ],
+          "answer": 2,
+          "explanation": "From your key: line habits: is the text above or below the line?"
+        },
+        {
+          "q": "A writer’s words always float above the printed line. Which characteristic is this?",
+          "choices": [
+            "Line quality",
+            "Letterform",
+            "Line habits",
+            "Formatting"
+          ],
+          "answer": 2,
+          "explanation": "From your key: text above or below the line is a line habit."
+        },
+        {
+          "q": "A writer leaves wide margins and big gaps between words. Which characteristic is this?",
+          "choices": [
+            "Letterform",
+            "Line quality",
+            "Formatting",
+            "Line habits"
+          ],
+          "answer": 2,
+          "explanation": "From your key: spacing and margins are formatting."
+        },
+        {
+          "q": "Backhand writing is writing in which the slant of the letters is",
+          "choices": [
+            "to the right of vertical",
+            "to the left of vertical",
+            "exactly vertical",
+            "different in every letter"
+          ],
+          "answer": 1,
+          "explanation": "From your key: backhand = the slant of the letters is to the left of vertical."
+        },
+        {
+          "q": "An exemplar is",
+          "choices": [
+            "a forged signature",
+            "a sample of unknown origin found at the scene",
+            "a type of ink",
+            "a known sample used for comparison"
+          ],
+          "answer": 3,
+          "explanation": "From your key: an exemplar is a known sample used for comparison."
+        },
+        {
+          "q": "A suspect is asked to write a paragraph so it can be compared with a ransom note. The suspect’s paragraph is the",
+          "choices": [
+            "exemplar",
+            "questioned document",
+            "watermark",
+            "line habit"
+          ],
+          "answer": 0,
+          "explanation": "From your key: an exemplar is a known sample used for comparison. The ransom note is the questioned document."
+        },
+        {
+          "q": "Which is NOT one of the handwriting characteristics on your guide?",
+          "choices": [
+            "Formatting",
+            "Line quality",
+            "Letterform",
+            "Watermark"
+          ],
+          "answer": 3,
+          "explanation": "From your key: the handwriting features are formatting, line quality, letterform and line habits. A watermark is a document-paper feature."
+        }
+      ]
+    },
+    {
+      "id": "glass",
+      "name": "Glass",
+      "priority": true,
+      "questions": [
+        {
+          "q": "On which side of the glass is backscatter glass found?",
+          "choices": [
+            "The entry side",
+            "Both sides equally",
+            "The exit side",
+            "Only along the edges of the pane"
+          ],
+          "answer": 2,
+          "explanation": "From your key: your key’s answer: backscatter glass is found on the EXIT side."
+        },
+        {
+          "q": "According to your key, backscatter glass is found on the",
+          "choices": [
+            "exit side",
+            "side facing the shooter",
+            "bottom edge only",
+            "inside the frame only"
+          ],
+          "answer": 0,
+          "explanation": "From your key: backscatter glass is on the EXIT side."
+        },
+        {
+          "q": "Which bullet hole in a pane of glass is larger?",
+          "choices": [
+            "The entry hole",
+            "They are always the same size",
+            "The exit hole",
+            "Whichever hole came first"
+          ],
+          "answer": 2,
+          "explanation": "Standard fact (not filled in on your key): the exit side of the glass is larger and cratered."
+        },
+        {
+          "q": "How can you tell which of two bullet holes in glass came first?",
+          "choices": [
+            "The first hole is always the bigger one",
+            "Later fractures stop at earlier fracture lines",
+            "The first hole always has more conchoidal lines",
+            "The later fractures cross all earlier lines"
+          ],
+          "answer": 1,
+          "explanation": "From your key: later fractures stop at earlier fracture lines, so the hole whose lines are not stopped came first."
+        },
+        {
+          "q": "Fracture lines from hole X end when they run into fracture lines from hole Y. Which hole was made first?",
+          "choices": [
+            "Hole X",
+            "Hole Y",
+            "They were made at the same time",
+            "It cannot be determined"
+          ],
+          "answer": 1,
+          "explanation": "From your key: later fractures stop at earlier fracture lines, so Y’s lines stopped X’s. Y came first."
+        },
+        {
+          "q": "Concentric fractures form",
+          "choices": [
+            "a roughly circular pattern around the point of impact",
+            "straight lines starting at the point of impact",
+            "shell-like curved lines",
+            "cracks with no visible site of origin"
+          ],
+          "answer": 0,
+          "explanation": "From your key: concentric fractures form a roughly circular pattern around the point of impact."
+        },
+        {
+          "q": "Fractures that look like rings around the place where the glass was hit are",
+          "choices": [
+            "radial fractures",
+            "concentric fractures",
+            "conchoidal fractures",
+            "heat fractures"
+          ],
+          "answer": 1,
+          "explanation": "From your key: a roughly circular pattern around the point of impact = concentric."
+        },
+        {
+          "q": "Conchoidal fractures",
+          "choices": [
+            "form circles around the point of impact",
+            "contain shell-like curved lines",
+            "appear opposite the side of impact",
+            "have no visible site of origin"
+          ],
+          "answer": 1,
+          "explanation": "From your key: conchoidal fractures contain shell-like curved lines."
+        },
+        {
+          "q": "Which type of fracture has shell-like curved lines on its broken edge?",
+          "choices": [
+            "Concentric",
+            "Radial",
+            "Conchoidal",
+            "Heat"
+          ],
+          "answer": 2,
+          "explanation": "From your key: conchoidal = shell-like curved lines."
+        },
+        {
+          "q": "Radial fractures are",
+          "choices": [
+            "circular cracks around the impact point",
+            "shell-like lines on the broken edge",
+            "cracks that have no site of origin",
+            "primary fractures that appear opposite the side of impact"
+          ],
+          "answer": 3,
+          "explanation": "From your key: radial fractures are primary fractures that appear opposite the side of impact."
+        },
+        {
+          "q": "Which fracture type is a primary fracture that appears opposite the side of impact?",
+          "choices": [
+            "Concentric",
+            "Conchoidal",
+            "Heat",
+            "Radial"
+          ],
+          "answer": 3,
+          "explanation": "From your key: radial = primary fractures opposite the side of impact."
+        },
+        {
+          "q": "Heat fractures have",
+          "choices": [
+            "a clear point of impact with rings around it",
+            "no visible site of origin",
+            "shell-like curved lines",
+            "primary lines that radiate from a bullet hole"
+          ],
+          "answer": 1,
+          "explanation": "From your key: heat fractures have no visible site of origin."
+        },
+        {
+          "q": "A window cracks in a house fire. The cracks do not start from any impact point. These are",
+          "choices": [
+            "radial fractures",
+            "concentric fractures",
+            "conchoidal fractures",
+            "heat fractures"
+          ],
+          "answer": 3,
+          "explanation": "From your key: heat fractures have no visible site of origin."
+        },
+        {
+          "q": "Which of these fracture types would NOT help you locate a point of impact?",
+          "choices": [
+            "Radial fractures",
+            "Concentric fractures",
+            "Both radial and concentric fractures",
+            "Heat fractures"
+          ],
+          "answer": 3,
+          "explanation": "From your key: heat fractures have no visible site of origin, so there is no impact point to find."
+        }
+      ]
+    },
+    {
+      "id": "prints",
+      "name": "Prints & Impressions",
+      "priority": true,
+      "questions": [
+        {
+          "q": "Shoe tread patterns are what type of evidence?",
+          "choices": [
+            "Individual evidence",
+            "Direct evidence",
+            "Class evidence",
+            "Eyewitness evidence"
+          ],
+          "answer": 2,
+          "explanation": "From your key: shoe tread patterns are CLASS evidence."
+        },
+        {
+          "q": "Tire marks and shoe prints are which kind of evidence?",
+          "choices": [
+            "Pattern (class) evidence",
+            "Direct evidence",
+            "Individual DNA evidence",
+            "Testimonial evidence"
+          ],
+          "answer": 0,
+          "explanation": "From your key: tire marks and shoe prints are pattern/class evidence."
+        },
+        {
+          "q": "A shoe print at the scene matches the tread of a popular running shoe. This evidence points to",
+          "choices": [
+            "exactly one person",
+            "the person who owns the sidewalk",
+            "a group of people who wear that shoe",
+            "no one at all"
+          ],
+          "answer": 2,
+          "explanation": "From your key: shoe tread is class evidence, so it points to a group."
+        },
+        {
+          "q": "About how long a stretch of a tire impression should you collect?",
+          "choices": [
+            "About 3 cm",
+            "About 30 cm",
+            "About 3 m",
+            "About 30 m"
+          ],
+          "answer": 2,
+          "explanation": "From your key: collect about 3 m of a tire impression."
+        },
+        {
+          "q": "Which database is used to match tire patterns?",
+          "choices": [
+            "TreadMate",
+            "CODIS",
+            "AFIS",
+            "NamUs"
+          ],
+          "answer": 0,
+          "explanation": "From your key: the tire pattern database is TreadMate."
+        },
+        {
+          "q": "Which of these is needed to calculate how fast a car was going from its skid marks?",
+          "choices": [
+            "Total skid mark length",
+            "The driver’s age",
+            "The make of the car’s radio",
+            "The color of the car"
+          ],
+          "answer": 0,
+          "explanation": "From your key: skid-to-stop needs the weight of the car, road surface texture, total skid length, and braking efficiency."
+        },
+        {
+          "q": "Which list gives all four things needed for a skid-to-stop calculation?",
+          "choices": [
+            "Weight of the car, driver’s age, skid mark length, tire brand",
+            "Road texture, car color, braking efficiency, weather forecast",
+            "Weight of the car, road surface texture, total skid mark length, braking efficiency",
+            "Skid length, passengers, speed limit, tire pressure only"
+          ],
+          "answer": 2,
+          "explanation": "From your key: weight of the car, road surface texture, total skid mark length, and the car’s braking efficiency."
+        },
+        {
+          "q": "Skid marks are",
+          "choices": [
+            "made by a tire rotating while sliding sideways",
+            "left on the road by tires that lock up and slide",
+            "curved marks from damaged tires",
+            "made only by bicycles"
+          ],
+          "answer": 1,
+          "explanation": "From your key: skid marks are left by a vehicle’s tires when they lock up and slide."
+        },
+        {
+          "q": "Yaw marks are made by",
+          "choices": [
+            "a tire that is locked up and sliding straight",
+            "a damaged or overloaded tire",
+            "a tire that is rotating and sliding sideways",
+            "a shoe pressed into mud"
+          ],
+          "answer": 2,
+          "explanation": "From your key: yaw marks are made by a tire that is rotating and sliding sideways."
+        },
+        {
+          "q": "Tire scrubs are produced by",
+          "choices": [
+            "damaged or overloaded tires",
+            "tires that lock up and slide straight",
+            "tires that rotate and slide sideways",
+            "brand-new tires only"
+          ],
+          "answer": 0,
+          "explanation": "From your key: tire scrubs are produced by damaged or overloaded tires. They are usually curved and irregular in width."
+        },
+        {
+          "q": "Which describes a tire scrub mark?",
+          "choices": [
+            "Usually curved and irregular in width",
+            "Perfectly straight and even",
+            "A single straight dark line",
+            "Always a perfect circle"
+          ],
+          "answer": 0,
+          "explanation": "From your key: tire scrubs are usually curved and irregular in width."
+        },
+        {
+          "q": "A car is in a curve, its wheels still turning, but it slides sideways. The marks it leaves are",
+          "choices": [
+            "skid marks",
+            "tire scrubs",
+            "yaw marks",
+            "plastic impressions"
+          ],
+          "answer": 2,
+          "explanation": "From your key: yaw marks come from a tire that is rotating and sliding sideways."
+        },
+        {
+          "q": "A driver slams the brakes, and the wheels lock up while the car slides straight. The marks are",
+          "choices": [
+            "yaw marks",
+            "tire scrubs",
+            "a TreadMate",
+            "skid marks"
+          ],
+          "answer": 3,
+          "explanation": "From your key: skid marks are left when tires lock up and slide."
+        },
+        {
+          "q": "Plastic impressions (such as a print in soft mud) can be easily lost, so you should",
+          "choices": [
+            "wait until the lab arrives",
+            "walk around them to look closer",
+            "photograph them immediately",
+            "pour water on them to clean them"
+          ],
+          "answer": 2,
+          "explanation": "From your key: plastic impressions can be easily lost and should be photographed immediately."
+        },
+        {
+          "q": "Which step is first for a plastic impression that could be damaged by weather or foot traffic?",
+          "choices": [
+            "Cast it a week later",
+            "Cover it and leave it",
+            "Collect only 3 cm of it",
+            "Photograph it immediately"
+          ],
+          "answer": 3,
+          "explanation": "From your key: plastic impressions can be easily lost and should be photographed immediately."
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "deck": "Evidence",
+      "term": "Forensic science",
+      "definition": "The application of scientific knowledge to the analysis of crime scene evidence.",
+      "example": "A lab analyst compares fibers from a victim’s coat with fibers found on a suspect’s sweater."
+    },
+    {
+      "deck": "Evidence",
+      "term": "Direct evidence",
+      "definition": "Actual viewing of a crime.",
+      "example": "An eyewitness who saw the robbery happen."
+    },
+    {
+      "deck": "Evidence",
+      "term": "Circumstantial (indirect) evidence",
+      "definition": "Evidence that implies a crime occurred, such as hair, DNA and fingerprints.",
+      "example": "A suspect’s fingerprints on a broken window."
+    },
+    {
+      "deck": "Evidence",
+      "term": "Individual evidence",
+      "definition": "Evidence that points to a single individual.",
+      "example": "DNA or a fingerprint."
+    },
+    {
+      "deck": "Evidence",
+      "term": "Class evidence",
+      "definition": "Evidence that points to a group rather than one person.",
+      "example": "Blood type, hair, fiber, shoe tread."
+    },
+    {
+      "deck": "Evidence",
+      "term": "Locard’s Exchange Principle",
+      "definition": "A perpetrator will leave a trace of themselves at the scene and take a trace with them. Applies to trace/transfer evidence.",
+      "example": "A burglar leaves a fiber from his jacket and carries away glass fragments on his shoes."
+    },
+    {
+      "deck": "Evidence",
+      "term": "Eyewitness testimony factors",
+      "definition": "Time, emotional involvement, stress, visual ability, questioning tactics.",
+      "example": "A witness who saw the event in the dark under extreme stress may misremember details."
+    },
+    {
+      "deck": "Crime Scene Investigation",
+      "term": "Crime scene reconstruction",
+      "definition": "Forming a hypothesis of the sequence of events, from before the crime was committed through its commission.",
+      "example": "Using glass fractures and blood patterns to decide the order of events."
+    },
+    {
+      "deck": "Crime Scene Investigation",
+      "term": "Chain of custody",
+      "definition": "The documented record of everyone who handled the evidence. It starts with the first officer on the scene, and without it evidence may not be admitted into court.",
+      "example": "An evidence log signed each time a bag changes hands."
+    },
+    {
+      "deck": "Crime Scene Investigation",
+      "term": "Search methods (standard)",
+      "definition": "Line/strip, grid, spiral, zone/quadrant, wheel/ray. (Standard; not filled in on your key.)",
+      "example": "Searchers walking shoulder to shoulder across a field is a line search."
+    },
+    {
+      "deck": "Hair",
+      "term": "Layers of hair",
+      "definition": "From the outside in: cuticle, cortex, medulla.",
+      "example": "The medulla is the center of the hair."
+    },
+    {
+      "deck": "Hair",
+      "term": "Cuticle patterns",
+      "definition": "Imbricate (flattened overlapping scales, humans), coronal (crown-like, small rodents/bats), spinous (pointed petals, cats/minks/seals).",
+      "example": "Human hair shows an imbricate cuticle."
+    },
+    {
+      "deck": "Hair",
+      "term": "Medulla patterns",
+      "definition": "Absent, continuous, fragmented, interrupted, stacked.",
+      "example": "A hair with a medulla running unbroken from end to end is continuous."
+    },
+    {
+      "deck": "Hair",
+      "term": "Medullary index",
+      "definition": "Medulla width divided by hair width. Humans: less than 1/3. Animals: greater than 1/2.",
+      "example": "20 µm medulla in a 40 µm hair = 0.5, so animal."
+    },
+    {
+      "deck": "Hair",
+      "term": "Anagen",
+      "definition": "Hair growth phase: actively growing, up to 5 years.",
+      "example": "Most scalp hairs are in anagen."
+    },
+    {
+      "deck": "Hair",
+      "term": "Nuclear DNA in hair",
+      "definition": "Found in the hair follicle (root).",
+      "example": "A hair pulled out with its root can be used for DNA testing."
+    },
+    {
+      "deck": "Fiber",
+      "term": "Natural fibers",
+      "definition": "Come from plants, animals and minerals: linen, cotton, asbestos, wool, silk, fiberglass.",
+      "example": "Cotton comes from a plant and wool from sheep."
+    },
+    {
+      "deck": "Fiber",
+      "term": "Synthetic fibers",
+      "definition": "Rayon, polyester, nylon, spandex, elastic.",
+      "example": "A nylon jacket thread."
+    },
+    {
+      "deck": "Fiber",
+      "term": "Flame test",
+      "definition": "Natural fibers burn and leave ash. Synthetic fibers melt and leave a plastic bead.",
+      "example": "A burning polyester thread melts into a hard bead."
+    },
+    {
+      "deck": "Fingerprints",
+      "term": "Ridge characteristics",
+      "definition": "Bifurcation, bridge, hook/spur, eye (also standard: ridge ending, dot/island, enclosure).",
+      "example": "A bifurcation is a ridge that forks in two."
+    },
+    {
+      "deck": "Documents",
+      "term": "Counterfeit-detecting pen",
+      "definition": "Leaves a bluish-black mark on counterfeit money.",
+      "example": "A cashier marks a suspicious bill."
+    },
+    {
+      "deck": "Documents",
+      "term": "Watermark",
+      "definition": "A design incorporated into the paper during manufacturing.",
+      "example": "The faint portrait you see when holding a bill to light."
+    },
+    {
+      "deck": "Documents",
+      "term": "Traced forgery",
+      "definition": "A forgery made by writing on top of a genuine signature.",
+      "example": "Tracing over a real signature to fake a check."
+    },
+    {
+      "deck": "Documents",
+      "term": "Chromatography",
+      "definition": "The technique used to analyze ink.",
+      "example": "Comparing the dye bands of two pens."
+    },
+    {
+      "deck": "Handwriting",
+      "term": "Formatting",
+      "definition": "Spacing between letters, between words/lines, and the margins left on a page.",
+      "example": "A writer who always leaves a wide left margin."
+    },
+    {
+      "deck": "Handwriting",
+      "term": "Line quality",
+      "definition": "Based on the flow of the letters. Is the writing erratic or shaky?",
+      "example": "A tremor produces shaky lines."
+    },
+    {
+      "deck": "Handwriting",
+      "term": "Letterform",
+      "definition": "The shape, curve, angle, slant, size and connection of letters.",
+      "example": "How a writer loops their lowercase “l”."
+    },
+    {
+      "deck": "Handwriting",
+      "term": "Line habits",
+      "definition": "Whether the text is above or below the line.",
+      "example": "Words that always float above the baseline."
+    },
+    {
+      "deck": "Handwriting",
+      "term": "Exemplar",
+      "definition": "A known sample used for comparison.",
+      "example": "A suspect’s requested writing sample."
+    },
+    {
+      "deck": "Glass",
+      "term": "Backscatter glass",
+      "definition": "On your key, found on the EXIT side of the glass.",
+      "example": "Look on the exit side for backscatter."
+    },
+    {
+      "deck": "Glass",
+      "term": "Bullet entry and exit holes",
+      "definition": "The exit hole is larger and more cratered than the entry hole. Later fractures stop at earlier fracture lines, which tells you which hole came first.",
+      "example": "A fracture that stops at another crack was made second."
+    },
+    {
+      "deck": "Glass",
+      "term": "Conchoidal fractures",
+      "definition": "Contain shell-like curved lines.",
+      "example": "Curved ripple lines on the broken edge."
+    },
+    {
+      "deck": "Glass",
+      "term": "Radial fractures",
+      "definition": "Primary fractures that appear opposite the side of impact.",
+      "example": "Spokes radiating from the impact point."
+    },
+    {
+      "deck": "Prints & Impressions",
+      "term": "Shoe tread",
+      "definition": "Class evidence. Tire marks and shoe prints are pattern/class evidence.",
+      "example": "A tread that matches a popular brand points to a group."
+    },
+    {
+      "deck": "Prints & Impressions",
+      "term": "Tire impressions",
+      "definition": "Collect about 3 m. Pattern database: TreadMate.",
+      "example": "Photograph and cast about 3 m of the track."
+    },
+    {
+      "deck": "Prints & Impressions",
+      "term": "Skid-to-stop calculation",
+      "definition": "Needs the weight of the car, road surface texture, total skid mark length, and the car’s braking efficiency.",
+      "example": "Estimating a car’s speed before it braked."
+    },
+    {
+      "deck": "Fingerprints",
+      "term": "Fingerprint patterns",
+      "definition": "Loop, arch, whorl. The loop is the most common.",
+      "example": "Most people have loops on most fingers."
+    },
+    {
+      "deck": "Evidence",
+      "term": "Ronald Cotton and the Innocence Project",
+      "definition": "The Cotton case showed eyewitness testimony can be wrong. The Innocence Project: 70% of wrongful convictions involved faulty eyewitness testimony.",
+      "example": "A confident but mistaken identification."
+    },
+    {
+      "deck": "Hair",
+      "term": "Phases of hair growth (A-C-T)",
+      "definition": "Anagen = actively growing (up to 5 years); Catagen = not growing, resting/transition; Telogen = dying and falling out (2-6 months).",
+      "example": "Hairs in telogen are the ones that shed."
+    },
+    {
+      "deck": "Prints & Impressions",
+      "term": "Skid vs. yaw vs. scrub marks",
+      "definition": "Skid = tires lock up and slide; yaw = tire rotating while sliding sideways; scrub = damaged or overloaded tire, curved and irregular width.",
+      "example": "Straight dark streaks after hard braking are skid marks."
+    }
+  ],
+  "passages": [],
+  "tips": [
+    "Hair growth phases spell ACT: Anagen (actively growing, up to 5 years), Catagen (resting/transition), Telogen (dying and falling out, 2-6 months).",
+    "Flame test: natural fibers burn to ASH (think campfire wood). Synthetic fibers MELT into a plastic BEAD (think plastic wrap in a fire).",
+    "Direct = Did you SEE it? Direct evidence is actually viewing the crime. Circumstantial = Clues that only imply it (hair, DNA, fingerprints).",
+    "Individual = ONE person (DNA, fingerprints). Class = a CROWD (blood type, hair, fiber, shoe tread).",
+    "Fingerprint patterns: LAW = Loop, Arch, Whorl. The Loop is the most common.",
+    "Fingerprint reagents: Ninhydrin for paper (N and P), Powders for glass (P and G).",
+    "Glass fractures: Radial = Rays opposite the side of impact; Concentric = Circles around the impact point; Conchoidal = shell Curves; Heat = no origin.",
+    "On your key, backscatter glass is on the EXIT side, and the exit hole is the larger one. Remember “Exit = Extra big.”",
+    "Tire marks: Skid = wheels locked and sliding straight; Yaw = rolling while sliding sideways; Scrub = damaged/overloaded tire (curved, uneven width). Collect about 3 m of a tire impression and search TreadMate.",
+    "Handwriting has four parts: Formatting (spacing/margins), Line quality (flow/shaky), Letterform (shape/slant), Line habits (above/below the line). An exemplar is the known sample you compare to."
+  ]
+}

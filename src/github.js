@@ -1,4 +1,4 @@
-import { publishBlockers } from "./logic.js";
+import { classIndexRow, publishBlockers } from "./logic.js";
 
 export const REPO = { owner: "jmnco", name: "final-exam-study", branch: "main" };
 
@@ -33,11 +33,7 @@ export function contentFiles(working) {
   if (blockers.length) throw new Error(blockers[0]);
   const files = [];
   const index = {
-    classes: working.index.classes.map((entry) => ({
-      id: entry.id,
-      file: entry.file,
-      name: entry.name,
-    })),
+    classes: working.index.classes.map((entry) => classIndexRow(entry)),
   };
   files.push({ path: "data/index.json", text: pretty(index) });
   for (const entry of working.index.classes) {

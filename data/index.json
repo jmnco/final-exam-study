@@ -3,27 +3,35 @@
     {
       "id": "ap-lit",
       "file": "ap-lit.json",
-      "name": "AP Literature & Composition"
+      "name": "AP Literature & Composition",
+      "short": "AP Lit",
+      "accent": "#0f6f6a"
     },
     {
-      "id": "class-2",
-      "file": "class-2.json",
-      "name": "Class 2"
+      "id": "forensics",
+      "file": "forensics.json",
+      "name": "Forensics",
+      "short": "Forensics",
+      "accent": "#9a3412"
     },
     {
-      "id": "class-3",
-      "file": "class-3.json",
-      "name": "Class 3"
+      "id": "ap-physics-1",
+      "file": "ap-physics-1.json",
+      "name": "AP Physics 1",
+      "short": "Physics",
+      "accent": "#1d4f91"
     },
     {
       "id": "class-4",
       "file": "class-4.json",
-      "name": "Class 4"
+      "name": "Class 4",
+      "short": "Class 4"
     },
     {
       "id": "class-5",
       "file": "class-5.json",
-      "name": "Class 5"
+      "name": "Class 5",
+      "short": "Class 5"
     }
   ]
 }

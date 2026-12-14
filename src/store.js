@@ -1,6 +1,7 @@
 import { requestRender } from "./bus.js";
 import {
   applyClassBind,
+  classIndexRow,
   detectImport,
   ensureCollections,
   moveItem,
@@ -63,11 +64,15 @@ function sanitize(working) {
     const id = String(entry.id);
     seen.add(id);
     ensureCollections(data);
-    index.push({
-      id,
-      file: safeFile(entry.file, id),
-      name: String(entry.name || data.class || id),
-    });
+    index.push(
+      classIndexRow({
+        id,
+        file: safeFile(entry.file, id),
+        name: String(entry.name || data.class || id),
+        short: entry.short,
+        accent: entry.accent,
+      }),
+    );
     if (typeof data.class !== "string") data.class = index.at(-1).name;
     classes[id] = data;
   }
@@ -324,6 +329,10 @@ export const store = {
     } else {
       localEntry.name = remoteEntry.name;
       localEntry.file = remoteEntry.file;
+      if (remoteEntry.short) localEntry.short = remoteEntry.short;
+      else delete localEntry.short;
+      if (remoteEntry.accent) localEntry.accent = remoteEntry.accent;
+      else delete localEntry.accent;
     }
     this.working.classes[classId] = structuredClone(published.classes[classId]);
     ensureCollections(this.working.classes[classId]);
@@ -351,7 +360,15 @@ export function workingFromBundle(bundle) {
     const data = cloneClass(entry.data);
     const name = String(entry.name || data.class || id);
     data.class = name;
-    index.push({ id, file: safeFile(entry.file, id), name });
+    index.push(
+      classIndexRow({
+        id,
+        file: safeFile(entry.file, id),
+        name,
+        short: entry.short,
+        accent: entry.accent,
+      }),
+    );
     classes[id] = data;
   }
   return { index: { classes: index }, classes };
@@ -367,7 +384,15 @@ export function workingFromSnapshot(snapshot) {
     const copy = cloneClass(data);
     const name = String(entry.name || copy.class || id);
     copy.class = name;
-    index.push({ id, file: safeFile(entry.file, id), name });
+    index.push(
+      classIndexRow({
+        id,
+        file: safeFile(entry.file, id),
+        name,
+        short: entry.short,
+        accent: entry.accent,
+      }),
+    );
     classes[id] = copy;
   }
   return { index: { classes: index }, classes };
@@ -385,9 +410,7 @@ export function parseImport(text) {
 export function bundleFromWorking(working) {
   return {
     classes: working.index.classes.map((entry) => ({
-      id: entry.id,
-      file: entry.file,
-      name: entry.name,
+      ...classIndexRow(entry),
       data: working.classes[entry.id],
     })),
   };

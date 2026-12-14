@@ -71,10 +71,48 @@ test("ensureCollections does not dirty the published AP Lit file", () => {
 });
 
 test("empty classes are placeholders and hide every section", () => {
-  const empty = JSON.parse(readFileSync(new URL("../data/classes/class-2.json", import.meta.url), "utf8"));
-  assert.equal(empty.class, "Class 2");
+  const empty = JSON.parse(readFileSync(new URL("../data/classes/class-4.json", import.meta.url), "utf8"));
+  assert.equal(empty.class, "Class 4");
   assert.equal(isPlaceholder(empty), true);
   assert.deepEqual(sectionFlags(empty), { quiz: false, cards: false, passages: false, tips: false });
+});
+
+test("forensics and physics fill two tabs and hide empty passages", () => {
+  const index = JSON.parse(readFileSync(new URL("../data/index.json", import.meta.url), "utf8"));
+  assert.deepEqual(
+    index.classes.map((entry) => entry.id),
+    ["ap-lit", "forensics", "ap-physics-1", "class-4", "class-5"],
+  );
+  assert.equal(index.classes[1].short, "Forensics");
+  assert.equal(index.classes[2].short, "Physics");
+  assert.equal(index.classes[2].name, "AP Physics 1");
+  assert.match(index.classes[1].accent, /^#[0-9a-f]{6}$/);
+  assert.match(index.classes[2].accent, /^#[0-9a-f]{6}$/);
+  const forensics = JSON.parse(readFileSync(new URL("../data/classes/forensics.json", import.meta.url), "utf8"));
+  const physics = JSON.parse(readFileSync(new URL("../data/classes/ap-physics-1.json", import.meta.url), "utf8"));
+  assert.equal(forensics.class, "Forensics");
+  assert.equal(forensics.topics.reduce((sum, topic) => sum + topic.questions.length, 0), 131);
+  assert.equal(forensics.flashcards.length, 40);
+  assert.equal(forensics.tips.length, 10);
+  assert.deepEqual(forensics.passages, []);
+  assert.equal(sectionFlags(forensics).passages, false);
+  assert.equal(sectionFlags(forensics).quiz, true);
+  assert.equal(sectionFlags(forensics).cards, true);
+  assert.equal(sectionFlags(forensics).tips, true);
+  assert.equal(physics.class, "AP Physics 1");
+  assert.equal(physics.topics.reduce((sum, topic) => sum + topic.questions.length, 0), 162);
+  assert.equal(physics.flashcards.length, 45);
+  assert.equal(physics.tips.length, 10);
+  assert.deepEqual(physics.passages, []);
+  assert.equal(sectionFlags(physics).passages, false);
+  for (const topic of [...forensics.topics, ...physics.topics]) {
+    for (const question of topic.questions) assert.deepEqual(questionErrors(question), []);
+  }
+  for (const card of [...forensics.flashcards, ...physics.flashcards]) assert.deepEqual(cardErrors(card), []);
+  const displacement = physics.topics[0].questions.find((question) => question.q.includes("40 m east"));
+  assert.match(displacement.explanation, /√\(40² \+ 30²\)/);
+  const friction = physics.topics.find((topic) => topic.id === "friction").questions[0];
+  assert.equal(friction.choices[0], "Ff = μk FN");
 });
 
 test("answer order is shuffled without losing the correct choice", () => {
