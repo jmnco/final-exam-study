@@ -5,6 +5,7 @@ self.addEventListener("fetch", (event) => {
   if (request.method !== "GET") return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  if (url.pathname.includes("/assets/cram/") || url.pathname.endsWith(".pdf")) return;
   event.respondWith(networkFirst(request));
 });
 

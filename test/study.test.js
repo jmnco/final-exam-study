@@ -273,6 +273,22 @@ test("study focus uses the weakest quizzed topic, then a priority topic", () => 
   assert.equal(focusTopic(topics, { a: { seen: 2, correct: 2 }, b: { seen: 2, correct: 2 } }).id, "a");
 });
 
+test("each course links a night-before cram sheet", () => {
+  const expected = {
+    "ap-lit.json": ["AP-Lit-Cram.pdf", 14],
+    "forensics.json": ["Forensics-Cram.pdf", 5],
+    "ap-physics-1.json": ["AP-Physics-1-Cram.pdf", 6],
+    "class-4.json": ["Calc-AB-Cram.pdf", 12],
+    "class-5.json": ["AP-Psych-Cram.pdf", 6],
+  };
+  for (const [file, [name, pages]] of Object.entries(expected)) {
+    const data = JSON.parse(readFileSync(new URL(`../data/classes/${file}`, import.meta.url), "utf8"));
+    assert.deepEqual(data.cram, { file: name, pages });
+    const pdf = readFileSync(new URL(`../assets/cram/${name}`, import.meta.url));
+    assert.equal(pdf.subarray(0, 5).toString(), "%PDF-");
+  }
+});
+
 test("import detection and ids", () => {
   assert.equal(detectImport(apLit).type, "class");
   assert.equal(detectImport({ classes: [{ id: "bio", data: { class: "Bio" } }] }).type, "bundle");

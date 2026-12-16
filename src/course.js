@@ -167,6 +167,21 @@ function progressLine(classId) {
   return `${correct} of ${seen} quiz answers correct so far.`;
 }
 
+function cramRow(data) {
+  const cram = data?.cram;
+  if (!cram?.file || !Number.isInteger(cram.pages) || cram.pages < 1) return "";
+  const href = `${import.meta.env.BASE_URL}assets/cram/${encodeURIComponent(cram.file)}`;
+  const pages = `${cram.pages} page${cram.pages === 1 ? "" : "s"}`;
+  return `
+    <li class="cram-row">
+      <a class="line-btn" href="${esc(href)}" target="_blank" rel="noopener noreferrer">
+        <span>Night-before cram sheet (PDF)</span>
+        <span class="chip-count">${esc(pages)}</span>
+      </a>
+      <a class="btn" href="${esc(href)}" download="${esc(cram.file)}">Download</a>
+    </li>`;
+}
+
 function pathSteps(data) {
   const flags = sectionFlags(data);
   const steps = [];
@@ -199,6 +214,7 @@ export function renderCourseOverview(classId, data) {
     <section>
       <h2>In this course</h2>
       <ul class="line-list">
+        ${cramRow(data)}
         ${modules
           .map(
             (module) => `
