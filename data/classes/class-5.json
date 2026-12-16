@@ -3845,5 +3845,7 @@
       ]
     }
   ],
-  "cram": { "file": "AP-Psych-Cram.pdf", "pages": 6 }
+  "cram": [
+    { "title": "Night-before cram sheet (PDF)", "file": "AP-Psych-Cram.pdf", "pages": 6 }
+  ]
 }

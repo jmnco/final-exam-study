@@ -167,19 +167,27 @@ function progressLine(classId) {
   return `${correct} of ${seen} quiz answers correct so far.`;
 }
 
+function cramSheets(data) {
+  const sheets = Array.isArray(data?.cram) ? data.cram : data?.cram?.file ? [data.cram] : [];
+  return sheets.filter((sheet) => sheet?.file && Number.isInteger(sheet.pages) && sheet.pages > 0);
+}
+
 function cramRow(data) {
-  const cram = data?.cram;
-  if (!cram?.file || !Number.isInteger(cram.pages) || cram.pages < 1) return "";
-  const href = `${import.meta.env.BASE_URL}assets/cram/${encodeURIComponent(cram.file)}`;
-  const pages = `${cram.pages} page${cram.pages === 1 ? "" : "s"}`;
-  return `
+  return cramSheets(data)
+    .map((sheet) => {
+      const href = `${import.meta.env.BASE_URL}assets/cram/${encodeURIComponent(sheet.file)}`;
+      const pages = `${sheet.pages} page${sheet.pages === 1 ? "" : "s"}`;
+      const title = sheet.title || "Cram sheet (PDF)";
+      return `
     <li class="cram-row">
       <a class="line-btn" href="${esc(href)}" target="_blank" rel="noopener noreferrer">
-        <span>Night-before cram sheet (PDF)</span>
+        <span>${esc(title)}</span>
         <span class="chip-count">${esc(pages)}</span>
       </a>
-      <a class="btn" href="${esc(href)}" download="${esc(cram.file)}">Download</a>
+      <a class="btn" href="${esc(href)}" download="${esc(sheet.file)}">Download</a>
     </li>`;
+    })
+    .join("");
 }
 
 function pathSteps(data) {

@@ -1762,5 +1762,7 @@
     "Tire marks: Skid = wheels locked and sliding straight; Yaw = rolling while sliding sideways; Scrub = damaged/overloaded tire (curved, uneven width). Collect about 3 m of a tire impression and search TreadMate.",
     "Handwriting has four parts: Formatting (spacing/margins), Line quality (flow/shaky), Letterform (shape/slant), Line habits (above/below the line). An exemplar is the known sample you compare to."
   ],
-  "cram": { "file": "Forensics-Cram.pdf", "pages": 5 }
+  "cram": [
+    { "title": "Night-before cram sheet (PDF)", "file": "Forensics-Cram.pdf", "pages": 5 }
+  ]
 }
