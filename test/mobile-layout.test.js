@@ -31,6 +31,7 @@ test("flashcards accept a horizontal swipe and the worker prefers the network", 
   const fetchAt = sw.indexOf("await fetch(request)");
   const cacheAt = sw.indexOf("cache.match");
   assert.ok(fetchAt > -1 && cacheAt > fetchAt);
+  assert.ok(sw.indexOf("/assets/cram/") < sw.indexOf("cache.put"));
   assert.equal(manifest.display, "standalone");
   assert.equal(manifest.icons.length >= 2, true);
 });

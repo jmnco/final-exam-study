@@ -3,7 +3,7 @@
 import json, sys, re, collections, os
 
 KEYS = ["class", "about", "topics", "flashcards", "passages", "tips"]
-OPTIONAL = ["mode", "calculator", "practiceSheets", "formulas"]
+OPTIONAL = ["mode", "calculator", "practiceSheets", "formulas", "cram"]
 def nonempty_str(v): return isinstance(v, str) and v.strip() != ""
 def check_extensions(d, errs):
     """Validate the optional math-mode fields."""
@@ -55,6 +55,14 @@ def check_extensions(d, errs):
             if not nonempty_str(g.get("group")) or not g.get("items"): errs.append(f"formula group bad {g.get('group')}")
             for it in g.get("items", []):
                 if not (nonempty_str(it.get("name")) and nonempty_str(it.get("formula")) and isinstance(it.get("note"), str)): errs.append(f"formula item bad in {g.get('group')}: {it}")
+    if "cram" in d:
+        c = d["cram"]
+        file = c.get("file") if isinstance(c, dict) else None
+        pages = c.get("pages") if isinstance(c, dict) else None
+        if not (nonempty_str(file) and file.endswith(".pdf") and "/" not in file and "\\" not in file):
+            errs.append("cram.file must be a pdf file name")
+        if type(pages) is not int or pages < 1:
+            errs.append("cram.pages must be a positive integer")
 def validate(path, expect_class, min_q, min_fc, min_tips, strict=True):
     errs, warns = [], []
     try:
@@ -109,6 +117,7 @@ def validate(path, expect_class, min_q, min_fc, min_tips, strict=True):
     if "calculator" in d: ext.append(f"calculator sets {len(d['calculator']['sets'])} x {[len(s['questions']) for s in d['calculator']['sets']]}")
     if "practiceSheets" in d: ext.append(f"practiceSheets {len(d['practiceSheets'])} ({sum(len(s['problems']) for s in d['practiceSheets'])} problems)")
     if "formulas" in d: ext.append(f"formula groups {len(d['formulas'])}")
+    if isinstance(d.get("cram"), dict): ext.append(f"cram {d['cram'].get('file')} ({d['cram'].get('pages')} pages)")
     pct = 100 * longest / max(total, 1)
     if pct > 35 and not strict: warns.append(f"correct answer is strictly the longest in {pct:.0f}% of questions (legacy file, not enforced)")
     elif pct > 35: errs.append(f"correct answer is strictly the longest in {pct:.0f}% of questions (limit 35%)")
