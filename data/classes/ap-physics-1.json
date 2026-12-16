@@ -2717,5 +2717,7 @@
       ]
     }
   ],
-  "cram": { "file": "AP-Physics-1-Cram.pdf", "pages": 6 }
+  "cram": [
+    { "title": "Night-before cram sheet (PDF)", "file": "AP-Physics-1-Cram.pdf", "pages": 6 }
+  ]
 }

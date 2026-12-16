@@ -56,13 +56,27 @@ def check_extensions(d, errs):
             for it in g.get("items", []):
                 if not (nonempty_str(it.get("name")) and nonempty_str(it.get("formula")) and isinstance(it.get("note"), str)): errs.append(f"formula item bad in {g.get('group')}: {it}")
     if "cram" in d:
-        c = d["cram"]
-        file = c.get("file") if isinstance(c, dict) else None
-        pages = c.get("pages") if isinstance(c, dict) else None
-        if not (nonempty_str(file) and file.endswith(".pdf") and "/" not in file and "\\" not in file):
-            errs.append("cram.file must be a pdf file name")
-        if type(pages) is not int or pages < 1:
-            errs.append("cram.pages must be a positive integer")
+        sheets = d["cram"]
+        if not isinstance(sheets, list) or not sheets:
+            errs.append("cram must be a non-empty list of pdfs")
+        else:
+            seen = set()
+            for i, c in enumerate(sheets):
+                label = f"cram[{i}]"
+                if not isinstance(c, dict):
+                    errs.append(f"{label} must be an object")
+                    continue
+                file = c.get("file")
+                pages = c.get("pages")
+                if not nonempty_str(c.get("title")): errs.append(f"{label}.title missing")
+                if not (nonempty_str(file) and file.endswith(".pdf") and "/" not in file and "\\" not in file):
+                    errs.append(f"{label}.file must be a pdf file name")
+                elif file in seen:
+                    errs.append(f"duplicate cram file {file}")
+                else:
+                    seen.add(file)
+                if type(pages) is not int or pages < 1:
+                    errs.append(f"{label}.pages must be a positive integer")
 def validate(path, expect_class, min_q, min_fc, min_tips, strict=True):
     errs, warns = [], []
     try:
@@ -117,7 +131,8 @@ def validate(path, expect_class, min_q, min_fc, min_tips, strict=True):
     if "calculator" in d: ext.append(f"calculator sets {len(d['calculator']['sets'])} x {[len(s['questions']) for s in d['calculator']['sets']]}")
     if "practiceSheets" in d: ext.append(f"practiceSheets {len(d['practiceSheets'])} ({sum(len(s['problems']) for s in d['practiceSheets'])} problems)")
     if "formulas" in d: ext.append(f"formula groups {len(d['formulas'])}")
-    if isinstance(d.get("cram"), dict): ext.append(f"cram {d['cram'].get('file')} ({d['cram'].get('pages')} pages)")
+    if isinstance(d.get("cram"), list):
+        ext.append("cram " + ", ".join(f"{c.get('file')} ({c.get('pages')})" for c in d["cram"] if isinstance(c, dict)))
     pct = 100 * longest / max(total, 1)
     if pct > 35 and not strict: warns.append(f"correct answer is strictly the longest in {pct:.0f}% of questions (legacy file, not enforced)")
     elif pct > 35: errs.append(f"correct answer is strictly the longest in {pct:.0f}% of questions (limit 35%)")

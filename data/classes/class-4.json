@@ -3524,5 +3524,9 @@
       ]
     }
   ],
-  "cram": { "file": "Calc-AB-Cram.pdf", "pages": 12 }
+  "cram": [
+    { "title": "Night-before cram sheet (PDF)", "file": "Calc-AB-Cram.pdf", "pages": 12 },
+    { "title": "Morning-of cram sheet (PDF)", "file": "Calc-AB-Morning.pdf", "pages": 3 },
+    { "title": "Calculator practice sheet: worked key (PDF)", "file": "Calc-Calculator-Practice-Key.pdf", "pages": 7 }
+  ]
 }
