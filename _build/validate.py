@@ -3,7 +3,7 @@
 import json, sys, re, collections, os
 
 KEYS = ["class", "about", "topics", "flashcards", "passages", "tips"]
-OPTIONAL = ["mode", "calculator", "practiceSheets", "formulas", "cram"]
+OPTIONAL = ["mode", "calculator", "practiceSheets", "formulas", "cram", "quizGame"]
 def nonempty_str(v): return isinstance(v, str) and v.strip() != ""
 def check_extensions(d, errs):
     """Validate the optional math-mode fields."""
@@ -131,6 +131,8 @@ def validate(path, expect_class, min_q, min_fc, min_tips, strict=True):
     if "calculator" in d: ext.append(f"calculator sets {len(d['calculator']['sets'])} x {[len(s['questions']) for s in d['calculator']['sets']]}")
     if "practiceSheets" in d: ext.append(f"practiceSheets {len(d['practiceSheets'])} ({sum(len(s['problems']) for s in d['practiceSheets'])} problems)")
     if "formulas" in d: ext.append(f"formula groups {len(d['formulas'])}")
+    if "quizGame" in d and not (nonempty_str(d["quizGame"]) and d["quizGame"].endswith(".json") and "/" not in d["quizGame"]):
+        errs.append("quizGame must be a json file name")
     if isinstance(d.get("cram"), list):
         ext.append("cram " + ", ".join(f"{c.get('file')} ({c.get('pages')})" for c in d["cram"] if isinstance(c, dict)))
     pct = 100 * longest / max(total, 1)

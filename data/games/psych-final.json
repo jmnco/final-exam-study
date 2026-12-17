@@ -1,0 +1,3040 @@
+{
+  "id": "psych-final",
+  "classId": "class-5",
+  "title": "Psych Final Exam",
+  "units": [
+    {
+      "id": "foundations",
+      "name": "Foundations & History",
+      "items": [
+        1
+      ]
+    },
+    {
+      "id": "research",
+      "name": "Research Methods",
+      "items": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "biological",
+      "name": "Biological Bases of Behavior",
+      "items": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "id": "sensation",
+      "name": "Sensation",
+      "items": [
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "perception",
+      "name": "Perception",
+      "items": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "id": "memory",
+      "name": "Memory",
+      "items": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "id": "cognition",
+      "name": "Cognition & Language",
+      "items": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "id": "consciousness",
+      "name": "Consciousness",
+      "items": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ]
+    },
+    {
+      "id": "intelligence",
+      "name": "Intelligence",
+      "items": [
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "pf-001",
+      "item": 1,
+      "theme": "Behavioral perspective",
+      "unit": "foundations",
+      "q": "A teacher stops a student's talking by taking away free time and praising quiet work. Which perspective is she using?",
+      "choices": [
+        "Behavioral, because actions are shaped by rewards and punishments",
+        "Psychodynamic, because the talking expresses an unconscious wish",
+        "Humanistic, because the student is moving toward self-actualization",
+        "Evolutionary, because talking helped ancestors survive"
+      ],
+      "answer": 0,
+      "explanation": "The behavioral perspective explains observable actions through learning, especially reinforcement and punishment."
+    },
+    {
+      "id": "pf-002",
+      "item": 1,
+      "theme": "Evolutionary perspective",
+      "unit": "foundations",
+      "q": "People in many cultures are especially quick to notice snakes. An evolutionary psychologist would say this is because",
+      "choices": [
+        "the fear is stored in the unconscious from early childhood",
+        "a quick fear of snakes helped ancestors survive and reproduce",
+        "parents reinforce the fear with praise",
+        "the person has chosen to grow past the fear"
+      ],
+      "answer": 1,
+      "explanation": "The evolutionary perspective explains behavior as the product of natural selection."
+    },
+    {
+      "id": "pf-003",
+      "item": 1,
+      "theme": "Biological perspective",
+      "unit": "foundations",
+      "q": "A researcher links low serotonin to depressed mood. Which perspective is this?",
+      "choices": [
+        "Humanistic, because low serotonin blocks self-actualization",
+        "Cognitive, because serotonin is a kind of memory strategy",
+        "Biological, because brain chemistry can change mood and behavior",
+        "Behavioral, because serotonin is a reward the environment gives"
+      ],
+      "answer": 2,
+      "explanation": "The biological perspective explains behavior through the brain, genes, and body chemistry."
+    },
+    {
+      "id": "pf-004",
+      "item": 1,
+      "theme": "Humanistic perspective",
+      "unit": "foundations",
+      "q": "A counselor asks what kind of person a client hopes to become and treats the client as able to choose. This is the",
+      "choices": [
+        "psychodynamic perspective",
+        "behavioral perspective",
+        "biological perspective",
+        "humanistic perspective"
+      ],
+      "answer": 3,
+      "explanation": "Humanistic psychology, associated with Rogers and Maslow, stresses free will, growth, and self-actualization."
+    },
+    {
+      "id": "pf-005",
+      "item": 1,
+      "theme": "Cognitive perspective",
+      "unit": "foundations",
+      "q": "A psychologist studies how students organize notes so they can retrieve them on a test. This work fits the",
+      "choices": [
+        "cognitive perspective",
+        "behavioral perspective, which ignores mental processes",
+        "evolutionary perspective",
+        "psychodynamic perspective"
+      ],
+      "answer": 0,
+      "explanation": "The cognitive perspective studies mental processes such as thinking, memory, and problem solving."
+    },
+    {
+      "id": "pf-006",
+      "item": 1,
+      "theme": "Psychodynamic perspective",
+      "unit": "foundations",
+      "q": "A clinician traces an adult's anxiety to an unconscious conflict from early childhood. Which perspective is that?",
+      "choices": [
+        "Behavioral",
+        "Psychodynamic",
+        "Humanistic",
+        "Biological"
+      ],
+      "answer": 1,
+      "explanation": "The psychodynamic perspective, begun by Freud, emphasizes unconscious motives and early experience."
+    },
+    {
+      "id": "pf-007",
+      "item": 2,
+      "theme": "Standard deviation",
+      "unit": "research",
+      "q": "Two classes have the same mean test score of 80. Class A has a standard deviation of 2 and Class B has a standard deviation of 15. Which statement is true?",
+      "choices": [
+        "Scores in Class A are more spread out from the mean",
+        "Class B has a higher average than Class A",
+        "Scores in Class B are more spread out from the mean",
+        "Class A must have a higher median"
+      ],
+      "answer": 2,
+      "explanation": "Standard deviation measures average distance from the mean, so a larger value means more spread."
+    },
+    {
+      "id": "pf-008",
+      "item": 2,
+      "theme": "Standard deviation",
+      "unit": "research",
+      "q": "The standard deviation is best described as",
+      "choices": [
+        "the most frequent score in a set",
+        "the difference between the highest and lowest score",
+        "the score that splits a list in half",
+        "a measure of how far scores typically fall from the mean"
+      ],
+      "answer": 3,
+      "explanation": "Standard deviation is the square root of the variance and describes typical distance from the mean."
+    },
+    {
+      "id": "pf-009",
+      "item": 2,
+      "theme": "Standard deviation",
+      "unit": "research",
+      "q": "A coach says a runner's times have a standard deviation of 0. What does that mean?",
+      "choices": [
+        "Every recorded time was the same",
+        "The runner's average time was 0 seconds",
+        "Half the times were above the mean and half below",
+        "The times are strongly negatively correlated"
+      ],
+      "answer": 0,
+      "explanation": "If every score equals the mean, each deviation is 0, so the standard deviation is 0."
+    },
+    {
+      "id": "pf-010",
+      "item": 3,
+      "theme": "Descriptive statistics",
+      "unit": "research",
+      "q": "The scores are 2, 3, 3, and 8. What is the mean?",
+      "choices": [
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "The mean is the arithmetic average: (2 + 3 + 3 + 8) / 4 = 4."
+    },
+    {
+      "id": "pf-011",
+      "item": 3,
+      "theme": "Descriptive statistics",
+      "unit": "research",
+      "q": "The scores are 2, 4, 9, 10, and 15. What is the median?",
+      "choices": [
+        "8",
+        "10",
+        "9",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "With the scores in order, the median is the middle value, which is 9."
+    },
+    {
+      "id": "pf-012",
+      "item": 3,
+      "theme": "Descriptive statistics",
+      "unit": "research",
+      "q": "The scores are 1, 4, 4, 4, and 9. The mode and the range are",
+      "choices": [
+        "mode 4 and range 9",
+        "mode 1 and range 8",
+        "mode 9 and range 4",
+        "mode 4 and range 8"
+      ],
+      "answer": 3,
+      "explanation": "The mode is the most frequent score, 4. The range is the highest minus the lowest: 9 \u2212 1 = 8."
+    },
+    {
+      "id": "pf-013",
+      "item": 4,
+      "theme": "Inferential statistics",
+      "unit": "research",
+      "q": "Inferential statistics are used to",
+      "choices": [
+        "judge whether a sample result is likely to hold for a larger population",
+        "only list the mean and the range of the scores in hand",
+        "describe one person in a case study",
+        "remove the independent variable from an experiment"
+      ],
+      "answer": 0,
+      "explanation": "Inferential statistics use sample data to draw conclusions about a population."
+    },
+    {
+      "id": "pf-014",
+      "item": 4,
+      "theme": "Inferential statistics",
+      "unit": "research",
+      "q": "A researcher tests 80 students and then claims the result applies to high school students in general. That claim relies on",
+      "choices": [
+        "descriptive statistics alone",
+        "inferential statistics",
+        "the mode of the sample",
+        "sensory adaptation"
+      ],
+      "answer": 1,
+      "explanation": "Going beyond the sample to a population is the job of inferential statistics."
+    },
+    {
+      "id": "pf-015",
+      "item": 5,
+      "theme": "Naturalistic observation, surveys, and case studies",
+      "unit": "research",
+      "q": "A psychologist sits in a park and records how children share toys, without changing the situation. This is",
+      "choices": [
+        "a double-blind experiment",
+        "a case study",
+        "naturalistic observation",
+        "an inferential test of an independent variable"
+      ],
+      "answer": 2,
+      "explanation": "Naturalistic observation records behavior in its usual setting without the researcher manipulating it."
+    },
+    {
+      "id": "pf-016",
+      "item": 5,
+      "theme": "Naturalistic observation, surveys, and case studies",
+      "unit": "research",
+      "q": "To learn how thousands of teens feel about sleep, a researcher gives the same written questions to a large sample. This tool is a",
+      "choices": [
+        "case study",
+        "naturalistic observation of one teen",
+        "PET scan",
+        "survey"
+      ],
+      "answer": 3,
+      "explanation": "Surveys collect self-reports from many people with questionnaires or interviews."
+    },
+    {
+      "id": "pf-017",
+      "item": 5,
+      "theme": "Naturalistic observation, surveys, and case studies",
+      "unit": "research",
+      "q": "A clinician spends a year studying one person with a rare memory loss, using interviews, tests, and history. This is a",
+      "choices": [
+        "case study",
+        "survey of a population",
+        "naturalistic observation only",
+        "correlational coefficient"
+      ],
+      "answer": 0,
+      "explanation": "A case study is an in-depth study of one person or a small group."
+    },
+    {
+      "id": "pf-018",
+      "item": 6,
+      "theme": "Double-blind studies",
+      "unit": "research",
+      "q": "In a double-blind drug study,",
+      "choices": [
+        "only the participants are kept unaware of the hypothesis",
+        "neither the participants nor the researchers who interact with them know who received the drug",
+        "both groups know who received the drug, but not the hypothesis",
+        "the dependent variable is hidden from the statistician only"
+      ],
+      "answer": 1,
+      "explanation": "Double-blind procedure keeps both participants and experimenters unaware of who is in the treatment group."
+    },
+    {
+      "id": "pf-019",
+      "item": 6,
+      "theme": "Double-blind studies",
+      "unit": "research",
+      "q": "Double-blind studies are useful because they reduce",
+      "choices": [
+        "the need for an independent variable",
+        "standard deviation to zero",
+        "participant expectations and experimenter bias",
+        "the difference between mean and median"
+      ],
+      "answer": 2,
+      "explanation": "If nobody interacting with the participant knows the condition, placebo expectations and subtle researcher cues are less likely to create the result."
+    },
+    {
+      "id": "pf-020",
+      "item": 6,
+      "theme": "Double-blind studies",
+      "unit": "research",
+      "q": "A nurse who does not know which pill is the new medicine hands them out, and patients also do not know. Why is that better than telling the nurse?",
+      "choices": [
+        "The study no longer needs a dependent variable",
+        "Informed consent is no longer required",
+        "The correlation must be negative",
+        "The nurse cannot accidentally treat the groups differently"
+      ],
+      "answer": 3,
+      "explanation": "Keeping the staff blind limits experimenter bias, such as encouraging only the treatment group."
+    },
+    {
+      "id": "pf-021",
+      "item": 7,
+      "theme": "Correlational studies",
+      "unit": "research",
+      "q": "A correlational study",
+      "choices": [
+        "measures how two variables are related, without the researcher assigning a treatment",
+        "manipulates an independent variable to prove a cause",
+        "is always a double-blind experiment",
+        "can be used only with the mode"
+      ],
+      "answer": 0,
+      "explanation": "Correlation describes the strength and direction of a relationship. It does not by itself show causation."
+    },
+    {
+      "id": "pf-022",
+      "item": 7,
+      "theme": "Correlational studies",
+      "unit": "research",
+      "q": "Researchers find that students who sleep more also earn higher grades. What can they conclude?",
+      "choices": [
+        "Sleep causes higher grades because the variables are correlated",
+        "Sleep and grades are positively related, but the study does not prove that sleep causes the grades",
+        "Grades cause sleep, and no other explanation is possible",
+        "The independent variable was grades"
+      ],
+      "answer": 1,
+      "explanation": "A correlation can suggest a relationship, but a third variable or the reverse direction could explain it."
+    },
+    {
+      "id": "pf-023",
+      "item": 7,
+      "theme": "Correlational studies",
+      "unit": "research",
+      "q": "Which design is correlational?",
+      "choices": [
+        "Randomly assigning people to a meditation class or a control class and measuring later illness",
+        "Giving a drug so that only the researcher knows who received it",
+        "Measuring stress and illness in the same people and computing how the scores go together",
+        "Recording one patient's life history"
+      ],
+      "answer": 2,
+      "explanation": "The first design only measures two variables. The second manipulates a variable, so it is an experiment."
+    },
+    {
+      "id": "pf-024",
+      "item": 8,
+      "theme": "Correlation coefficients",
+      "unit": "research",
+      "q": "Which coefficient shows a perfect positive correlation?",
+      "choices": [
+        "\u22121.00",
+        "0.00",
+        "+0.10",
+        "+1.00"
+      ],
+      "answer": 3,
+      "explanation": "A correlation of +1.00 means the variables rise and fall together in a perfect straight line."
+    },
+    {
+      "id": "pf-025",
+      "item": 8,
+      "theme": "Correlation coefficients",
+      "unit": "research",
+      "q": "A coefficient of \u22120.86 means",
+      "choices": [
+        "a strong relationship in which one variable rises as the other falls",
+        "a strong relationship in which both variables rise together",
+        "no relationship",
+        "a weak positive relationship"
+      ],
+      "answer": 0,
+      "explanation": "The sign shows direction. A negative correlation means the variables move in opposite directions, and 0.86 is strong."
+    },
+    {
+      "id": "pf-026",
+      "item": 8,
+      "theme": "Correlation coefficients",
+      "unit": "research",
+      "q": "Which coefficient is closest to no correlation?",
+      "choices": [
+        "\u22120.80",
+        "0.02",
+        "+0.75",
+        "\u22121.00"
+      ],
+      "answer": 1,
+      "explanation": "A coefficient near 0 means little or no straight-line relationship. Strength is the absolute value, ignoring the sign."
+    },
+    {
+      "id": "pf-027",
+      "item": 9,
+      "theme": "Ethical standards",
+      "unit": "research",
+      "q": "Ethical standards in psychological research matter most because",
+      "choices": [
+        "they guarantee that a study will find a positive correlation",
+        "they replace the need for a dependent variable",
+        "participants can be harmed, embarrassed, or misled if their rights are not protected",
+        "they make the standard deviation smaller"
+      ],
+      "answer": 2,
+      "explanation": "Ethics protect people: informed consent, limits on harm, confidentiality, and debriefing."
+    },
+    {
+      "id": "pf-028",
+      "item": 9,
+      "theme": "Ethical standards",
+      "unit": "research",
+      "q": "Before a stress study begins, adults read the risks and agree to take part. This protects the right to",
+      "choices": [
+        "a negative correlation",
+        "sensory adaptation",
+        "a case-study diagnosis",
+        "informed consent"
+      ],
+      "answer": 3,
+      "explanation": "Informed consent means people agree to participate after learning what the study involves."
+    },
+    {
+      "id": "pf-029",
+      "item": 9,
+      "theme": "Ethical standards",
+      "unit": "research",
+      "q": "After a study that used deception, the researcher explains the true purpose. This step is",
+      "choices": [
+        "debriefing",
+        "random assignment",
+        "a correlational coefficient",
+        "the refractory period"
+      ],
+      "answer": 0,
+      "explanation": "Debriefing tells participants the real aim of the study and clears up deception."
+    },
+    {
+      "id": "pf-030",
+      "item": 10,
+      "theme": "Statistical significance",
+      "unit": "research",
+      "q": "A result is called statistically significant when",
+      "choices": [
+        "the mean and the mode are the same number",
+        "it is unlikely to be due to chance alone, often with p less than .05",
+        "the correlation is exactly 0",
+        "every participant got the same score"
+      ],
+      "answer": 1,
+      "explanation": "Statistical significance means the pattern would rarely appear if only chance were operating."
+    },
+    {
+      "id": "pf-031",
+      "item": 10,
+      "theme": "Statistical significance",
+      "unit": "research",
+      "q": "Which change makes statistical significance more likely, if the effect is real?",
+      "choices": [
+        "Using a smaller sample",
+        "Increasing random error in the measurements",
+        "Testing a larger sample",
+        "Throwing out the dependent variable"
+      ],
+      "answer": 2,
+      "explanation": "Larger samples give more reliable estimates and more power to detect a real effect."
+    },
+    {
+      "id": "pf-032",
+      "item": 10,
+      "theme": "Statistical significance",
+      "unit": "research",
+      "q": "A tiny difference in a study of 20 people is not significant, but the same difference in a study of 2,000 people is. Why can that happen?",
+      "choices": [
+        "A larger sample always creates a larger standard deviation",
+        "Significance depends only on the mode",
+        "The independent variable disappears in large samples",
+        "A larger sample makes it easier to show that a difference is unlikely to be chance"
+      ],
+      "answer": 3,
+      "explanation": "With more participants, chance wobble shrinks, so a real difference is more likely to reach significance."
+    },
+    {
+      "id": "pf-033",
+      "item": 11,
+      "theme": "Independent and dependent variables",
+      "unit": "research",
+      "q": "A lab tests whether caffeine changes reaction time. Caffeine amount is the",
+      "choices": [
+        "independent variable",
+        "dependent variable",
+        "correlation coefficient",
+        "standard deviation"
+      ],
+      "answer": 0,
+      "explanation": "The independent variable is the one the researcher manipulates. Reaction time is what is measured."
+    },
+    {
+      "id": "pf-034",
+      "item": 11,
+      "theme": "Independent and dependent variables",
+      "unit": "research",
+      "q": "In that caffeine study, reaction time is the",
+      "choices": [
+        "independent variable",
+        "dependent variable",
+        "confederate",
+        "mode"
+      ],
+      "answer": 1,
+      "explanation": "The dependent variable is the outcome that is measured to see if it depends on the treatment."
+    },
+    {
+      "id": "pf-035",
+      "item": 11,
+      "theme": "Independent and dependent variables",
+      "unit": "research",
+      "q": "Which pair is correct?",
+      "choices": [
+        "Independent variable is measured; dependent variable is manipulated",
+        "Both variables must be only described, never measured",
+        "Independent variable is manipulated; dependent variable is measured",
+        "The dependent variable is always the mean"
+      ],
+      "answer": 2,
+      "explanation": "Experiments change the independent variable and record the dependent variable."
+    },
+    {
+      "id": "pf-036",
+      "item": 12,
+      "theme": "Sympathetic and parasympathetic systems",
+      "unit": "biological",
+      "q": "During a sudden scare, heart rate rises and digestion slows. Which system is most active?",
+      "choices": [
+        "Parasympathetic nervous system",
+        "Somatic system only, with no autonomic change",
+        "Corpus callosum",
+        "Sympathetic nervous system"
+      ],
+      "answer": 3,
+      "explanation": "The sympathetic division arouses the body for fight or flight."
+    },
+    {
+      "id": "pf-037",
+      "item": 12,
+      "theme": "Sympathetic and parasympathetic systems",
+      "unit": "biological",
+      "q": "After the danger passes, heart rate falls and digestion resumes. This calming is the",
+      "choices": [
+        "parasympathetic nervous system",
+        "sympathetic nervous system",
+        "motor cortex",
+        "cerebellum"
+      ],
+      "answer": 0,
+      "explanation": "The parasympathetic division calms the body and supports rest and digestion."
+    },
+    {
+      "id": "pf-038",
+      "item": 12,
+      "theme": "Sympathetic and parasympathetic systems",
+      "unit": "biological",
+      "q": "The main difference is that the sympathetic system",
+      "choices": [
+        "calms the body, while the parasympathetic system arouses it",
+        "arouses the body, while the parasympathetic system calms it",
+        "is the brain and spinal cord, while the parasympathetic system is a hormone",
+        "stores explicit memories"
+      ],
+      "answer": 1,
+      "explanation": "Sympathetic and parasympathetic divisions are the two parts of the autonomic nervous system, with opposite effects on arousal."
+    },
+    {
+      "id": "pf-039",
+      "item": 13,
+      "theme": "Axon",
+      "unit": "biological",
+      "q": "The axon of a neuron",
+      "choices": [
+        "receives most incoming messages from other neurons",
+        "is the gap where neurotransmitters cross",
+        "carries the action potential away from the cell body toward other cells",
+        "is a hormone released by a gland"
+      ],
+      "answer": 2,
+      "explanation": "The axon is the fiber that sends the neural impulse away from the soma."
+    },
+    {
+      "id": "pf-040",
+      "item": 13,
+      "theme": "Dendrite",
+      "unit": "biological",
+      "q": "Dendrites",
+      "choices": [
+        "release hormones into the blood",
+        "connect the two cerebral hemispheres",
+        "are the hair cells of the cochlea",
+        "receive incoming messages and carry them toward the cell body"
+      ],
+      "answer": 3,
+      "explanation": "Dendrites are the branching receivers on a neuron."
+    },
+    {
+      "id": "pf-041",
+      "item": 13,
+      "theme": "Synapse",
+      "unit": "biological",
+      "q": "The synapse is",
+      "choices": [
+        "the tiny gap where neurotransmitters travel from one neuron to the next",
+        "the fatty coating that speeds an axon",
+        "the part of the neuron that receives light",
+        "a sleep stage"
+      ],
+      "answer": 0,
+      "explanation": "At the synapse, chemical messengers cross from the sending neuron to the receiving neuron."
+    },
+    {
+      "id": "pf-042",
+      "item": 14,
+      "theme": "Refractory period",
+      "unit": "biological",
+      "q": "Just after a neuron fires, there is a brief moment when it cannot fire again. This is the",
+      "choices": [
+        "synaptic gap",
+        "refractory period",
+        "absolute threshold",
+        "circadian rhythm"
+      ],
+      "answer": 1,
+      "explanation": "The refractory period is the short recovery time after an action potential."
+    },
+    {
+      "id": "pf-043",
+      "item": 14,
+      "theme": "Refractory period",
+      "unit": "biological",
+      "q": "Why does the refractory period matter in neural firing?",
+      "choices": [
+        "It lets the neuron fire continuously with no pause",
+        "It is the same thing as sensory adaptation",
+        "It keeps action potentials separate and moving in one direction along the axon",
+        "It stores long-term memories in the axon"
+      ],
+      "answer": 2,
+      "explanation": "During the refractory period the neuron resets, so impulses stay discrete."
+    },
+    {
+      "id": "pf-044",
+      "item": 14,
+      "theme": "Refractory period",
+      "unit": "biological",
+      "q": "A neuron has just fired. A very weak stimulus arrives immediately. The most likely result is that",
+      "choices": [
+        "the neuron fires harder than before",
+        "the dendrites become the axon",
+        "the corpus callosum closes",
+        "the neuron does not fire again until the refractory period ends"
+      ],
+      "answer": 3,
+      "explanation": "Right after an action potential, the neuron is briefly unable to produce another one."
+    },
+    {
+      "id": "pf-045",
+      "item": 15,
+      "theme": "Thalamus",
+      "unit": "biological",
+      "q": "The thalamus is best described as",
+      "choices": [
+        "a relay station that sends most incoming senses on to the cortex",
+        "the gland that releases growth hormone",
+        "the structure that forms new explicit memories",
+        "the part of the ear that transduces sound"
+      ],
+      "answer": 0,
+      "explanation": "The thalamus routes sensory information, except smell, to the appropriate cortical areas."
+    },
+    {
+      "id": "pf-046",
+      "item": 15,
+      "theme": "Thalamus and smell",
+      "unit": "biological",
+      "q": "Which sense does not pass through the thalamus on its way to the cortex?",
+      "choices": [
+        "Vision",
+        "Smell",
+        "Hearing",
+        "Touch"
+      ],
+      "answer": 1,
+      "explanation": "Olfactory signals go to the olfactory bulb and related areas and bypass the thalamus."
+    },
+    {
+      "id": "pf-047",
+      "item": 15,
+      "theme": "Thalamus and smell",
+      "unit": "biological",
+      "q": "A patient has damage that stops vision, hearing, and touch from being relayed normally, but smell still reaches the brain. The damaged relay is most likely the",
+      "choices": [
+        "cochlea",
+        "hippocampus",
+        "thalamus",
+        "cerebellum"
+      ],
+      "answer": 2,
+      "explanation": "The thalamus relays vision, hearing, and touch. Smell does not depend on that relay."
+    },
+    {
+      "id": "pf-048",
+      "item": 16,
+      "theme": "Endocrine system",
+      "unit": "biological",
+      "q": "The primary job of the endocrine system is to",
+      "choices": [
+        "carry action potentials down axons",
+        "connect the two hemispheres",
+        "transduce sound in the cochlea",
+        "release hormones into the bloodstream so they can affect distant organs"
+      ],
+      "answer": 3,
+      "explanation": "Endocrine glands secrete hormones, which are slower and often longer lasting than neural messages."
+    },
+    {
+      "id": "pf-049",
+      "item": 16,
+      "theme": "Endocrine system",
+      "unit": "biological",
+      "q": "Compared with a neural message, a hormone message is usually",
+      "choices": [
+        "slower to start and longer lasting",
+        "faster and over in a millisecond",
+        "limited to skeletal muscles",
+        "unable to affect mood"
+      ],
+      "answer": 0,
+      "explanation": "Hormones travel in the blood, so their effects build more slowly and can last longer than a nerve impulse."
+    },
+    {
+      "id": "pf-050",
+      "item": 17,
+      "theme": "Somatic and central nervous systems",
+      "unit": "biological",
+      "q": "The central nervous system consists of",
+      "choices": [
+        "only the nerves that move skeletal muscles",
+        "the brain and the spinal cord",
+        "only the glands that release hormones",
+        "the hair cells of the cochlea"
+      ],
+      "answer": 1,
+      "explanation": "The central nervous system is the brain and spinal cord."
+    },
+    {
+      "id": "pf-051",
+      "item": 17,
+      "theme": "Somatic and central nervous systems",
+      "unit": "biological",
+      "q": "The somatic nervous system is the part of the peripheral nervous system that",
+      "choices": [
+        "is another name for the brain and spinal cord",
+        "only calms the heart after stress",
+        "carries voluntary commands to skeletal muscles and brings in sensory information",
+        "stores episodic memories"
+      ],
+      "answer": 2,
+      "explanation": "Somatic nerves control voluntary movement of skeletal muscles. They are not the central nervous system."
+    },
+    {
+      "id": "pf-052",
+      "item": 17,
+      "theme": "Somatic and central nervous systems",
+      "unit": "biological",
+      "q": "Raising your hand on purpose uses the somatic system. Deciding to do it and sending the plan down the spinal cord uses the",
+      "choices": [
+        "cochlea",
+        "parasympathetic system only, with no brain involved",
+        "endocrine system only",
+        "central nervous system"
+      ],
+      "answer": 3,
+      "explanation": "Voluntary movement is planned in the brain and carried through the spinal cord, which together are the central nervous system, then out through somatic nerves."
+    },
+    {
+      "id": "pf-053",
+      "item": 18,
+      "theme": "Corpus callosum",
+      "unit": "biological",
+      "q": "The corpus callosum is",
+      "choices": [
+        "the bundle of nerve fibers that lets the two hemispheres communicate",
+        "the relay for smell",
+        "the gland that releases endorphins",
+        "a sleep stage"
+      ],
+      "answer": 0,
+      "explanation": "The corpus callosum connects the cerebral hemispheres."
+    },
+    {
+      "id": "pf-054",
+      "item": 18,
+      "theme": "Corpus callosum",
+      "unit": "biological",
+      "q": "If the corpus callosum is cut,",
+      "choices": [
+        "the person loses the cochlea",
+        "the hemispheres can no longer share information directly",
+        "sympathetic arousal becomes impossible",
+        "the magic number of short-term memory becomes 2"
+      ],
+      "answer": 1,
+      "explanation": "Cutting the corpus callosum, done in some severe epilepsy cases, separates the hemispheres."
+    },
+    {
+      "id": "pf-055",
+      "item": 18,
+      "theme": "Corpus callosum",
+      "unit": "biological",
+      "q": "Which function belongs to the corpus callosum?",
+      "choices": [
+        "Transducing light in the retina",
+        "Releasing cortisol into the blood",
+        "Passing information between the left and right hemispheres",
+        "Holding about seven items in short-term memory"
+      ],
+      "answer": 2,
+      "explanation": "Its fibers are the main bridge between the hemispheres."
+    },
+    {
+      "id": "pf-056",
+      "item": 19,
+      "theme": "Split-brain responses",
+      "unit": "biological",
+      "q": "A split-brain patient sees a word flashed to the right visual field. The patient can usually",
+      "choices": [
+        "not say the word, but point to it only with the right hand",
+        "say the word only if it was flashed to the left visual field",
+        "neither say it nor point to it",
+        "say the word, because it reached the left hemisphere"
+      ],
+      "answer": 3,
+      "explanation": "The right visual field sends information to the left hemisphere, which usually controls speech."
+    },
+    {
+      "id": "pf-057",
+      "item": 19,
+      "theme": "Split-brain responses",
+      "unit": "biological",
+      "q": "An object is flashed to the left visual field of a split-brain patient. The typical result is that the patient",
+      "choices": [
+        "cannot name it, but can select it with the left hand",
+        "can name it immediately",
+        "can name it but cannot point to it with either hand",
+        "sees nothing, because the left field does not reach either hemisphere"
+      ],
+      "answer": 0,
+      "explanation": "The left visual field goes to the right hemisphere. Without the corpus callosum, that side cannot tell the speaking left hemisphere the name, but the left hand, controlled by the right hemisphere, can point."
+    },
+    {
+      "id": "pf-058",
+      "item": 19,
+      "theme": "Split-brain responses",
+      "unit": "biological",
+      "q": "Why can a split-brain patient speak about something in the right visual field but not the left?",
+      "choices": [
+        "Speech is in the cerebellum, which sees only the left visual field",
+        "Speech is usually in the left hemisphere, which sees the right visual field",
+        "The right visual field bypasses the brain",
+        "The left visual field is sent to the cochlea"
+      ],
+      "answer": 1,
+      "explanation": "Each visual field crosses to the opposite hemisphere, and language is typically in the left hemisphere."
+    },
+    {
+      "id": "pf-059",
+      "item": 20,
+      "theme": "MRI",
+      "unit": "biological",
+      "q": "An MRI is used mainly to",
+      "choices": [
+        "show which brain areas are using glucose at that moment",
+        "measure the correlation between two survey answers",
+        "show detailed pictures of brain structure with magnetic fields and radio waves",
+        "record alpha waves on the scalp"
+      ],
+      "answer": 2,
+      "explanation": "MRI produces high-resolution images of structure. Activity is the job of fMRI or PET."
+    },
+    {
+      "id": "pf-060",
+      "item": 20,
+      "theme": "MRI",
+      "unit": "biological",
+      "q": "A doctor wants a clear image of a tumor's location, not a moment-to-moment activity map. The best choice among these is",
+      "choices": [
+        "PET",
+        "EEG alpha recording alone",
+        "a survey",
+        "MRI"
+      ],
+      "answer": 3,
+      "explanation": "MRI excels at anatomical detail. PET tracks metabolic activity."
+    },
+    {
+      "id": "pf-061",
+      "item": 21,
+      "theme": "PET scan",
+      "unit": "biological",
+      "q": "A PET scan shows brain activity by",
+      "choices": [
+        "tracking where a radioactive form of glucose is being used",
+        "using only magnets to photograph bones",
+        "asking the person to fill out a survey",
+        "cutting the corpus callosum"
+      ],
+      "answer": 0,
+      "explanation": "PET follows radioactive glucose, so more active areas take up more of it."
+    },
+    {
+      "id": "pf-062",
+      "item": 21,
+      "theme": "PET scan",
+      "unit": "biological",
+      "q": "Compared with a structural MRI, a PET scan is more directly a picture of",
+      "choices": [
+        "only bone, not soft tissue",
+        "function, because it shows metabolic activity",
+        "the refractory period of one axon",
+        "the person's absolute threshold"
+      ],
+      "answer": 1,
+      "explanation": "PET is a functional imaging method. A standard MRI is structural."
+    },
+    {
+      "id": "pf-063",
+      "item": 22,
+      "theme": "Brain hemispheres",
+      "unit": "biological",
+      "q": "For most people, the left hemisphere is more involved in",
+      "choices": [
+        "language and controlling the left side of the body",
+        "only balance and coordination",
+        "language and controlling the right side of the body",
+        "releasing hormones"
+      ],
+      "answer": 2,
+      "explanation": "The left hemisphere usually handles language, and each hemisphere controls the opposite side of the body."
+    },
+    {
+      "id": "pf-064",
+      "item": 22,
+      "theme": "Brain hemispheres",
+      "unit": "biological",
+      "q": "The right hemisphere is especially important for",
+      "choices": [
+        "speaking grammar and controlling the right hand only",
+        "producing cortisol",
+        "transducing sound",
+        "spatial judgments and recognizing faces, and it controls the left side of the body"
+      ],
+      "answer": 3,
+      "explanation": "The right hemisphere contributes more to spatial ability and face recognition and controls the left side of the body."
+    },
+    {
+      "id": "pf-065",
+      "item": 22,
+      "theme": "Brain hemispheres",
+      "unit": "biological",
+      "q": "A stroke damages the left motor cortex. The weakness is most likely in the",
+      "choices": [
+        "right hand and right side of the body",
+        "left hand and left side of the body",
+        "both ears equally, with no body effect",
+        "sense of smell only"
+      ],
+      "answer": 0,
+      "explanation": "Motor control is contralateral: the left hemisphere moves the right side of the body."
+    },
+    {
+      "id": "pf-066",
+      "item": 23,
+      "theme": "Cerebellum",
+      "unit": "biological",
+      "q": "The cerebellum is most involved in",
+      "choices": [
+        "forming new episodic memories",
+        "balance, coordination, and smooth skilled movement",
+        "speaking and understanding sentences",
+        "releasing sex hormones"
+      ],
+      "answer": 1,
+      "explanation": "The cerebellum coordinates voluntary movement and balance."
+    },
+    {
+      "id": "pf-067",
+      "item": 23,
+      "theme": "Cerebellum",
+      "unit": "biological",
+      "q": "After damage to the cerebellum, a person is most likely to have trouble",
+      "choices": [
+        "naming a familiar object",
+        "feeling the difference between hot and cold",
+        "walking a straight line and timing a throw",
+        "secreting insulin"
+      ],
+      "answer": 2,
+      "explanation": "Cerebellar damage disrupts coordination and balance more than language or basic sensation."
+    },
+    {
+      "id": "pf-068",
+      "item": 23,
+      "theme": "Cerebellum",
+      "unit": "biological",
+      "q": "Well-practiced motor skills such as riding a bike rely heavily on the",
+      "choices": [
+        "occipital lobe alone",
+        "pituitary gland",
+        "cochlea",
+        "cerebellum"
+      ],
+      "answer": 3,
+      "explanation": "The cerebellum helps automate and coordinate learned movement."
+    },
+    {
+      "id": "pf-069",
+      "item": 24,
+      "theme": "Hippocampus",
+      "unit": "biological",
+      "q": "The hippocampus is necessary for",
+      "choices": [
+        "forming new explicit long-term memories",
+        "transducing light",
+        "the fight-or-flight heart-rate increase",
+        "detecting the absolute threshold for sound"
+      ],
+      "answer": 0,
+      "explanation": "The hippocampus helps encode new facts and personal events into long-term memory."
+    },
+    {
+      "id": "pf-070",
+      "item": 24,
+      "theme": "Hippocampus",
+      "unit": "biological",
+      "q": "After hippocampal damage, a patient can still recall childhood but cannot remember a conversation from this morning. This pattern fits loss of",
+      "choices": [
+        "the cerebellum's sense of balance",
+        "the ability to form new explicit memories",
+        "all old memories, with new ones spared",
+        "only procedural skills such as walking"
+      ],
+      "answer": 1,
+      "explanation": "Hippocampal damage produces trouble laying down new explicit memories, a form of anterograde amnesia."
+    },
+    {
+      "id": "pf-071",
+      "item": 24,
+      "theme": "Hippocampus",
+      "unit": "biological",
+      "q": "Which task depends most on the hippocampus?",
+      "choices": [
+        "Pulling your hand from a hot stove",
+        "Maintaining resting heart rate",
+        "Remembering what you ate for breakfast today",
+        "Focusing the lens of the eye"
+      ],
+      "answer": 2,
+      "explanation": "A new personal event is an explicit memory that the hippocampus helps form."
+    },
+    {
+      "id": "pf-072",
+      "item": 25,
+      "theme": "Sensory and motor cortices",
+      "unit": "biological",
+      "q": "The motor cortex, at the rear of the frontal lobes,",
+      "choices": [
+        "is the first place light is transduced",
+        "stores the meaning of words only",
+        "releases endorphins into the blood",
+        "sends voluntary movement commands to the muscles"
+      ],
+      "answer": 3,
+      "explanation": "The motor cortex controls voluntary movement and is mapped as a motor homunculus."
+    },
+    {
+      "id": "pf-073",
+      "item": 25,
+      "theme": "Sensory and motor cortices",
+      "unit": "biological",
+      "q": "Touch information from the skin is first received in the cortex at the",
+      "choices": [
+        "somatosensory cortex in the parietal lobe",
+        "visual cortex in the occipital lobe",
+        "auditory cortex in the temporal lobe",
+        "cerebellum"
+      ],
+      "answer": 0,
+      "explanation": "The somatosensory, or sensory, cortex processes touch, pressure, and related body senses."
+    },
+    {
+      "id": "pf-074",
+      "item": 25,
+      "theme": "Sensory and motor cortices",
+      "unit": "biological",
+      "q": "A larger area of motor cortex is devoted to the fingers than to the trunk because",
+      "choices": [
+        "the trunk has more hair cells",
+        "the fingers need finer voluntary control",
+        "the fingers do not send sensory information",
+        "the trunk is controlled only by the hippocampus"
+      ],
+      "answer": 1,
+      "explanation": "The motor and sensory maps give more cortex to body parts that need precise control or sensitive touch."
+    },
+    {
+      "id": "pf-075",
+      "item": 26,
+      "theme": "Endorphins",
+      "unit": "biological",
+      "q": "Endorphins are",
+      "choices": [
+        "hormones that only control blood sugar",
+        "the bones of the middle ear",
+        "neurotransmitters that reduce pain and can produce a feeling of well-being",
+        "the stages of NREM sleep"
+      ],
+      "answer": 2,
+      "explanation": "Endorphins are the body's own opiate-like messengers, linked to pain relief and pleasure."
+    },
+    {
+      "id": "pf-076",
+      "item": 26,
+      "theme": "Endorphins",
+      "unit": "biological",
+      "q": "A runner feels less pain after a long run. A biological explanation is increased",
+      "choices": [
+        "damage to the cochlea",
+        "sympathetic shutdown of the heart",
+        "anterograde amnesia",
+        "endorphin activity"
+      ],
+      "answer": 3,
+      "explanation": "Endorphins can dampen pain during sustained exercise."
+    },
+    {
+      "id": "pf-077",
+      "item": 27,
+      "theme": "Transduction in the ear",
+      "unit": "sensation",
+      "q": "Transduction of sound happens when",
+      "choices": [
+        "hair cells in the cochlea convert vibrations into neural impulses",
+        "the pinna turns sound into light",
+        "the thalamus creates the sound wave",
+        "the lens bends the sound wave"
+      ],
+      "answer": 0,
+      "explanation": "Hair cells on the basilar membrane of the cochlea are the receptors that transduce sound."
+    },
+    {
+      "id": "pf-078",
+      "item": 27,
+      "theme": "Transduction in the ear",
+      "unit": "sensation",
+      "q": "Which structure contains the receptors for hearing?",
+      "choices": [
+        "The retina",
+        "The cochlea",
+        "The lens",
+        "The olfactory bulb"
+      ],
+      "answer": 1,
+      "explanation": "The cochlea is the inner-ear structure whose hair cells transduce sound."
+    },
+    {
+      "id": "pf-079",
+      "item": 27,
+      "theme": "Transduction in the ear",
+      "unit": "sensation",
+      "q": "If the hair cells of the cochlea are destroyed, the person will have trouble",
+      "choices": [
+        "focusing light on the retina",
+        "releasing insulin",
+        "converting sound vibrations into nerve signals",
+        "forming the corpus callosum"
+      ],
+      "answer": 2,
+      "explanation": "Without cochlear hair cells, sound cannot be transduced into action potentials."
+    },
+    {
+      "id": "pf-080",
+      "item": 28,
+      "theme": "Sensory adaptation",
+      "unit": "sensation",
+      "q": "Sensory adaptation is",
+      "choices": [
+        "a permanent rise in the absolute threshold after one exposure",
+        "the same thing as inattentional blindness",
+        "a type of explicit memory",
+        "reduced sensitivity during constant, unchanging stimulation"
+      ],
+      "answer": 3,
+      "explanation": "When a stimulus does not change, sensory neurons fire less and you notice it less."
+    },
+    {
+      "id": "pf-081",
+      "item": 28,
+      "theme": "Sensory adaptation",
+      "unit": "sensation",
+      "q": "You no longer notice the smell of your own house, but a guest does. This is",
+      "choices": [
+        "sensory adaptation",
+        "a night terror",
+        "anterograde amnesia",
+        "a negative correlation"
+      ],
+      "answer": 0,
+      "explanation": "Constant odor stops producing as strong a neural response, so you adapt to it."
+    },
+    {
+      "id": "pf-082",
+      "item": 28,
+      "theme": "Sensory adaptation",
+      "unit": "sensation",
+      "q": "Which example is sensory adaptation?",
+      "choices": [
+        "You fail to see a friend waving because you are counting coins",
+        "After a minute in a cool pool, the water no longer feels so cold",
+        "You remember the first and last items on a list",
+        "You cannot form a new memory after hippocampal damage"
+      ],
+      "answer": 1,
+      "explanation": "The cooling example is a drop in sensitivity to a steady stimulus, which is adaptation, not a failure of attention."
+    },
+    {
+      "id": "pf-083",
+      "item": 29,
+      "theme": "Hearing route",
+      "unit": "sensation",
+      "q": "Which is the correct route for hearing, from the outer world to the cortex?",
+      "choices": [
+        "Sound waves, retina, optic nerve, cochlea, cerebellum",
+        "Sound waves, olfactory bulb, hippocampus, motor cortex",
+        "Sound waves, eardrum, ossicles, cochlea, auditory nerve, thalamus, auditory cortex",
+        "Sound waves, lens, pupil, occipital lobe, with no thalamus and no cochlea"
+      ],
+      "answer": 2,
+      "explanation": "Hearing travels from the eardrum and middle-ear bones into the cochlea, then through the auditory nerve and thalamus to the temporal auditory cortex."
+    },
+    {
+      "id": "pf-084",
+      "item": 29,
+      "theme": "Vision route",
+      "unit": "sensation",
+      "q": "Which is the correct route for vision?",
+      "choices": [
+        "Light, pinna, ossicles, cochlea, auditory cortex",
+        "Light, olfactory bulb, with no retina",
+        "Light, spinal gate, cerebellum, motor cortex",
+        "Light, cornea and lens, retina, optic nerve, thalamus, visual cortex"
+      ],
+      "answer": 3,
+      "explanation": "Light is focused on the retina, and signals travel the optic nerve to the thalamus and then the occipital visual cortex."
+    },
+    {
+      "id": "pf-085",
+      "item": 30,
+      "theme": "Gate control theory",
+      "unit": "sensation",
+      "q": "Gate control theory says pain signals",
+      "choices": [
+        "can be blocked in the spinal cord by other sensory input or by messages from the brain",
+        "always reach the brain unchanged",
+        "are transduced only in the cochlea",
+        "bypass the spinal cord and go straight to the hippocampus"
+      ],
+      "answer": 0,
+      "explanation": "Melzack and Wall proposed a spinal gate that can open or close for pain."
+    },
+    {
+      "id": "pf-086",
+      "item": 30,
+      "theme": "Gate control theory",
+      "unit": "sensation",
+      "q": "Rubbing the skin around a bumped elbow reduces the pain. Gate control theory explains this as",
+      "choices": [
+        "the cochlea adapting to light",
+        "non-pain input closing the spinal gate",
+        "a rise in the absolute threshold for vision",
+        "retrograde amnesia for the bump"
+      ],
+      "answer": 1,
+      "explanation": "Large-fiber touch signals can close the gate and reduce the pain messages that get through."
+    },
+    {
+      "id": "pf-087",
+      "item": 30,
+      "theme": "Gate control theory",
+      "unit": "sensation",
+      "q": "According to gate control theory, the gate is located in the",
+      "choices": [
+        "cochlea",
+        "lens",
+        "spinal cord",
+        "olfactory bulb"
+      ],
+      "answer": 2,
+      "explanation": "The theory places the gate in the spinal cord, where pain signals can be stopped or passed on."
+    },
+    {
+      "id": "pf-088",
+      "item": 31,
+      "theme": "Sensation and perception",
+      "unit": "perception",
+      "q": "Sensation is to detection as perception is to",
+      "choices": [
+        "transduction only, with no meaning",
+        "the refractory period",
+        "a correlation coefficient",
+        "interpretation"
+      ],
+      "answer": 3,
+      "explanation": "Sensation detects stimulus energy. Perception organizes and interprets it."
+    },
+    {
+      "id": "pf-089",
+      "item": 31,
+      "theme": "Sensation and perception",
+      "unit": "perception",
+      "q": "The eyes register light, but you recognize the pattern as a face. Recognizing the face is",
+      "choices": [
+        "perception",
+        "sensation alone",
+        "a hormone",
+        "sensory adaptation only"
+      ],
+      "answer": 0,
+      "explanation": "Giving meaning to raw sensory input is perception."
+    },
+    {
+      "id": "pf-090",
+      "item": 31,
+      "theme": "Sensation and perception",
+      "unit": "perception",
+      "q": "Which statement is correct?",
+      "choices": [
+        "Perception detects raw stimuli; sensation gives them meaning",
+        "Sensation detects raw stimuli; perception organizes and interprets them",
+        "Sensation and perception are two names for the standard deviation",
+        "Neither process involves the nervous system"
+      ],
+      "answer": 1,
+      "explanation": "The two processes are sequential: detection first, then organization and meaning."
+    },
+    {
+      "id": "pf-091",
+      "item": 32,
+      "theme": "Absolute threshold",
+      "unit": "perception",
+      "q": "The absolute threshold is the",
+      "choices": [
+        "maximum stimulation a sense can bear",
+        "difference between two already detectable stimuli",
+        "minimum stimulation detected 50 percent of the time",
+        "number of items in short-term memory"
+      ],
+      "answer": 2,
+      "explanation": "By definition, the absolute threshold is the intensity noticed half the time."
+    },
+    {
+      "id": "pf-092",
+      "item": 32,
+      "theme": "Subliminal and supraliminal stimuli",
+      "unit": "perception",
+      "q": "A stimulus below the absolute threshold is",
+      "choices": [
+        "supraliminal",
+        "a morpheme",
+        "an independent variable",
+        "subliminal"
+      ],
+      "answer": 3,
+      "explanation": "Subliminal means below the threshold of conscious detection. Supraliminal means above it."
+    },
+    {
+      "id": "pf-093",
+      "item": 32,
+      "theme": "Subliminal and supraliminal stimuli",
+      "unit": "perception",
+      "q": "A tone you can hear on every trial is",
+      "choices": [
+        "supraliminal",
+        "subliminal",
+        "a negative correlation",
+        "a night terror"
+      ],
+      "answer": 0,
+      "explanation": "Supraliminal stimuli are above the absolute threshold and can be consciously detected."
+    },
+    {
+      "id": "pf-094",
+      "item": 33,
+      "theme": "Response criterion",
+      "unit": "perception",
+      "q": "In signal detection, the response criterion is",
+      "choices": [
+        "the physical intensity that is detected 50 percent of the time",
+        "how much evidence you require before saying that a stimulus was present",
+        "the gap between two neurons",
+        "the range of a set of scores"
+      ],
+      "answer": 1,
+      "explanation": "The criterion is a decision cutoff. A strict criterion means more misses and fewer false alarms."
+    },
+    {
+      "id": "pf-095",
+      "item": 33,
+      "theme": "Response criterion",
+      "unit": "perception",
+      "q": "A guard who would rather have false alarms than miss an intruder has",
+      "choices": [
+        "a very strict criterion, saying yes only when certain",
+        "no sensory receptors",
+        "a loose response criterion, saying yes with weaker evidence",
+        "anterograde amnesia"
+      ],
+      "answer": 2,
+      "explanation": "Willingness to say yes is the response criterion. A cautious miss-avoiding guard uses a low, or loose, cutoff."
+    },
+    {
+      "id": "pf-096",
+      "item": 33,
+      "theme": "Response criterion",
+      "unit": "perception",
+      "q": "Two people have the same sensitivity to a faint tone, but one says yes much more often. They differ in",
+      "choices": [
+        "absolute threshold only, with no decision involved",
+        "the structure of the cochlea, which must be different",
+        "standard deviation of their ages",
+        "response criterion"
+      ],
+      "answer": 3,
+      "explanation": "Signal detection separates sensitivity from the decision rule, which is the response criterion."
+    },
+    {
+      "id": "pf-097",
+      "item": 34,
+      "theme": "Difference threshold",
+      "unit": "perception",
+      "q": "The difference threshold, or just noticeable difference, is the",
+      "choices": [
+        "smallest change in a stimulus that can be detected 50 percent of the time",
+        "faintest stimulus that can be detected at all",
+        "gap at the synapse",
+        "time a neuron cannot fire"
+      ],
+      "answer": 0,
+      "explanation": "The difference threshold is the minimum difference needed to notice that two stimuli are not the same."
+    },
+    {
+      "id": "pf-098",
+      "item": 34,
+      "theme": "Difference threshold",
+      "unit": "perception",
+      "q": "You notice that a 100-gram weight feels different only after 2 more grams are added, but a 1000-gram weight needs about 20 more grams. This pattern is about the",
+      "choices": [
+        "absolute threshold for a brand-new sense",
+        "difference threshold and Weber's law",
+        "refractory period",
+        "serial position effect"
+      ],
+      "answer": 1,
+      "explanation": "Weber's law says the just noticeable difference is a roughly constant proportion of the stimulus."
+    },
+    {
+      "id": "pf-099",
+      "item": 34,
+      "theme": "Difference threshold",
+      "unit": "perception",
+      "q": "The difference threshold is not the same as the absolute threshold because the difference threshold",
+      "choices": [
+        "is always exactly 7 items",
+        "applies only to smell, which bypasses the thalamus",
+        "compares two stimuli, while the absolute threshold is the minimum detectable stimulus",
+        "is a correlation of +1.00"
+      ],
+      "answer": 2,
+      "explanation": "Absolute threshold is detection from nothing. Difference threshold is detection of a change."
+    },
+    {
+      "id": "pf-100",
+      "item": 35,
+      "theme": "Top-down and bottom-up processing",
+      "unit": "perception",
+      "q": "Bottom-up processing starts with",
+      "choices": [
+        "expectations and prior knowledge only",
+        "the meaning of a word before any sensation",
+        "a hormone",
+        "sensory data from the stimulus"
+      ],
+      "answer": 3,
+      "explanation": "Bottom-up processing builds perception from the raw features of the stimulus."
+    },
+    {
+      "id": "pf-101",
+      "item": 35,
+      "theme": "Top-down and bottom-up processing",
+      "unit": "perception",
+      "q": "You read a messy handwritten note more easily because you expect a grocery list. That help from expectation is",
+      "choices": [
+        "top-down processing",
+        "bottom-up processing with no use of knowledge",
+        "sensory adaptation",
+        "the refractory period"
+      ],
+      "answer": 0,
+      "explanation": "Top-down processing uses what you already know to interpret incoming sensation."
+    },
+    {
+      "id": "pf-102",
+      "item": 35,
+      "theme": "Top-down and bottom-up processing",
+      "unit": "perception",
+      "q": "Which pair is correct?",
+      "choices": [
+        "Bottom-up is knowledge-driven; top-down is data-driven",
+        "Bottom-up is data-driven; top-down is knowledge-driven",
+        "Both names refer to the standard deviation",
+        "Neither one affects perception"
+      ],
+      "answer": 1,
+      "explanation": "Bottom-up begins at the senses. Top-down begins with concepts and context."
+    },
+    {
+      "id": "pf-103",
+      "item": 36,
+      "theme": "Inattentional and change blindness",
+      "unit": "perception",
+      "q": "Inattentional blindness is failing to notice a visible object because",
+      "choices": [
+        "the stimulus is below the absolute threshold",
+        "the cochlea has adapted",
+        "attention is occupied by something else",
+        "the corpus callosum was cut"
+      ],
+      "answer": 2,
+      "explanation": "Inattentional blindness is a miss caused by attention, not by a stimulus that is too faint to sense."
+    },
+    {
+      "id": "pf-104",
+      "item": 36,
+      "theme": "Inattentional and change blindness",
+      "unit": "perception",
+      "q": "A person does not notice that a conversation partner's shirt color changed after a brief interruption. This is",
+      "choices": [
+        "the difference threshold",
+        "REM rebound",
+        "a night terror",
+        "change blindness"
+      ],
+      "answer": 3,
+      "explanation": "Change blindness is failure to detect a change in a scene."
+    },
+    {
+      "id": "pf-105",
+      "item": 36,
+      "theme": "Inattentional and change blindness",
+      "unit": "perception",
+      "q": "Counting passes and missing a person in a gorilla suit walking through the game is a famous example of",
+      "choices": [
+        "inattentional blindness",
+        "sensory adaptation to the gorilla's smell",
+        "anterograde amnesia",
+        "a negative correlation"
+      ],
+      "answer": 0,
+      "explanation": "Attention to the passes leaves no attention for the unexpected gorilla, which is inattentional blindness."
+    },
+    {
+      "id": "pf-106",
+      "item": 37,
+      "theme": "Forming a memory",
+      "unit": "memory",
+      "q": "The three steps in forming a usable memory are",
+      "choices": [
+        "sensation, absolute threshold, and adaptation",
+        "encoding, storage, and retrieval",
+        "sympathetic arousal, parasympathetic arousal, and hormones",
+        "mean, median, and mode"
+      ],
+      "answer": 1,
+      "explanation": "A memory must be encoded into the system, stored, and later retrieved."
+    },
+    {
+      "id": "pf-107",
+      "item": 37,
+      "theme": "Forming a memory",
+      "unit": "memory",
+      "q": "You get information in, hold it, and later get it back out. Those steps, in order, are",
+      "choices": [
+        "retrieval, storage, encoding",
+        "storage, retrieval, transduction",
+        "encoding, storage, retrieval",
+        "priming, circadian rhythm, night terror"
+      ],
+      "answer": 2,
+      "explanation": "Encoding is input, storage is retention, and retrieval is getting the information out."
+    },
+    {
+      "id": "pf-108",
+      "item": 37,
+      "theme": "Forming a memory",
+      "unit": "memory",
+      "q": "A student understands a definition in class but cannot recall it that night. The breakdown is in",
+      "choices": [
+        "transduction in the cochlea",
+        "the independent variable",
+        "standard deviation",
+        "storage or retrieval, after encoding may have occurred"
+      ],
+      "answer": 3,
+      "explanation": "If the idea was taken in but is not available later, the problem is keeping it or getting it back, not the original sensation of the words."
+    },
+    {
+      "id": "pf-109",
+      "item": 38,
+      "theme": "Episodic memory",
+      "unit": "memory",
+      "q": "Maria remembers her 10th birthday party, including who was there. This is",
+      "choices": [
+        "episodic memory",
+        "procedural memory",
+        "a morpheme",
+        "sensory adaptation"
+      ],
+      "answer": 0,
+      "explanation": "Episodic memory is memory for personal events."
+    },
+    {
+      "id": "pf-110",
+      "item": 38,
+      "theme": "Procedural memory",
+      "unit": "memory",
+      "q": "Knowing how to tie a shoe without describing every step is",
+      "choices": [
+        "episodic memory",
+        "procedural memory",
+        "semantic memory of a personal party",
+        "a night terror"
+      ],
+      "answer": 1,
+      "explanation": "Procedural memory is memory for skills and how to do things."
+    },
+    {
+      "id": "pf-111",
+      "item": 38,
+      "theme": "Semantic memory",
+      "unit": "memory",
+      "q": "Knowing that Sacramento is the capital of California, without remembering when you learned it, is",
+      "choices": [
+        "episodic memory",
+        "procedural memory",
+        "semantic memory",
+        "an action potential"
+      ],
+      "answer": 2,
+      "explanation": "Semantic memory is memory for facts and general knowledge."
+    },
+    {
+      "id": "pf-112",
+      "item": 39,
+      "theme": "Short-term memory encoding",
+      "unit": "memory",
+      "q": "Encoding in short-term memory is mainly",
+      "choices": [
+        "only semantic, based on meaning",
+        "only visual, with no sound involved",
+        "hormonal",
+        "acoustic, based on sound"
+      ],
+      "answer": 3,
+      "explanation": "Classic work on short-term memory, including Conrad's findings, shows that people usually encode items by how they sound."
+    },
+    {
+      "id": "pf-113",
+      "item": 39,
+      "theme": "Short-term memory encoding",
+      "unit": "memory",
+      "q": "People confuse letters that sound alike, such as B and V, while holding a list briefly. This supports",
+      "choices": [
+        "acoustic encoding in short-term memory",
+        "procedural encoding in the cerebellum only",
+        "olfactory encoding that bypasses the thalamus",
+        "crystallized intelligence"
+      ],
+      "answer": 0,
+      "explanation": "Sound-based confusions are evidence that short-term memory stores items mainly by sound."
+    },
+    {
+      "id": "pf-114",
+      "item": 39,
+      "theme": "Short-term memory encoding",
+      "unit": "memory",
+      "q": "Which statement matches the textbook account of short-term memory?",
+      "choices": [
+        "Its main code is the smell pathway",
+        "Its main code is acoustic",
+        "It has unlimited capacity",
+        "It is the same store as episodic long-term memory"
+      ],
+      "answer": 1,
+      "explanation": "Short-term memory is brief, limited, and primarily acoustic."
+    },
+    {
+      "id": "pf-115",
+      "item": 40,
+      "theme": "Magic number of short-term memory",
+      "unit": "memory",
+      "q": "George Miller's magic number for short-term memory is",
+      "choices": [
+        "2 plus or minus 1",
+        "70 plus or minus 2",
+        "7 plus or minus 2",
+        "unlimited"
+      ],
+      "answer": 2,
+      "explanation": "Miller described short-term capacity as about seven chunks, plus or minus two."
+    },
+    {
+      "id": "pf-116",
+      "item": 40,
+      "theme": "Magic number of short-term memory",
+      "unit": "memory",
+      "q": "The magic number matters because it",
+      "choices": [
+        "is the correlation for a perfect negative relationship",
+        "is the absolute threshold for light",
+        "is the number of sleep stages in REM only",
+        "estimates how many chunks short-term memory can hold at once"
+      ],
+      "answer": 3,
+      "explanation": "Seven plus or minus two is a capacity limit, which is why chunking helps."
+    },
+    {
+      "id": "pf-117",
+      "item": 40,
+      "theme": "Magic number of short-term memory",
+      "unit": "memory",
+      "q": "A person can hold a phone number of about seven digits but loses digits if you add four more with no chunking. This illustrates",
+      "choices": [
+        "the limited capacity of short-term memory",
+        "an unlimited short-term store",
+        "retrograde amnesia",
+        "sensory adaptation"
+      ],
+      "answer": 0,
+      "explanation": "Beyond about seven chunks, new items push old ones out of short-term memory."
+    },
+    {
+      "id": "pf-118",
+      "item": 41,
+      "theme": "Maintenance and elaborative rehearsal",
+      "unit": "memory",
+      "q": "Repeating a password over and over so it does not fade is",
+      "choices": [
+        "elaborative rehearsal",
+        "maintenance rehearsal",
+        "priming",
+        "a case study"
+      ],
+      "answer": 1,
+      "explanation": "Maintenance rehearsal is rote repetition that keeps information in short-term memory."
+    },
+    {
+      "id": "pf-119",
+      "item": 41,
+      "theme": "Maintenance and elaborative rehearsal",
+      "unit": "memory",
+      "q": "Linking a new term to a personal example so it enters long-term memory is",
+      "choices": [
+        "maintenance rehearsal",
+        "sensory adaptation",
+        "elaborative rehearsal",
+        "the refractory period"
+      ],
+      "answer": 2,
+      "explanation": "Elaborative rehearsal adds meaning and connections, which supports long-term storage."
+    },
+    {
+      "id": "pf-120",
+      "item": 41,
+      "theme": "Maintenance and elaborative rehearsal",
+      "unit": "memory",
+      "q": "Compared with maintenance rehearsal, elaborative rehearsal",
+      "choices": [
+        "only prevents the neuron from firing",
+        "is useless for tests",
+        "is the same as repeating a sound with no meaning",
+        "produces more durable long-term memory because it adds meaning"
+      ],
+      "answer": 3,
+      "explanation": "Meaning-based rehearsal transfers information into long-term memory better than rote repetition."
+    },
+    {
+      "id": "pf-121",
+      "item": 42,
+      "theme": "Implicit and explicit memory",
+      "unit": "memory",
+      "q": "Explicit memory is",
+      "choices": [
+        "memory you can consciously declare, such as facts and events",
+        "a skill you show without being able to explain it",
+        "another name for sensory adaptation",
+        "a correlation of zero"
+      ],
+      "answer": 0,
+      "explanation": "Explicit, or declarative, memory includes episodic and semantic memory."
+    },
+    {
+      "id": "pf-122",
+      "item": 42,
+      "theme": "Implicit and explicit memory",
+      "unit": "memory",
+      "q": "Riding a bicycle without thinking through each movement is an example of",
+      "choices": [
+        "explicit memory",
+        "implicit memory",
+        "a survey",
+        "an independent variable"
+      ],
+      "answer": 1,
+      "explanation": "Implicit memory includes procedural skills that are expressed without conscious recall."
+    },
+    {
+      "id": "pf-123",
+      "item": 42,
+      "theme": "Implicit and explicit memory",
+      "unit": "memory",
+      "q": "Remembering the definition of 'synapse' for a test is",
+      "choices": [
+        "implicit memory only",
+        "a night terror",
+        "explicit memory",
+        "transduction"
+      ],
+      "answer": 2,
+      "explanation": "A fact you can state on purpose is explicit memory."
+    },
+    {
+      "id": "pf-124",
+      "item": 43,
+      "theme": "Retrieval cues",
+      "unit": "memory",
+      "q": "A retrieval cue is",
+      "choices": [
+        "the independent variable in every experiment",
+        "the standard deviation",
+        "a sleep stage",
+        "a stimulus that helps you access a stored memory"
+      ],
+      "answer": 3,
+      "explanation": "Cues such as words, smells, or contexts activate related memories."
+    },
+    {
+      "id": "pf-125",
+      "item": 43,
+      "theme": "Retrieval cues",
+      "unit": "memory",
+      "q": "Hearing a song from a vacation suddenly brings back the trip. The song is a",
+      "choices": [
+        "retrieval cue",
+        "morpheme",
+        "refractory period",
+        "negative correlation"
+      ],
+      "answer": 0,
+      "explanation": "The song is associated with the trip, so it cues retrieval of that memory."
+    },
+    {
+      "id": "pf-126",
+      "item": 43,
+      "theme": "Retrieval cues",
+      "unit": "memory",
+      "q": "Retrieval cues help memory because they",
+      "choices": [
+        "increase the absolute threshold to infinity",
+        "provide a path back to information that was encoded with them",
+        "replace the need for storage",
+        "cut the corpus callosum"
+      ],
+      "answer": 1,
+      "explanation": "Encoding specificity means cues present at learning make later retrieval easier."
+    },
+    {
+      "id": "pf-127",
+      "item": 44,
+      "theme": "Serial position effect",
+      "unit": "memory",
+      "q": "The serial position effect is better recall of",
+      "choices": [
+        "only the middle items",
+        "items heard during deep sleep",
+        "the first items and the last items in a list",
+        "items below the absolute threshold"
+      ],
+      "answer": 2,
+      "explanation": "Primacy favors the start of the list and recency favors the end."
+    },
+    {
+      "id": "pf-128",
+      "item": 44,
+      "theme": "Serial position effect",
+      "unit": "memory",
+      "q": "Better memory for the last few words, while they are still in short-term memory, is the",
+      "choices": [
+        "primacy effect",
+        "difference threshold",
+        "gate control effect",
+        "recency effect"
+      ],
+      "answer": 3,
+      "explanation": "Recency comes from items still active at the end of the list."
+    },
+    {
+      "id": "pf-129",
+      "item": 44,
+      "theme": "Serial position effect",
+      "unit": "memory",
+      "q": "Better memory for the first few words, after they have had more rehearsal, is the",
+      "choices": [
+        "primacy effect",
+        "recency effect",
+        "REM rebound",
+        "response criterion"
+      ],
+      "answer": 0,
+      "explanation": "Primacy reflects extra rehearsal that moves early items into long-term memory."
+    },
+    {
+      "id": "pf-130",
+      "item": 45,
+      "theme": "Selective attention",
+      "unit": "memory",
+      "q": "Selective attention means",
+      "choices": [
+        "we encode every stimulus at full strength",
+        "we focus on some information and filter out the rest",
+        "short-term memory holds unlimited items",
+        "all senses bypass the thalamus"
+      ],
+      "answer": 1,
+      "explanation": "Attention selects what will be processed deeply enough to be remembered."
+    },
+    {
+      "id": "pf-131",
+      "item": 45,
+      "theme": "Selective attention",
+      "unit": "memory",
+      "q": "A student texting during a lecture later cannot recall the lecture. The memory problem starts with",
+      "choices": [
+        "too much elaborative rehearsal",
+        "a standard deviation of zero",
+        "a failure of selective attention to the lecture",
+        "REM rebound"
+      ],
+      "answer": 2,
+      "explanation": "Information that is not attended is unlikely to be encoded into memory."
+    },
+    {
+      "id": "pf-132",
+      "item": 45,
+      "theme": "Selective attention",
+      "unit": "memory",
+      "q": "Selective attention matters for memory because",
+      "choices": [
+        "attention erases the hippocampus",
+        "attention is the same thing as the range of a data set",
+        "unattended information is stored better than attended information",
+        "encoding usually requires that you attend to the information"
+      ],
+      "answer": 3,
+      "explanation": "What you attend to is what you are likely to encode."
+    },
+    {
+      "id": "pf-133",
+      "item": 46,
+      "theme": "Retrograde and anterograde amnesia",
+      "unit": "memory",
+      "q": "Retrograde amnesia is loss of",
+      "choices": [
+        "memories from before the injury",
+        "the ability to form any new memories, with the past intact",
+        "only procedural skills",
+        "the cochlea"
+      ],
+      "answer": 0,
+      "explanation": "Retrograde amnesia reaches backward into memories that were already formed."
+    },
+    {
+      "id": "pf-134",
+      "item": 46,
+      "theme": "Retrograde and anterograde amnesia",
+      "unit": "memory",
+      "q": "Anterograde amnesia is",
+      "choices": [
+        "loss of only childhood memories",
+        "inability to form new explicit memories after the injury",
+        "a sleep disorder in NREM stage 3",
+        "a perfect positive correlation"
+      ],
+      "answer": 1,
+      "explanation": "Anterograde amnesia, as in hippocampal damage, blocks new learning."
+    },
+    {
+      "id": "pf-135",
+      "item": 46,
+      "theme": "Retrograde and anterograde amnesia",
+      "unit": "memory",
+      "q": "A patient remembers life before an accident but cannot remember visitors from this week. This is",
+      "choices": [
+        "retrograde amnesia",
+        "change blindness",
+        "anterograde amnesia",
+        "sensory adaptation"
+      ],
+      "answer": 2,
+      "explanation": "Old memories remain and new ones are not kept, which is anterograde amnesia."
+    },
+    {
+      "id": "pf-136",
+      "item": 47,
+      "theme": "State-dependent and context-dependent memory",
+      "unit": "memory",
+      "q": "State-dependent memory means recall is better when",
+      "choices": [
+        "you are in a different mood from the one you learned in",
+        "the corpus callosum is cut",
+        "the stimulus is subliminal",
+        "your internal state at retrieval matches the state at learning"
+      ],
+      "answer": 3,
+      "explanation": "Matching mood or drug state can cue the memory."
+    },
+    {
+      "id": "pf-137",
+      "item": 47,
+      "theme": "State-dependent and context-dependent memory",
+      "unit": "memory",
+      "q": "Context-dependent memory means recall is better when",
+      "choices": [
+        "you are in the same physical setting as when you learned",
+        "you are in any new setting",
+        "you are asleep in NREM stage 3",
+        "the standard deviation is negative"
+      ],
+      "answer": 0,
+      "explanation": "External cues from the original room or place aid retrieval."
+    },
+    {
+      "id": "pf-138",
+      "item": 47,
+      "theme": "State-dependent and context-dependent memory",
+      "unit": "memory",
+      "q": "Students who learn words underwater remember them better underwater than on land. This is",
+      "choices": [
+        "state-dependent memory based only on mood",
+        "context-dependent memory",
+        "anterograde amnesia",
+        "a night terror"
+      ],
+      "answer": 1,
+      "explanation": "The water is an external context, so the effect is context-dependent memory."
+    },
+    {
+      "id": "pf-139",
+      "item": 48,
+      "theme": "Cognition and cognitive maps",
+      "unit": "cognition",
+      "q": "Cognition is",
+      "choices": [
+        "only the detection of light by rods and cones",
+        "the refractory period",
+        "thinking, knowing, remembering, and communicating",
+        "a correlation coefficient"
+      ],
+      "answer": 2,
+      "explanation": "Cognition is the set of mental activities involved in knowing and using information."
+    },
+    {
+      "id": "pf-140",
+      "item": 48,
+      "theme": "Cognition and cognitive maps",
+      "unit": "cognition",
+      "q": "A cognitive map is",
+      "choices": [
+        "a paper map printed by the cerebellum",
+        "the absolute threshold for vision",
+        "a list of endocrine glands",
+        "a mental representation of a layout or environment"
+      ],
+      "answer": 3,
+      "explanation": "Tolman showed that animals and people can store a mental map of a space."
+    },
+    {
+      "id": "pf-141",
+      "item": 48,
+      "theme": "Cognition and cognitive maps",
+      "unit": "cognition",
+      "q": "You can picture the route from your door to the kitchen without walking it. That picture is a",
+      "choices": [
+        "cognitive map",
+        "morpheme",
+        "PET scan",
+        "double-blind procedure"
+      ],
+      "answer": 0,
+      "explanation": "A mental layout of a familiar place is a cognitive map."
+    },
+    {
+      "id": "pf-142",
+      "item": 49,
+      "theme": "Availability heuristic",
+      "unit": "cognition",
+      "q": "After seeing many news stories about plane crashes, a person thinks flying is more dangerous than driving. This is the",
+      "choices": [
+        "representativeness heuristic",
+        "availability heuristic",
+        "anchoring heuristic",
+        "difference threshold"
+      ],
+      "answer": 1,
+      "explanation": "The availability heuristic judges likelihood by how easily examples come to mind."
+    },
+    {
+      "id": "pf-143",
+      "item": 49,
+      "theme": "Representativeness heuristic",
+      "unit": "cognition",
+      "q": "A quiet person who likes poetry is judged more likely to be a literature professor than a salesperson, ignoring how many more salespeople there are. This is the",
+      "choices": [
+        "availability heuristic",
+        "anchoring heuristic",
+        "representativeness heuristic",
+        "serial position effect"
+      ],
+      "answer": 2,
+      "explanation": "Representativeness judges by match to a prototype and can ignore base rates."
+    },
+    {
+      "id": "pf-144",
+      "item": 49,
+      "theme": "Anchoring heuristic",
+      "unit": "cognition",
+      "q": "A shopper sees a jacket first marked $400, then $150, and feels the second price is a bargain. The first number acted through the",
+      "choices": [
+        "availability heuristic",
+        "representativeness heuristic",
+        "refractory period",
+        "anchoring heuristic"
+      ],
+      "answer": 3,
+      "explanation": "Anchoring is relying too heavily on the first number offered."
+    },
+    {
+      "id": "pf-145",
+      "item": 50,
+      "theme": "Mental set and functional fixedness",
+      "unit": "cognition",
+      "q": "A mental set is",
+      "choices": [
+        "a tendency to solve a new problem with a strategy that worked before",
+        "a map of the somatosensory cortex",
+        "the magic number of long-term memory",
+        "a type of correlation that is always negative"
+      ],
+      "answer": 0,
+      "explanation": "A mental set is a ready-made approach that can block a better solution."
+    },
+    {
+      "id": "pf-146",
+      "item": 50,
+      "theme": "Mental set and functional fixedness",
+      "unit": "cognition",
+      "q": "Functional fixedness is",
+      "choices": [
+        "the ability to use any object in a new way",
+        "seeing an object only in its usual use",
+        "failure of the cochlea",
+        "REM rebound"
+      ],
+      "answer": 1,
+      "explanation": "Functional fixedness is a block to problem solving because the usual function hides other uses."
+    },
+    {
+      "id": "pf-147",
+      "item": 50,
+      "theme": "Mental set and functional fixedness",
+      "unit": "cognition",
+      "q": "A person needs a weight but does not think to use a hammer because hammers are for pounding. This is",
+      "choices": [
+        "the availability heuristic only",
+        "sensory adaptation",
+        "functional fixedness",
+        "a double-blind study"
+      ],
+      "answer": 2,
+      "explanation": "The hammer's usual function blocks seeing it as a weight."
+    },
+    {
+      "id": "pf-148",
+      "item": 51,
+      "theme": "Confirmation bias",
+      "unit": "cognition",
+      "q": "Confirmation bias is",
+      "choices": [
+        "seeking only evidence that could prove you wrong",
+        "a failure to detect any stimulus",
+        "the difference between mean and mode",
+        "seeking and remembering information that supports what you already believe"
+      ],
+      "answer": 3,
+      "explanation": "People tend to confirm their beliefs rather than test them fairly."
+    },
+    {
+      "id": "pf-149",
+      "item": 51,
+      "theme": "Confirmation bias",
+      "unit": "cognition",
+      "q": "A student who believes a horoscope only notices the predictions that came true. This is",
+      "choices": [
+        "confirmation bias",
+        "falsification",
+        "sensory adaptation",
+        "anterograde amnesia"
+      ],
+      "answer": 0,
+      "explanation": "Noticing hits and ignoring misses confirms the existing belief."
+    },
+    {
+      "id": "pf-150",
+      "item": 51,
+      "theme": "Confirmation bias",
+      "unit": "cognition",
+      "q": "Confirmation bias can distort thinking because it",
+      "choices": [
+        "guarantees an even standard deviation",
+        "filters out evidence against a favored idea",
+        "is the same as random assignment",
+        "closes the spinal pain gate"
+      ],
+      "answer": 1,
+      "explanation": "If disconfirming facts are ignored, the belief looks stronger than it is."
+    },
+    {
+      "id": "pf-151",
+      "item": 52,
+      "theme": "Elements of language",
+      "unit": "cognition",
+      "q": "The two basic elements of language, as smallest units of sound and of meaning, are",
+      "choices": [
+        "heuristics and algorithms",
+        "rods and cones",
+        "phonemes and morphemes",
+        "mean and median"
+      ],
+      "answer": 2,
+      "explanation": "Phonemes are the smallest sound units. Morphemes are the smallest units that carry meaning."
+    },
+    {
+      "id": "pf-152",
+      "item": 52,
+      "theme": "Elements of language",
+      "unit": "cognition",
+      "q": "The word 'cats' contains two morphemes: 'cat' and the plural '-s'. A morpheme is",
+      "choices": [
+        "the smallest unit of sound, whether or not it means anything",
+        "a retrieval cue",
+        "a sleep stage",
+        "the smallest unit of language that carries meaning"
+      ],
+      "answer": 3,
+      "explanation": "Morphemes are meaningful units. Phonemes are sounds, such as the /k/ in cat."
+    },
+    {
+      "id": "pf-153",
+      "item": 52,
+      "theme": "Elements of language",
+      "unit": "cognition",
+      "q": "Changing 'bat' to 'pat' changes the meaning by swapping one",
+      "choices": [
+        "phoneme",
+        "morpheme that must contain a whole word",
+        "heuristic",
+        "hormone"
+      ],
+      "answer": 0,
+      "explanation": "The /b/ and /p/ sounds are phonemes, the smallest distinctive sounds."
+    },
+    {
+      "id": "pf-154",
+      "item": 53,
+      "theme": "Overregularization",
+      "unit": "cognition",
+      "q": "A child says 'goed' and 'falled' instead of 'went' and 'fell'. This shows",
+      "choices": [
+        "the child is only imitating words and has no rules",
+        "the child is learning a grammar rule and applying it too widely",
+        "a hearing loss in the cochlea",
+        "anterograde amnesia"
+      ],
+      "answer": 1,
+      "explanation": "Overregularization, also called overgeneralization, means a rule such as '-ed' for the past tense is being overapplied."
+    },
+    {
+      "id": "pf-155",
+      "item": 53,
+      "theme": "Overregularization",
+      "unit": "cognition",
+      "q": "Overregularization is evidence that language acquisition",
+      "choices": [
+        "is only classical conditioning with no rules",
+        "ends before the first birthday",
+        "includes learning rules, not only copying adult words",
+        "requires a cut corpus callosum"
+      ],
+      "answer": 2,
+      "explanation": "Children produce forms they have not heard, which shows they are applying a rule."
+    },
+    {
+      "id": "pf-156",
+      "item": 53,
+      "theme": "Overregularization",
+      "unit": "cognition",
+      "q": "Which error is overregularization?",
+      "choices": [
+        "Saying 'I ran home' after hearing an adult say it",
+        "Failing to notice a gorilla while counting passes",
+        "Adapting to a constant smell",
+        "Saying 'I runned home' "
+      ],
+      "answer": 3,
+      "explanation": "'Runned' applies the regular past tense to an irregular verb."
+    },
+    {
+      "id": "pf-157",
+      "item": 54,
+      "theme": "Consciousness",
+      "unit": "consciousness",
+      "q": "Consciousness is",
+      "choices": [
+        "our awareness of ourselves and our environment",
+        "only deep NREM sleep",
+        "the standard deviation of a sample",
+        "a hormone"
+      ],
+      "answer": 0,
+      "explanation": "Consciousness is the state of being aware."
+    },
+    {
+      "id": "pf-158",
+      "item": 54,
+      "theme": "Consciousness",
+      "unit": "consciousness",
+      "q": "Which is an example of ordinary waking consciousness?",
+      "choices": [
+        "A night terror with no memory of it",
+        "Noticing the room and your own thoughts while you study",
+        "A coma with no responsiveness",
+        "A correlation of \u22121.00"
+      ],
+      "answer": 1,
+      "explanation": "Waking consciousness includes awareness of the outside world and of your mental activity."
+    },
+    {
+      "id": "pf-159",
+      "item": 55,
+      "theme": "Priming",
+      "unit": "consciousness",
+      "q": "Priming is",
+      "choices": [
+        "a conscious plan stored in the cerebellum only",
+        "the absolute threshold",
+        "unconscious activation of an association, which readies a response",
+        "a double-blind drug trial"
+      ],
+      "answer": 2,
+      "explanation": "Prime a concept and related ideas become easier to retrieve or perceive."
+    },
+    {
+      "id": "pf-160",
+      "item": 55,
+      "theme": "Priming",
+      "unit": "consciousness",
+      "q": "After seeing the word 'doctor', a person recognizes 'nurse' faster. This is",
+      "choices": [
+        "the serial position effect",
+        "sensory adaptation",
+        "REM rebound",
+        "priming"
+      ],
+      "answer": 3,
+      "explanation": "The first word activates a related word without the person intending it."
+    },
+    {
+      "id": "pf-161",
+      "item": 55,
+      "theme": "Priming",
+      "unit": "consciousness",
+      "q": "Priming shows that",
+      "choices": [
+        "some memory influences are unconscious",
+        "all memory is explicit",
+        "short-term memory is unlimited",
+        "smell must pass through the thalamus"
+      ],
+      "answer": 0,
+      "explanation": "People can be influenced by a cue they do not deliberately recall."
+    },
+    {
+      "id": "pf-162",
+      "item": 56,
+      "theme": "Circadian rhythm",
+      "unit": "consciousness",
+      "q": "A circadian rhythm is",
+      "choices": [
+        "a 90-minute sleep cycle only",
+        "a roughly 24-hour biological cycle of body processes",
+        "the refractory period of a neuron",
+        "the magic number of memory"
+      ],
+      "answer": 1,
+      "explanation": "Circadian rhythms include the daily pattern of sleepiness, temperature, and hormones."
+    },
+    {
+      "id": "pf-163",
+      "item": 56,
+      "theme": "Circadian rhythm",
+      "unit": "consciousness",
+      "q": "Feeling sleepy at the same time each night is an example of",
+      "choices": [
+        "a night terror",
+        "functional fixedness",
+        "a circadian rhythm",
+        "a correlation of zero"
+      ],
+      "answer": 2,
+      "explanation": "The daily sleep-wake pattern is guided by the circadian clock."
+    },
+    {
+      "id": "pf-164",
+      "item": 57,
+      "theme": "Altered states of consciousness",
+      "unit": "consciousness",
+      "q": "An altered state of consciousness is",
+      "choices": [
+        "only the normal waking state",
+        "a measure of standard deviation",
+        "the somatic nervous system",
+        "a state that differs from ordinary waking awareness"
+      ],
+      "answer": 3,
+      "explanation": "Sleep, dreaming, hypnosis, meditation, and some drugs are altered states."
+    },
+    {
+      "id": "pf-165",
+      "item": 57,
+      "theme": "Altered states of consciousness",
+      "unit": "consciousness",
+      "q": "Which is an altered state of consciousness?",
+      "choices": [
+        "Dreaming during sleep",
+        "Solving a math problem while fully awake and alert",
+        "Computing a mean",
+        "A structural MRI image"
+      ],
+      "answer": 0,
+      "explanation": "Dreaming is a shift away from ordinary waking consciousness."
+    },
+    {
+      "id": "pf-166",
+      "item": 57,
+      "theme": "Altered states of consciousness",
+      "unit": "consciousness",
+      "q": "Meditation, hypnosis, and psychoactive drugs are grouped together because they can",
+      "choices": [
+        "replace the hippocampus",
+        "produce altered states of consciousness",
+        "set the correlation coefficient to +1",
+        "transduce sound"
+      ],
+      "answer": 1,
+      "explanation": "Each can change awareness, attention, or perception relative to normal waking life."
+    },
+    {
+      "id": "pf-167",
+      "item": 58,
+      "theme": "Alpha waves",
+      "unit": "consciousness",
+      "q": "EEG alpha waves suggest that the person is",
+      "choices": [
+        "in deep NREM stage 3 sleep",
+        "in REM sleep and dreaming",
+        "awake and relaxed",
+        "having a night terror"
+      ],
+      "answer": 2,
+      "explanation": "Alpha waves are the relatively slow waves of a relaxed but awake brain. Alert waking is more beta, and deep sleep is delta."
+    },
+    {
+      "id": "pf-168",
+      "item": 58,
+      "theme": "Alpha waves",
+      "unit": "consciousness",
+      "q": "A person sitting quietly with eyes closed, awake and calm, is most likely to show",
+      "choices": [
+        "the large slow delta waves of deep sleep",
+        "no electrical activity",
+        "only the brain waves of REM, with the body paralyzed and dreaming",
+        "alpha waves"
+      ],
+      "answer": 3,
+      "explanation": "Relaxed wakefulness is the classic setting for alpha waves."
+    },
+    {
+      "id": "pf-169",
+      "item": 58,
+      "theme": "Alpha waves",
+      "unit": "consciousness",
+      "q": "Alpha waves are not a sign of",
+      "choices": [
+        "deep slow-wave sleep",
+        "relaxed wakefulness",
+        "a calm awake state with eyes closed",
+        "being awake rather than in NREM stage 3"
+      ],
+      "answer": 0,
+      "explanation": "Deep sleep shows delta waves. Alpha indicates relaxed wakefulness."
+    },
+    {
+      "id": "pf-170",
+      "item": 59,
+      "theme": "Dreaming and REM",
+      "unit": "consciousness",
+      "q": "Dreaming occurs mainly during",
+      "choices": [
+        "NREM stage 3",
+        "REM sleep",
+        "the moment of sensory adaptation",
+        "alpha-wave relaxed wakefulness"
+      ],
+      "answer": 1,
+      "explanation": "Most vivid dreaming happens in REM sleep."
+    },
+    {
+      "id": "pf-171",
+      "item": 59,
+      "theme": "Dreaming and REM",
+      "unit": "consciousness",
+      "q": "During the sleep stage most associated with dreaming, the EEG looks active and the muscles are limp. That stage is",
+      "choices": [
+        "NREM stage 3",
+        "a night terror",
+        "REM",
+        "the refractory period"
+      ],
+      "answer": 2,
+      "explanation": "REM combines an active brain with muscle atonia, and it is when dreaming is most likely."
+    },
+    {
+      "id": "pf-172",
+      "item": 59,
+      "theme": "Dreaming and REM",
+      "unit": "consciousness",
+      "q": "A student is awakened from REM sleep. The student is most likely to report",
+      "choices": [
+        "a night terror with no story and no memory",
+        "alpha waves and full conversation with no dream content possible",
+        "that the night has not included any sleep",
+        "a dream"
+      ],
+      "answer": 3,
+      "explanation": "Awakenings from REM commonly yield dream reports."
+    },
+    {
+      "id": "pf-173",
+      "item": 60,
+      "theme": "REM rebound",
+      "unit": "consciousness",
+      "q": "REM rebound occurs when",
+      "choices": [
+        "a person has been deprived of REM and then gets extra REM later",
+        "a person has extra REM and then gets less deep sleep forever",
+        "alpha waves appear during deep sleep",
+        "the absolute threshold falls to zero"
+      ],
+      "answer": 0,
+      "explanation": "After REM deprivation, the next sleep includes more REM, which is REM rebound."
+    },
+    {
+      "id": "pf-174",
+      "item": 60,
+      "theme": "REM rebound",
+      "unit": "consciousness",
+      "q": "A lab wakes a volunteer at the start of every REM period for several nights, then lets the volunteer sleep freely. The free night is likely to show",
+      "choices": [
+        "no REM at all",
+        "more REM than usual",
+        "only night terrors and no REM change",
+        "a standard deviation of the sleep score equal to \u22121"
+      ],
+      "answer": 1,
+      "explanation": "The body makes up lost REM, which is called REM rebound."
+    },
+    {
+      "id": "pf-175",
+      "item": 60,
+      "theme": "REM rebound",
+      "unit": "consciousness",
+      "q": "REM rebound follows",
+      "choices": [
+        "a single normal night with plenty of REM",
+        "cutting the hair cells of the cochlea",
+        "REM deprivation",
+        "a positive correlation of +1 between two surveys"
+      ],
+      "answer": 2,
+      "explanation": "Rebound is the increase in REM after REM has been prevented."
+    },
+    {
+      "id": "pf-176",
+      "item": 61,
+      "theme": "Night terrors",
+      "unit": "consciousness",
+      "q": "Night terrors typically occur in",
+      "choices": [
+        "REM sleep",
+        "relaxed wakefulness with alpha waves",
+        "the refractory period of a neuron",
+        "NREM stage 3, also called N3"
+      ],
+      "answer": 3,
+      "explanation": "Night terrors are a deep NREM disorder, unlike REM nightmares."
+    },
+    {
+      "id": "pf-177",
+      "item": 61,
+      "theme": "Night terrors",
+      "unit": "consciousness",
+      "q": "Which set of symptoms fits a night terror?",
+      "choices": [
+        "Sitting up, screaming, a racing heart, and little memory of the event",
+        "A vivid story the person can retell in detail, during REM",
+        "Alpha waves and calm conversation",
+        "Only a loss of old memories the next day"
+      ],
+      "answer": 0,
+      "explanation": "Night terrors include intense fear, autonomic arousal, and poor recall. They are not ordinary REM nightmares."
+    },
+    {
+      "id": "pf-178",
+      "item": 61,
+      "theme": "Night terrors",
+      "unit": "consciousness",
+      "q": "A child sits up screaming in deep sleep and in the morning remembers nothing. This is most likely",
+      "choices": [
+        "a REM nightmare",
+        "a night terror",
+        "REM rebound",
+        "inattentional blindness"
+      ],
+      "answer": 1,
+      "explanation": "The timing in deep sleep plus little memory fits a night terror rather than a REM dream."
+    },
+    {
+      "id": "pf-179",
+      "item": 62,
+      "theme": "Information-processing approach",
+      "unit": "intelligence",
+      "q": "The information-processing approach to intelligence emphasizes",
+      "choices": [
+        "a single IQ score from a paper-and-pencil test only",
+        "eight or more independent intelligences such as musical and bodily",
+        "how quickly and efficiently people take in, store, and use information",
+        "analytical, creative, and practical abilities as Sternberg described them"
+      ],
+      "answer": 2,
+      "explanation": "Information-processing theories look at attention, working memory, and processing speed."
+    },
+    {
+      "id": "pf-180",
+      "item": 62,
+      "theme": "Psychometric approach",
+      "unit": "intelligence",
+      "q": "The psychometric approach to intelligence emphasizes",
+      "choices": [
+        "only the speed of a single neuron",
+        "Gardner's many separate intelligences",
+        "Sternberg's three kinds of intelligence",
+        "measuring mental abilities with tests and looking for factors such as g"
+      ],
+      "answer": 3,
+      "explanation": "Psychometrics is the measurement tradition behind IQ tests and factor analysis."
+    },
+    {
+      "id": "pf-181",
+      "item": 62,
+      "theme": "Multiple intelligences",
+      "unit": "intelligence",
+      "q": "Gardner's theory of multiple intelligences claims that",
+      "choices": [
+        "there are several relatively independent intelligences, not just one",
+        "intelligence is only analytical, creative, and practical",
+        "intelligence is a single g factor and nothing else",
+        "intelligence cannot be described at all"
+      ],
+      "answer": 0,
+      "explanation": "Gardner proposed distinct intelligences, including linguistic, logical-mathematical, spatial, musical, bodily, interpersonal, and intrapersonal."
+    },
+    {
+      "id": "pf-182",
+      "item": 62,
+      "theme": "Triarchic approach",
+      "unit": "intelligence",
+      "q": "Sternberg's triarchic theory describes intelligence as",
+      "choices": [
+        "only a single IQ number",
+        "analytical, creative, and practical",
+        "eight or nine unrelated talents with no problem solving",
+        "fluid memory in the cochlea"
+      ],
+      "answer": 1,
+      "explanation": "The three parts are academic problem solving, novel ideas, and everyday practical skill."
+    },
+    {
+      "id": "pf-183",
+      "item": 63,
+      "theme": "Nature and nurture in intelligence",
+      "unit": "intelligence",
+      "q": "Twin studies of intelligence have found that",
+      "choices": [
+        "identical twins reared apart are no more similar than strangers, so genes do not matter",
+        "environment has no effect once genes are known",
+        "identical twins are more similar than fraternal twins, even when reared apart, so both genes and environment matter",
+        "fraternal twins are always more similar than identical twins"
+      ],
+      "answer": 2,
+      "explanation": "Greater similarity of identical twins supports a genetic contribution, and differences and adoption studies also show environmental effects."
+    },
+    {
+      "id": "pf-184",
+      "item": 63,
+      "theme": "Nature and nurture in intelligence",
+      "unit": "intelligence",
+      "q": "If identical twins reared apart are still alike in IQ, the likeness is evidence for",
+      "choices": [
+        "no role for heredity",
+        "only shared school environment",
+        "the difference threshold",
+        "a genetic influence on intelligence"
+      ],
+      "answer": 3,
+      "explanation": "Similar genes without a shared home point to nature. That does not mean nurture is irrelevant."
+    },
+    {
+      "id": "pf-185",
+      "item": 63,
+      "theme": "Nature and nurture in intelligence",
+      "unit": "intelligence",
+      "q": "The nature-nurture debate about intelligence, based on twin and adoption research, is best summarized as",
+      "choices": [
+        "both heredity and environment contribute",
+        "only nurture contributes",
+        "only nature contributes and environment never does",
+        "neither genes nor environment is related to IQ"
+      ],
+      "answer": 0,
+      "explanation": "Heritability estimates are substantial, and environment still shifts scores."
+    },
+    {
+      "id": "pf-186",
+      "item": 64,
+      "theme": "Cognitive ability",
+      "unit": "intelligence",
+      "q": "Cognitive ability is the capacity to",
+      "choices": [
+        "only move skeletal muscles",
+        "reason, learn, remember, and solve problems",
+        "transduce sound",
+        "release hormones"
+      ],
+      "answer": 1,
+      "explanation": "Cognitive ability refers to mental skills used in thinking and learning."
+    },
+    {
+      "id": "pf-187",
+      "item": 64,
+      "theme": "Cognitive ability",
+      "unit": "intelligence",
+      "q": "A test of cognitive ability is most likely to ask a person to",
+      "choices": [
+        "only run a mile",
+        "only name the bones of the middle ear by touching them",
+        "solve unfamiliar problems and use knowledge",
+        "sleep through NREM stage 3"
+      ],
+      "answer": 2,
+      "explanation": "Cognitive tests sample reasoning, memory, and problem solving."
+    },
+    {
+      "id": "pf-188",
+      "item": 65,
+      "theme": "Fluid and crystallized intelligence",
+      "unit": "intelligence",
+      "q": "Fluid intelligence is the ability to",
+      "choices": [
+        "use accumulated vocabulary and facts",
+        "only recall personal episodes",
+        "maintain balance",
+        "reason quickly about new problems, with little dependence on stored knowledge"
+      ],
+      "answer": 3,
+      "explanation": "Fluid intelligence is on-the-spot reasoning and tends to decline with age."
+    },
+    {
+      "id": "pf-189",
+      "item": 65,
+      "theme": "Fluid and crystallized intelligence",
+      "unit": "intelligence",
+      "q": "Crystallized intelligence is",
+      "choices": [
+        "accumulated knowledge and verbal skill",
+        "speed on a brand-new puzzle with no prior learning",
+        "the refractory period",
+        "a night terror"
+      ],
+      "answer": 0,
+      "explanation": "Crystallized intelligence grows from experience and often stays strong or increases into older age."
+    },
+    {
+      "id": "pf-190",
+      "item": 65,
+      "theme": "Fluid and crystallized intelligence",
+      "unit": "intelligence",
+      "q": "Solving a novel pattern puzzle taps fluid intelligence. Defining a rare word taps",
+      "choices": [
+        "fluid intelligence only, with no knowledge required",
+        "crystallized intelligence",
+        "the cochlea",
+        "sensory adaptation"
+      ],
+      "answer": 1,
+      "explanation": "Vocabulary is stored knowledge, which is crystallized intelligence."
+    },
+    {
+      "id": "pf-191",
+      "item": 66,
+      "theme": "Content validity",
+      "unit": "intelligence",
+      "q": "A test has content validity when",
+      "choices": [
+        "it gives the same score every time, whether or not it measures the right thing",
+        "it predicts a future outcome, which is predictive validity, not content validity",
+        "its items represent the skill or subject it claims to measure",
+        "its standard deviation is zero"
+      ],
+      "answer": 2,
+      "explanation": "Content validity is about coverage: a driving test should sample real driving tasks."
+    },
+    {
+      "id": "pf-192",
+      "item": 66,
+      "theme": "Content validity",
+      "unit": "intelligence",
+      "q": "A unit test on memory that asks only about the bones of the ear lacks",
+      "choices": [
+        "reliability, which must be zero whenever content is off",
+        "a mean",
+        "neurons",
+        "content validity for the memory unit"
+      ],
+      "answer": 3,
+      "explanation": "The items do not sample the content the test claims to cover."
+    },
+    {
+      "id": "pf-193",
+      "item": 67,
+      "theme": "Reliability",
+      "unit": "intelligence",
+      "q": "Reliability means a test",
+      "choices": [
+        "gives consistent results",
+        "measures exactly what it claims, which is validity",
+        "has a correlation of exactly 0 with itself",
+        "uses only open-ended questions"
+      ],
+      "answer": 0,
+      "explanation": "Reliability is consistency, such as test-retest or split-half agreement."
+    },
+    {
+      "id": "pf-194",
+      "item": 67,
+      "theme": "Reliability",
+      "unit": "intelligence",
+      "q": "A student gets almost the same score on two forms of a test taken a week apart. The test is showing",
+      "choices": [
+        "content validity by itself, with no need for consistency",
+        "reliability",
+        "a night terror",
+        "REM rebound"
+      ],
+      "answer": 1,
+      "explanation": "Similar scores across occasions support reliability. Validity is a separate question about whether the test measures the right construct."
+    }
+  ]
+}
