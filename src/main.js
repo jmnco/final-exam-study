@@ -16,6 +16,7 @@ import { afterRender as afterSession, handleAction as sessionAction, renderSessi
 import { afterRender as afterSheets, handleAction as sheetAction, onKey as sheetKey, onUi as sheetUi, renderSheet, renderSheetList } from "./sheets.js";
 import { handleAction as formulaAction, renderFormulas } from "./formulas.js";
 import { afterRender as afterCalc, handleAction as calcAction, onUi as calcUi, renderCalculator } from "./calculator.js";
+import { afterRender as afterGame, gameCoversPage, handleAction as gameAction, onKey as gameKey, renderGame } from "./game.js";
 import { setRenderer, requestRender } from "./bus.js";
 import { store } from "./store.js";
 
@@ -41,7 +42,7 @@ function parseRoute(hash) {
     if (parts[2] === "sheet") return { name: "sheet", classId, sheetId: parts[3] || "" };
     if (parts[2] === "calc") return { name: "calc", classId, setId: parts[3] || "" };
     const name = parts[2] || "overview";
-    if (["overview", "quiz", "cards", "passages", "tips", "sheets", "formulas", "calculator", "session"].includes(name)) {
+    if (["overview", "quiz", "cards", "passages", "tips", "sheets", "formulas", "calculator", "session", "game"].includes(name)) {
       return { name, classId };
     }
     return { name: "overview", classId };
@@ -86,6 +87,7 @@ function titleFor(route) {
     formulas: store.classData(route.classId)?.mode === "math" ? "Formulas" : "Quick reference",
     calculator: "Calculator",
     session: "Study session",
+    game: "Quiz Game",
     edit: "Edit",
   };
   if (route.name === "home") return "Final Exam Study · Fall 2026";
@@ -216,6 +218,7 @@ function moduleBody(route, data) {
   if (route.name === "formulas" && data.formulas?.length) return renderFormulas(data);
   if ((route.name === "calculator" || route.name === "calc") && data.calculator) return renderCalculator(route.classId, data);
   if (route.name === "session") return renderSession(route.classId);
+  if (route.name === "game" && data.quizGame) return renderGame(route.classId);
   if (route.name === "overview") return renderCourseOverview(route.classId, data);
   return renderOverview(route.classId, data);
 }
@@ -304,7 +307,7 @@ function render(options = {}) {
   routeNow = route;
   applyClassAccent(route.classId ? store.classEntry(route.classId) : null);
   document.title = titleFor(route);
-  const playing = isActivePlay(route);
+  const playing = isActivePlay(route) || (route.name === "game" && gameCoversPage());
   const app = document.getElementById("app");
   let shell = app.querySelector(":scope > .app-shell");
   if (!shell) {
@@ -347,6 +350,7 @@ function render(options = {}) {
   afterSheets();
   afterCalc();
   afterSession();
+  afterGame();
 }
 
 function toggleTheme() {
@@ -383,6 +387,7 @@ function onClick(event) {
     location.hash = `#/class/${encodeURIComponent(classId)}/quiz`;
     return;
   }
+  if (gameAction(action, control)) return;
   if (sessionAction(action, control)) return;
   if (quizAction(action, control)) return;
   if (cardAction(action, control)) return;
@@ -420,6 +425,7 @@ function onChange(event) {
   }
   if (!el.matches("input[type=checkbox], input[type=radio], select")) return;
   if (el.dataset.action) {
+    if (gameAction(el.dataset.action, el)) return;
     if (cardAction(el.dataset.action, el)) return;
     if (calcAction(el.dataset.action, el)) return;
     if (editAction(el.dataset.action, el)) return;
@@ -434,6 +440,7 @@ function onChange(event) {
 
 function onKey(event) {
   if (!store.ready || event.metaKey || event.ctrlKey || event.altKey || isTyping(event.target)) return;
+  if (gameKey(event)) return;
   if (quizKey(event)) return;
   if (sheetKey(event)) return;
   cardKey(event);

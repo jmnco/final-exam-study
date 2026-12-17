@@ -16,6 +16,7 @@ export function courseModules(data) {
     if (flags.cards) add("cards", "Flashcards");
   } else {
     if (flags.quiz) add("quiz", "Quiz");
+    if (data.quizGame) add("game", "Quiz Game");
     if (data.practiceSheets?.length) add("sheets", "Practice Sheets");
     if (data.formulas?.length) add("formulas", "Quick reference");
     if (flags.cards) add("cards", "Flashcards");
@@ -104,6 +105,7 @@ const SHORT_MODULE = {
   passages: "Passages",
   tips: "Tips",
   session: "Session",
+  game: "Game",
 };
 
 export function renderSidebar(classId, data, route) {
@@ -212,6 +214,7 @@ export function renderCourseOverview(classId, data) {
     calculator: "Five-question mocks",
     passages: "Passage on screen",
     tips: tally.tips ? `${tally.tips} notes` : "",
+    game: "Final exam set",
   };
   const steps = pathSteps(data);
   return `
